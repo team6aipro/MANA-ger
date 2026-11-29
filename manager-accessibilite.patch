@@ -1,0 +1,543 @@
+From 61a1e8c30b6e4b6830b48e6112ad29277ed5d0fe Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 29 Nov 2026 09:16:21 +0000
+Subject: [PATCH 1/2] Make Stitch prototypes accessible (IS 5568 level AA)
+
+- Allow zoom (remove maximum-scale and user-scalable=no)
+- Add a page title to each screen
+- Hide decorative Material icons from screen readers (aria-hidden)
+- Name the icon-only Notifications button and the shopping-list checkboxes
+- Darken the outline grey (#6e7b6c -> #5f6c5e) and the amber warning icon
+- Visible keyboard focus ring and reduced-motion support
+
+axe-core (WCAG 2.0/2.1 A+AA): 0 violations on the three screens.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01QpgoZ7sfdpVF29UJCEax5V
+---
+ design/stitch/chain-ranking.html    | 32 +++++++++++------------
+ design/stitch/onboarding-step3.html | 18 ++++++-------
+ design/stitch/shopping-list.html    | 40 ++++++++++++++---------------
+ 3 files changed, 45 insertions(+), 45 deletions(-)
+
+diff --git a/design/stitch/chain-ranking.html b/design/stitch/chain-ranking.html
+index 25f4f7b..ab5da00 100644
+--- a/design/stitch/chain-ranking.html
++++ b/design/stitch/chain-ranking.html
+@@ -1,6 +1,6 @@
+ <!DOCTYPE html>
+ 
+-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
++<html lang="en"><head><meta charset="utf-8"/><title>Chain ranking (test data) · MANAger</title><meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}:focus-visible{outline:3px solid #1A5FB4!important;outline-offset:2px!important;}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;}}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+   tailwind.config = {
+     darkMode: "class",
+     theme: {
+@@ -49,7 +49,7 @@
+           "on-secondary-fixed-variant": "#6e3900",
+           "surface-bright": "#f8f9ff",
+           "on-tertiary": "#ffffff",
+-          "outline": "#6e7b6c",
++          "outline": "#5f6c5e",
+           "primary": "#006b2c",
+           "on-primary-fixed": "#002109",
+           "secondary-container": "#fe932c"
+@@ -107,7 +107,7 @@
+       min-height: max(884px, 100dvh);
+     }
+   </style>
+-  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-primary-container text-[20px]">local_dining</span></div><span class="font-headline-sm text-on-surface">MANAger</span></div><div class="flex items-center gap-space-sm"><button class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined">notifications</span></button><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-space-md pt-16 pb-24 bg-surface flex-grow"><div class="flex flex-col w-full pb-8">
++  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined text-on-primary-container text-[20px]">local_dining</span></div><span class="font-headline-sm text-on-surface">MANAger</span></div><div class="flex items-center gap-space-sm"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors"><span aria-hidden="true" class="material-symbols-outlined">notifications</span></button><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-space-md pt-16 pb-24 bg-surface flex-grow"><div class="flex flex-col w-full pb-8">
+ <!-- Header Title & Subtitle -->
+ <div class="mb-space-lg">
+ <h1 class="font-headline-lg-mobile text-on-surface">Supermarket Chain Ranking</h1>
+@@ -116,7 +116,7 @@
+ <!-- Summary Card -->
+ <div class="bg-surface-container-high rounded-xl p-space-md shadow-sm mb-space-lg flex items-start gap-space-md">
+ <div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+-<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">insights</span>
++<span aria-hidden="true" class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">insights</span>
+ </div>
+ <div>
+ <h2 class="font-title-md text-on-surface">Basket Intelligence</h2>
+@@ -131,7 +131,7 @@
+ <div class="bg-surface-container-lowest rounded-xl p-space-md shadow-sm relative overflow-hidden transition-all hover:shadow-md">
+ <!-- Absolute subtle decoration or accent -->
+ <div class="absolute top-0 right-0 bg-primary-container text-on-primary-container px-space-md py-space-xs rounded-bl-xl text-label-md flex items-center gap-space-xs">
+-<span class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">trophy</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[14px]" style="font-variation-settings: 'FILL' 1;">trophy</span>
+         Cheapest 🏆
+       </div>
+ <div class="flex items-start gap-space-md mb-space-md">
+@@ -144,7 +144,7 @@
+ <span class="bg-surface-container-high text-on-surface text-label-sm px-space-xs py-0.5 rounded">Rank #1</span>
+ </div>
+ <p class="text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+-<span class="material-symbols-outlined text-[14px]">location_on</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[14px]">location_on</span>
+             Givat Shaul · 2.1 km away
+           </p>
+ </div>
+@@ -157,7 +157,7 @@
+ </div>
+ <div class="text-right">
+ <span class="inline-flex items-center gap-space-xs bg-primary-container/10 text-primary px-space-sm py-1 rounded-full text-label-md">
+-<span class="material-symbols-outlined text-[14px]">trending_down</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[14px]">trending_down</span>
+             -₪75 vs average (~14% savings)
+           </span>
+ <p class="text-body-sm text-on-surface-variant mt-1">Price-file updated: Today, 08:30</p>
+@@ -165,7 +165,7 @@
+ </div>
+ <!-- Action Button -->
+ <button class="w-full bg-primary text-on-primary font-label-lg py-3 rounded-lg flex items-center justify-center gap-space-sm hover:opacity-95 transition-opacity" onclick="alert('Viewing detailed basket breakdown for Osher Ad (Givat Shaul)');">
+-<span class="material-symbols-outlined text-[18px]">receipt_long</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[18px]">receipt_long</span>
+         View basket breakdown
+       </button>
+ </div>
+@@ -181,7 +181,7 @@
+ <span class="bg-surface-container-high text-on-surface text-label-sm px-space-xs py-0.5 rounded">Rank #2</span>
+ </div>
+ <p class="text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+-<span class="material-symbols-outlined text-[14px]">location_on</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[14px]">location_on</span>
+             Talpiot · 4.5 km away
+           </p>
+ </div>
+@@ -193,14 +193,14 @@
+ </div>
+ <div class="text-right">
+ <span class="inline-flex items-center gap-space-xs bg-surface-container-high text-on-surface-variant px-space-sm py-1 rounded-full text-label-md">
+-<span class="material-symbols-outlined text-[14px]">trending_down</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[14px]">trending_down</span>
+             -₪40 vs average (~8% savings)
+           </span>
+ <p class="text-body-sm text-on-surface-variant mt-1">Price-file updated: Yesterday, 22:00</p>
+ </div>
+ </div>
+ <button class="w-full bg-surface-container text-on-surface font-label-lg py-3 rounded-lg flex items-center justify-center gap-space-sm hover:bg-surface-container-high transition-colors" onclick="alert('Selecting Rami Levy (Talpiot) as active store.');">
+-<span class="material-symbols-outlined text-[18px]">storefront</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[18px]">storefront</span>
+         Select store
+       </button>
+ </div>
+@@ -216,7 +216,7 @@
+ <span class="bg-surface-container-high text-on-surface text-label-sm px-space-xs py-0.5 rounded">Rank #3</span>
+ </div>
+ <p class="text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+-<span class="material-symbols-outlined text-[14px]">location_on</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[14px]">location_on</span>
+             Malcha Mall · 1.8 km away
+           </p>
+ </div>
+@@ -228,14 +228,14 @@
+ </div>
+ <div class="text-right">
+ <span class="inline-flex items-center gap-space-xs bg-error-container text-on-error-container px-space-sm py-1 rounded-full text-label-md">
+-<span class="material-symbols-outlined text-[14px]">trending_up</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[14px]">trending_up</span>
+             +₪115 vs average
+           </span>
+ <p class="text-body-sm text-on-surface-variant mt-1">Price-file updated: Today, 06:15</p>
+ </div>
+ </div>
+ <button class="w-full bg-surface-container text-on-surface font-label-lg py-3 rounded-lg flex items-center justify-center gap-space-sm hover:bg-surface-container-high transition-colors" onclick="alert('Selecting Shufersal Deal (Malcha Mall) as active store.');">
+-<span class="material-symbols-outlined text-[18px]">storefront</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[18px]">storefront</span>
+         Select store
+       </button>
+ </div>
+@@ -243,8 +243,8 @@
+ <!-- Floating Test Data Chip at the bottom -->
+ <div class="mt-space-xl flex justify-center">
+ <button class="inline-flex items-center gap-space-xs bg-surface-container-high text-on-surface px-space-md py-space-sm rounded-full text-label-md shadow-sm hover:bg-surface-container-highest transition-all" onclick="alert('Test data mode active: Using mock Jerusalem supermarket XML feeds from 04/11/2023.');">
+-<span class="material-symbols-outlined text-[16px]">bug_report</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[16px]">bug_report</span>
+       Test data
+     </button>
+ </div>
+-</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(15,23,42,0.06)]" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><div class="flex justify-around items-center h-20 px-space-md"><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="weekly-plan" href="#"><span class="material-symbols-outlined">calendar_view_week</span><span class="text-label-sm">Weekly Plan</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full transition-all bg-primary-container text-on-primary-container font-semibold" data-path="chain-ranking" href="#"><span class="material-symbols-outlined">leaderboard</span><span class="text-label-sm">Chain Ranking</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="grocery-list" href="#"><span class="material-symbols-outlined">shopping_cart</span><span class="text-label-sm">Grocery List</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="profile" href="#"><span class="material-symbols-outlined">person</span><span class="text-label-sm">Profile</span></a></div></nav></body></html>
++</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(15,23,42,0.06)]" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><div class="flex justify-around items-center h-20 px-space-md"><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="weekly-plan" href="#"><span aria-hidden="true" class="material-symbols-outlined">calendar_view_week</span><span class="text-label-sm">Weekly Plan</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full transition-all bg-primary-container text-on-primary-container font-semibold" data-path="chain-ranking" href="#"><span aria-hidden="true" class="material-symbols-outlined">leaderboard</span><span class="text-label-sm">Chain Ranking</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="grocery-list" href="#"><span aria-hidden="true" class="material-symbols-outlined">shopping_cart</span><span class="text-label-sm">Grocery List</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="profile" href="#"><span aria-hidden="true" class="material-symbols-outlined">person</span><span class="text-label-sm">Profile</span></a></div></nav></body></html>
+diff --git a/design/stitch/onboarding-step3.html b/design/stitch/onboarding-step3.html
+index c0c5385..44e7760 100644
+--- a/design/stitch/onboarding-step3.html
++++ b/design/stitch/onboarding-step3.html
+@@ -1,7 +1,7 @@
+ <!DOCTYPE html>
+ 
+-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
+-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-primary":"#62df7d","tertiary-fixed-dim":"#ffb2bf","on-primary-fixed":"#002109","primary":"#006b2c","tertiary-container":"#c74668","surface-container-high":"#dce9ff","surface-dim":"#cbdbf5","surface-container-lowest":"#ffffff","on-tertiary-fixed":"#3f0016","on-tertiary-container":"#fffbff","on-primary-fixed-variant":"#005320","primary-container":"#00873a","outline":"#6e7b6c","secondary-fixed":"#ffdcc3","surface-container-highest":"#d3e4fe","on-secondary-fixed":"#2f1500","primary-fixed-dim":"#62df7d","on-error":"#ffffff","on-surface":"#0b1c30","surface-variant":"#d3e4fe","error-container":"#ffdad6","on-secondary-fixed-variant":"#6e3900","surface-container-low":"#eff4ff","primary-fixed":"#7ffc97","surface-bright":"#f8f9ff","tertiary-fixed":"#ffd9de","on-primary":"#ffffff","secondary-container":"#fe932c","secondary":"#904d00","error":"#ba1a1a","background":"#f8f9ff","outline-variant":"#bdcaba","on-surface-variant":"#3e4a3d","on-secondary-container":"#663500","inverse-surface":"#213145","on-primary-container":"#f7fff2","surface-container":"#e5eeff","on-tertiary":"#ffffff","tertiary":"#a72d51","secondary-fixed-dim":"#ffb77d","surface":"#f8f9ff","on-tertiary-fixed-variant":"#8a143c","on-error-container":"#93000a","on-secondary":"#ffffff","surface-tint":"#006e2d","inverse-on-surface":"#eaf1ff","on-background":"#0b1c30"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","gutter":"1rem","space-md":"1rem","space-xs":"0.25rem","space-lg":"1.5rem","margin":"1rem","space-xl":"2rem"},"fontFamily":{"title-lg":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-lg":["Inter"],"label-lg":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"label-md":["Inter"],"body-md":["Inter"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["Inter"]},"fontSize":{"title-lg":["18px",{"lineHeight":"24px","fontWeight":"600"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"22px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}]}}}}</script><style>
++<html lang="en"><head><meta charset="utf-8"/><title>Onboarding step 3: location and meals (test data) · MANAger</title><meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/><meta content="mobile_blank" name="shell-type"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" rel="stylesheet"/>
++<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}:focus-visible{outline:3px solid #1A5FB4!important;outline-offset:2px!important;}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;}}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"inverse-primary":"#62df7d","tertiary-fixed-dim":"#ffb2bf","on-primary-fixed":"#002109","primary":"#006b2c","tertiary-container":"#c74668","surface-container-high":"#dce9ff","surface-dim":"#cbdbf5","surface-container-lowest":"#ffffff","on-tertiary-fixed":"#3f0016","on-tertiary-container":"#fffbff","on-primary-fixed-variant":"#005320","primary-container":"#00873a","outline":"#5f6c5e","secondary-fixed":"#ffdcc3","surface-container-highest":"#d3e4fe","on-secondary-fixed":"#2f1500","primary-fixed-dim":"#62df7d","on-error":"#ffffff","on-surface":"#0b1c30","surface-variant":"#d3e4fe","error-container":"#ffdad6","on-secondary-fixed-variant":"#6e3900","surface-container-low":"#eff4ff","primary-fixed":"#7ffc97","surface-bright":"#f8f9ff","tertiary-fixed":"#ffd9de","on-primary":"#ffffff","secondary-container":"#fe932c","secondary":"#904d00","error":"#ba1a1a","background":"#f8f9ff","outline-variant":"#bdcaba","on-surface-variant":"#3e4a3d","on-secondary-container":"#663500","inverse-surface":"#213145","on-primary-container":"#f7fff2","surface-container":"#e5eeff","on-tertiary":"#ffffff","tertiary":"#a72d51","secondary-fixed-dim":"#ffb77d","surface":"#f8f9ff","on-tertiary-fixed-variant":"#8a143c","on-error-container":"#93000a","on-secondary":"#ffffff","surface-tint":"#006e2d","inverse-on-surface":"#eaf1ff","on-background":"#0b1c30"},"borderRadius":{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},"spacing":{"space-sm":"0.5rem","gutter":"1rem","space-md":"1rem","space-xs":"0.25rem","space-lg":"1.5rem","margin":"1rem","space-xl":"2rem"},"fontFamily":{"title-lg":["Plus Jakarta Sans"],"headline-lg":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"body-lg":["Inter"],"label-lg":["Inter"],"label-sm":["Inter"],"title-md":["Inter"],"label-md":["Inter"],"body-md":["Inter"],"headline-sm":["Plus Jakarta Sans"],"body-sm":["Inter"]},"fontSize":{"title-lg":["18px",{"lineHeight":"24px","fontWeight":"600"}],"headline-lg":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg-mobile":["28px",{"lineHeight":"36px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["16px",{"lineHeight":"24px","fontWeight":"400"}],"label-lg":["14px",{"lineHeight":"20px","letterSpacing":"0.01em","fontWeight":"600"}],"label-sm":["11px",{"lineHeight":"14px","letterSpacing":"0.02em","fontWeight":"500"}],"title-md":["16px",{"lineHeight":"22px","fontWeight":"600"}],"label-md":["12px",{"lineHeight":"16px","letterSpacing":"0.02em","fontWeight":"600"}],"body-md":["14px",{"lineHeight":"20px","fontWeight":"400"}],"headline-sm":["20px",{"lineHeight":"28px","fontWeight":"600"}],"body-sm":["12px",{"lineHeight":"16px","fontWeight":"400"}]}}}}</script><style>
+     body {
+       min-height: max(884px, 100dvh);
+     }
+@@ -25,11 +25,11 @@
+ <div class="bg-surface-container-low rounded-xl p-space-md mb-space-lg shadow-sm">
+ <div class="flex items-center justify-between mb-space-sm">
+ <h2 class="font-title-md text-title-md text-on-surface flex items-center space-x-space-xs">
+-<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">location_on</span>
++<span aria-hidden="true" class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">location_on</span>
+ <span>Location &amp; Neighborhood</span>
+ </h2>
+ <button class="inline-flex items-center space-x-space-xs bg-primary/10 text-primary px-space-sm py-1.5 rounded-full font-label-md text-label-md active:scale-95 transition-transform" type="button">
+-<span class="material-symbols-outlined text-sm">my_location</span>
++<span aria-hidden="true" class="material-symbols-outlined text-sm">my_location</span>
+ <span>Use my location</span>
+ </button>
+ </div>
+@@ -49,7 +49,7 @@
+ <label class="meal-card flex items-start p-space-md bg-surface-container-low rounded-xl shadow-sm cursor-pointer transition-all hover:bg-surface-container">
+ <input checked="" class="sr-only peer" type="checkbox"/>
+ <div class="w-6 h-6 rounded-md bg-surface-container-lowest flex items-center justify-center mr-space-md peer-checked:bg-primary peer-checked:text-on-primary text-transparent transition-colors shadow-sm">
+-<span class="material-symbols-outlined text-sm font-bold">check</span>
++<span aria-hidden="true" class="material-symbols-outlined text-sm font-bold">check</span>
+ </div>
+ <div class="flex-1 min-w-0">
+ <div class="flex items-center justify-between mb-space-xs">
+@@ -63,7 +63,7 @@
+ <label class="meal-card flex items-start p-space-md bg-surface-container-low rounded-xl shadow-sm cursor-pointer transition-all hover:bg-surface-container">
+ <input checked="" class="sr-only peer" type="checkbox"/>
+ <div class="w-6 h-6 rounded-md bg-surface-container-lowest flex items-center justify-center mr-space-md peer-checked:bg-primary peer-checked:text-on-primary text-transparent transition-colors shadow-sm">
+-<span class="material-symbols-outlined text-sm font-bold">check</span>
++<span aria-hidden="true" class="material-symbols-outlined text-sm font-bold">check</span>
+ </div>
+ <div class="flex-1 min-w-0">
+ <div class="flex items-center justify-between mb-space-xs">
+@@ -77,7 +77,7 @@
+ <label class="meal-card flex items-start p-space-md bg-surface-container-low rounded-xl shadow-sm cursor-pointer transition-all hover:bg-surface-container">
+ <input checked="" class="sr-only peer" type="checkbox"/>
+ <div class="w-6 h-6 rounded-md bg-surface-container-lowest flex items-center justify-center mr-space-md peer-checked:bg-primary peer-checked:text-on-primary text-transparent transition-colors shadow-sm">
+-<span class="material-symbols-outlined text-sm font-bold">check</span>
++<span aria-hidden="true" class="material-symbols-outlined text-sm font-bold">check</span>
+ </div>
+ <div class="flex-1 min-w-0">
+ <div class="flex items-center justify-between mb-space-xs">
+@@ -93,12 +93,12 @@
+ <div class="mt-auto pt-space-md flex flex-col items-center">
+ <button class="w-full bg-primary text-on-primary font-label-lg text-label-lg py-4 px-space-lg rounded-full shadow-md flex items-center justify-center space-x-space-sm active:scale-[0.98] transition-all" type="button">
+ <span>Build my week</span>
+-<span class="material-symbols-outlined">arrow_forward</span>
++<span aria-hidden="true" class="material-symbols-outlined">arrow_forward</span>
+ </button>
+ <!-- Test Data Chip -->
+ <div class="mt-space-lg">
+ <button class="bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm px-3 py-1.5 rounded-full inline-flex items-center space-x-1 hover:bg-surface-container-highest transition-colors" type="button">
+-<span class="material-symbols-outlined text-xs">science</span>
++<span aria-hidden="true" class="material-symbols-outlined text-xs">science</span>
+ <span>Test data loaded</span>
+ </button>
+ </div>
+diff --git a/design/stitch/shopping-list.html b/design/stitch/shopping-list.html
+index ac463f8..65cdcf4 100644
+--- a/design/stitch/shopping-list.html
++++ b/design/stitch/shopping-list.html
+@@ -1,6 +1,6 @@
+ <!DOCTYPE html>
+ 
+-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
++<html lang="en"><head><meta charset="utf-8"/><title>Shopping list (test data) · MANAger</title><meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}:focus-visible{outline:3px solid #1A5FB4!important;outline-offset:2px!important;}@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;}}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">
+   tailwind.config = {
+     darkMode: "class",
+     theme: {
+@@ -49,7 +49,7 @@
+           "on-secondary-fixed-variant": "#6e3900",
+           "surface-bright": "#f8f9ff",
+           "on-tertiary": "#ffffff",
+-          "outline": "#6e7b6c",
++          "outline": "#5f6c5e",
+           "primary": "#006b2c",
+           "on-primary-fixed": "#002109",
+           "secondary-container": "#fe932c"
+@@ -106,24 +106,24 @@
+       min-height: max(884px, 100dvh);
+     }
+   </style>
+-</head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center"><span class="material-symbols-outlined text-on-primary-container text-[20px]">local_dining</span></div><span class="font-headline-sm text-on-surface">MANAger</span></div><div class="flex items-center gap-space-sm"><button class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined">notifications</span></button><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-space-md pt-16 pb-24 bg-surface flex-grow"><div class="flex flex-col w-full pb-10">
++</head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/80 backdrop-blur-xl pt-safe shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-16 px-space-md flex items-center justify-between"><div class="flex items-center gap-space-sm"><div class="w-9 h-9 rounded-full bg-primary-container flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined text-on-primary-container text-[20px]">local_dining</span></div><span class="font-headline-sm text-on-surface">MANAger</span></div><div class="flex items-center gap-space-sm"><button aria-label="Notifications" class="w-11 h-11 flex items-center justify-center rounded-full text-on-surface-variant hover:bg-surface-container-high transition-colors"><span aria-hidden="true" class="material-symbols-outlined">notifications</span></button><div class="w-9 h-9 rounded-full bg-primary flex items-center justify-center"><span aria-hidden="true" class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-space-md pt-16 pb-24 bg-surface flex-grow"><div class="flex flex-col w-full pb-10">
+ <!-- Store Banner & Status -->
+ <div class="bg-surface-container-low rounded-xl p-space-md mb-space-md shadow-[0_2px_8px_rgba(15,23,42,0.04)] flex flex-col gap-space-sm">
+ <div class="flex items-center justify-between">
+ <div class="flex items-center gap-space-sm">
+ <div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center text-on-primary-container shadow-sm">
+-<span class="material-symbols-outlined text-[24px]">storefront</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[24px]">storefront</span>
+ </div>
+ <div>
+ <div class="flex items-center gap-space-xs">
+ <h1 class="font-headline-sm text-on-surface">Osher Ad</h1>
+ <span class="bg-primary text-on-primary text-label-sm px-2 py-0.5 rounded-full flex items-center gap-1 font-semibold">
+-<span class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">military_tech</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[12px]" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+               Rank #1 Cheapest
+             </span>
+ </div>
+ <p class="text-body-sm text-on-surface-variant flex items-center gap-1 mt-0.5">
+-<span class="material-symbols-outlined text-[14px]">location_on</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[14px]">location_on</span>
+             Givat Shaul · 2.1 km away
+           </p>
+ </div>
+@@ -133,7 +133,7 @@
+ <!-- Notice Banner -->
+ <div class="bg-amber-50 text-amber-900 rounded-xl p-space-sm px-space-md mb-space-md flex items-center justify-between shadow-[0_2px_8px_rgba(15,23,42,0.02)]">
+ <div class="flex items-center gap-space-sm">
+-<span class="material-symbols-outlined text-amber-600 text-[20px]">warning</span>
++<span aria-hidden="true" class="material-symbols-outlined text-amber-700 text-[20px]">warning</span>
+ <span class="text-body-sm font-medium">2 items price unknown, excluded from total</span>
+ </div>
+ <span class="text-label-sm text-amber-700 underline cursor-pointer">Review</span>
+@@ -143,9 +143,9 @@
+ <!-- Item 1 -->
+ <div class="bg-surface-container-lowest rounded-xl p-space-md flex items-center justify-between shadow-[0_2px_8px_rgba(15,23,42,0.04)] transition-all">
+ <div class="flex items-center gap-space-md min-w-0">
+-<input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
++<input aria-label="Bought: Organic Milk 3%" checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
+ <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant flex-shrink-0">
+-<span class="material-symbols-outlined text-[20px]">water_drop</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[20px]">water_drop</span>
+ </div>
+ <div class="min-w-0">
+ <h2 class="font-title-md text-on-surface truncate">Organic Milk 3%</h2>
+@@ -159,9 +159,9 @@
+ <!-- Item 2 -->
+ <div class="bg-surface-container-lowest rounded-xl p-space-md flex items-center justify-between shadow-[0_2px_8px_rgba(15,23,42,0.04)] transition-all">
+ <div class="flex items-center gap-space-md min-w-0">
+-<input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
++<input aria-label="Bought: Whole Wheat Bread" checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
+ <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant flex-shrink-0">
+-<span class="material-symbols-outlined text-[20px]">bakery_dining</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[20px]">bakery_dining</span>
+ </div>
+ <div class="min-w-0">
+ <h2 class="font-title-md text-on-surface truncate">Whole Wheat Bread</h2>
+@@ -175,9 +175,9 @@
+ <!-- Item 3 -->
+ <div class="bg-surface-container-lowest rounded-xl p-space-md flex items-center justify-between shadow-[0_2px_8px_rgba(15,23,42,0.04)] transition-all">
+ <div class="flex items-center gap-space-md min-w-0">
+-<input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
++<input aria-label="Bought: Hass Avocados" checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
+ <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant flex-shrink-0">
+-<span class="material-symbols-outlined text-[20px]">nutrition</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[20px]">nutrition</span>
+ </div>
+ <div class="min-w-0">
+ <h2 class="font-title-md text-on-surface truncate">Hass Avocados</h2>
+@@ -191,9 +191,9 @@
+ <!-- Item 4 -->
+ <div class="bg-surface-container-lowest rounded-xl p-space-md flex items-center justify-between shadow-[0_2px_8px_rgba(15,23,42,0.04)] transition-all">
+ <div class="flex items-center gap-space-md min-w-0">
+-<input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
++<input aria-label="Bought: Free Range Eggs L" checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
+ <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant flex-shrink-0">
+-<span class="material-symbols-outlined text-[20px]">egg</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[20px]">egg</span>
+ </div>
+ <div class="min-w-0">
+ <h2 class="font-title-md text-on-surface truncate">Free Range Eggs L</h2>
+@@ -207,9 +207,9 @@
+ <!-- Item 5 -->
+ <div class="bg-surface-container-lowest rounded-xl p-space-md flex items-center justify-between shadow-[0_2px_8px_rgba(15,23,42,0.04)] transition-all">
+ <div class="flex items-center gap-space-md min-w-0">
+-<input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
++<input aria-label="Bought: Tahini Raw" checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/>
+ <div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant flex-shrink-0">
+-<span class="material-symbols-outlined text-[20px]">soup_kitchen</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[20px]">soup_kitchen</span>
+ </div>
+ <div class="min-w-0">
+ <h2 class="font-title-md text-on-surface truncate">Tahini Raw</h2>
+@@ -221,10 +221,10 @@
+ </div>
+ </div>
+ <!-- Item 6 -->
+-<div class="bg-surface-container-lowest rounded-xl p-space-md flex items-center justify-between shadow-[0_2px_8px_rgba(15,23,42,0.04)] transition-all"><div class="flex items-center gap-space-md min-w-0"><input checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/><div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant flex-shrink-0"><span class="material-symbols-outlined text-[20px]">grocery</span></div><div class="min-w-0"><h2 class="font-title-md text-on-surface truncate">Chicken Breast</h2><p class="text-body-sm text-on-surface-variant">1kg · Meat &amp; Poultry</p></div></div><div class="text-right flex-shrink-0"><span class="font-title-md text-on-surface tabular-nums">₪39.90</span></div></div></div>
++<div class="bg-surface-container-lowest rounded-xl p-space-md flex items-center justify-between shadow-[0_2px_8px_rgba(15,23,42,0.04)] transition-all"><div class="flex items-center gap-space-md min-w-0"><input aria-label="Bought: Chicken Breast" checked="" class="w-5 h-5 accent-primary rounded cursor-pointer transition-transform active:scale-90" type="checkbox"/><div class="w-10 h-10 rounded-lg bg-surface-container-high flex items-center justify-center text-on-surface-variant flex-shrink-0"><span aria-hidden="true" class="material-symbols-outlined text-[20px]">grocery</span></div><div class="min-w-0"><h2 class="font-title-md text-on-surface truncate">Chicken Breast</h2><p class="text-body-sm text-on-surface-variant">1kg · Meat &amp; Poultry</p></div></div><div class="text-right flex-shrink-0"><span class="font-title-md text-on-surface tabular-nums">₪39.90</span></div></div></div>
+ <!-- Kosher Note -->
+ <div class="flex items-center gap-space-sm px-space-xs mb-space-md text-on-surface-variant">
+-<span class="material-symbols-outlined text-[18px] text-primary">verified</span>
++<span aria-hidden="true" class="material-symbols-outlined text-[18px] text-primary">verified</span>
+ <span class="text-body-sm">Check labels for kosher (Badatz options available)</span>
+ </div>
+ <!-- Total Estimated Cost & Test Data Chip -->
+@@ -238,4 +238,4 @@
+ <span class="bg-surface-container-lowest text-on-surface-variant text-label-sm px-2.5 py-1 rounded-full border border-outline-variant/30 shadow-2xs">Test data</span>
+ </div>
+ </div>
+-</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(15,23,42,0.06)]" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><div class="flex justify-around items-center h-20 px-space-md"><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="weekly-plan" href="#"><span class="material-symbols-outlined">calendar_view_week</span><span class="text-label-sm">Weekly Plan</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="chain-ranking" href="#"><span class="material-symbols-outlined">leaderboard</span><span class="text-label-sm">Chain Ranking</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full transition-all bg-primary-container text-on-primary-container font-semibold" data-path="grocery-list" href="#"><span class="material-symbols-outlined">shopping_cart</span><span class="text-label-sm">Grocery List</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="profile" href="#"><span class="material-symbols-outlined">person</span><span class="text-label-sm">Profile</span></a></div></nav></body></html>
++</div></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-4px_24px_rgba(15,23,42,0.06)]" data-active-classes="bg-primary-container text-on-primary-container font-semibold"><div class="flex justify-around items-center h-20 px-space-md"><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="weekly-plan" href="#"><span aria-hidden="true" class="material-symbols-outlined">calendar_view_week</span><span class="text-label-sm">Weekly Plan</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="chain-ranking" href="#"><span aria-hidden="true" class="material-symbols-outlined">leaderboard</span><span class="text-label-sm">Chain Ranking</span></a><a aria-current="page" class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full transition-all bg-primary-container text-on-primary-container font-semibold" data-path="grocery-list" href="#"><span aria-hidden="true" class="material-symbols-outlined">shopping_cart</span><span class="text-label-sm">Grocery List</span></a><a class="flex flex-col items-center justify-center gap-space-xs w-16 h-14 rounded-full text-on-surface-variant hover:text-on-surface transition-all" data-path="profile" href="#"><span aria-hidden="true" class="material-symbols-outlined">person</span><span class="text-label-sm">Profile</span></a></div></nav></body></html>
+-- 
+2.43.0
+
+
+From 4736c0993251eceb6134bb5fbf38715a4347c516 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 29 Nov 2026 09:16:21 +0000
+Subject: [PATCH 2/2] Add accessibility requirements (IS 5568 level AA) for the
+ UI
+
+- docs/accessibility.md: legal basis (to verify), requirements for the
+  Streamlit UI, test procedure, accessibility statement draft
+- design/DESIGN.md: contrast-safe colours (#16A34A and #D97706 fail with
+  text; use #15803D / #B45309), visible focus ring, accessibility rules
+- CLAUDE.md: decision-log line, marked PROPOSED for team confirmation
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01QpgoZ7sfdpVF29UJCEax5V
+---
+ CLAUDE.md             |  1 +
+ design/DESIGN.md      | 32 +++++++++++++++++++-------
+ docs/accessibility.md | 53 +++++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 78 insertions(+), 8 deletions(-)
+ create mode 100644 docs/accessibility.md
+
+diff --git a/CLAUDE.md b/CLAUDE.md
+index f106a57..1305d2f 100644
+--- a/CLAUDE.md
++++ b/CLAUDE.md
+@@ -76,6 +76,7 @@ H6. Invite code expiry, owner approval, member removal and the consent text work
+ | Kashrut | Recipe-level rule |
+ | Savings baseline | Average of the three chains |
+ | UI design | Stitch prototype in `design/` (reference only, mock data labelled "Test data"); app stays Streamlit |
++| Accessibility (PROPOSED, team to confirm) | Israeli standard IS 5568 level AA for every screen, plus a public accessibility statement; requirements and tests in `docs/accessibility.md`. Stitch prototypes fixed (0 axe violations) |
+ | Roommates household | V1.1, design in `docs/roommates_household.md`. Meals `together`/`solo` with portion size; strictest common allergen/diet/kashrut filter in code; owner builds and locks the plan; only the household total ceiling binds; leftover package split by use; join by expiring invite code with owner approval and own Auth0 accounts; V1 core "people" only multiplies quantities |
+ 
+ **Open**: cost per weekly plan (estimate after 50 generations); nutrition data source; testing the open-source price-file library.
+diff --git a/design/DESIGN.md b/design/DESIGN.md
+index ecf355f..973cd36 100644
+--- a/design/DESIGN.md
++++ b/design/DESIGN.md
+@@ -13,7 +13,7 @@ colors:
+   on-surface-variant: '#3e4a3d'
+   inverse-surface: '#213145'
+   inverse-on-surface: '#eaf1ff'
+-  outline: '#6e7b6c'
++  outline: '#5f6c5e'
+   outline-variant: '#bdcaba'
+   surface-tint: '#006e2d'
+   primary: '#006b2c'
+@@ -145,8 +145,8 @@ The visual language blends **Minimalism** with **Corporate / Modern** principles
+ 
+ The palette is built on a **light** color mode, prioritizing crisp white and light neutral surfaces to maximize legibility in bright outdoor or campus environments.
+ 
+-- **Primary (`#16A34A`):** A fresh, energetic green used for primary actions, savings highlights, best-price indicators, and active states.
+-- **Secondary (`#D97706`):** A subtle warm amber used sparingly for deal badges, budget alerts, and warm accents that echo local Jerusalem stone and sunlight.
++- **Primary (`#16A34A`):** A fresh, energetic green used for primary actions, savings highlights, best-price indicators, and active states. **Accessibility:** `#16A34A` is only 3.3:1 against white, so it must not carry text or white text. For buttons and green text use `#15803D` (5.0:1 with white) or the token `primary` `#006b2c` (6.7:1).
++- **Secondary (`#D97706`):** A subtle warm amber used sparingly for deal badges, budget alerts, and warm accents that echo local Jerusalem stone and sunlight. **Accessibility:** `#D97706` is only 3.2:1 against white: use it for fills and large shapes only. For amber text and icons use `#B45309` (5.0:1).
+ - **Neutral (`#64748B`):** A balanced slate neutral that anchors body text, secondary labels, and subtle dividers against crisp white (`#FFFFFF`) and soft off-white (`#F8FAFC`) backgrounds.
+ 
+ ### Usage Rules
+@@ -192,13 +192,13 @@ The design system uses a **Rounded** (`2`) shape language to reinforce a friendl
+ ## Components
+ 
+ ### Buttons
+-- **Primary Button:** Solid primary green (`#16A34A`) background, white `label-lg` text, `0.5rem` (or full-pill for key CTAs) radius, and `12px 20px` padding.
++- **Primary Button:** Solid primary green (`#15803D`, not `#16A34A`, see Accessibility) background, white `label-lg` text, `0.5rem` (or full-pill for key CTAs) radius, and `12px 20px` padding.
+ - **Secondary Button:** Soft tinted green (`rgba(22, 163, 74, 0.1)`) background with primary green text, or crisp white with a 1px low-contrast outline.
+ - **Touch Targets:** Minimum height of `44px` on mobile for comfortable thumb interaction.
+ 
+ ### Chips
+ - Used for dietary filters (e.g., "Kosher", "Vegetarian", "Under ₪15") and store selectors.
+-- Unselected chips use `#F1F5F9` background with `#475569` text; selected chips switch to primary green with white text.
++- Unselected chips use `#F1F5F9` background with `#475569` text; selected chips switch to primary green (`#15803D`) with white text. A selected chip must also change shape or show a check icon, not only its color.
+ 
+ ### Lists
+ - Grocery and ingredient lists use crisp white rows with `space-md` (16px) horizontal padding, `space-sm` (8px) vertical gaps, and subtle `1px` dividers (`#E2E8F0`).
+@@ -206,16 +206,32 @@ The design system uses a **Rounded** (`2`) shape language to reinforce a friendl
+ 
+ ### Checkboxes & Radio Buttons
+ - `20px × 20px` touch-friendly controls with `0.25rem` radius for checkboxes and full circle for radios.
+-- Checked states fill with primary green (`#16A34A`) and a crisp white checkmark.
++- Checked states fill with primary green (`#15803D`) and a crisp white checkmark. Every checkbox has a text label (visible, or `aria-label` naming the item).
+ 
+ ### Input Fields
+ - Crisp white background, `1px` neutral border (`#CBD5E1`), `0.5rem` radius, and `44px` minimum height.
+-- Focus state applies a `2px` primary green ring (`rgba(22, 163, 74, 0.25)`).
++- Focus state: a solid `3px` ring with at least 3:1 contrast (`#1A5FB4`, offset `2px`). The former translucent ring (`rgba(22, 163, 74, 0.25)`) is too faint to be seen. Every field has a visible label; the placeholder is not a label.
+ 
+ ### Cards
+ - Crisp white (`#FFFFFF`) surface, `1rem` (`rounded-lg`) radius, `space-md` (16px) internal padding, and subtle ambient shadow.
+ 
+ ### Product-Specific Components
+ - **Price Comparison Badge:** A compact pill badge highlighting the cheapest store in primary green (`Best Price: Rami Levy`) or a warm amber (`Save ₪4.50`) tag.
+-- **Budget Progress Bar:** A rounded `8px`-tall track (`#E2E8F0`) filled with primary green that transitions to warm amber (`#D97706`) when approaching 85% of the weekly student budget.
++- **Budget Progress Bar:** A rounded `8px`-tall track (`#E2E8F0`) filled with primary green that transitions to warm amber (`#D97706`) when approaching 85% of the weekly student budget. The state is always written in words too (e.g. "₪12 left", "₪8 over budget"): colour alone never carries the meaning.
+ - **Meal Plan Day Card:** Collapsible card displaying the day header, total estimated cost in `title-md`, and nested ingredient rows.
++
++## Accessibility (Israeli standard IS 5568, level AA)
++
++The app must meet **IS 5568 (ת"י 5568) at level AA**, based on WCAG. Requirements and the test
++procedure are in `docs/accessibility.md`. Design rules that follow from it:
++
++- **Contrast:** text at least 4.5:1 (3:1 for text 24px+ or 19px bold), icons and borders that
++  carry meaning at least 3:1. Checked values: `on-surface` on `surface` 16.3:1, `primary` `#006b2c`
++  with white 6.7:1, `outline` `#5f6c5e` (was `#6e7b6c`, 4.2:1) 5.3:1 on `surface`.
++- **Never disable zoom:** no `maximum-scale` or `user-scalable=no` in the viewport.
++- **Icons:** decorative Material Symbols get `aria-hidden="true"` (otherwise screen readers read
++  "water_drop"); an icon-only button gets an `aria-label` (e.g. "Notifications").
++- **Colour is never the only signal** (best price, budget state, selected chip).
++- **Visible focus** on every control; full keyboard use; touch targets at least 44px.
++- **Respect "reduce motion"** (`prefers-reduced-motion`).
++- Each screen has a unique `<title>` and one `h1`.
+diff --git a/docs/accessibility.md b/docs/accessibility.md
+new file mode 100644
+index 0000000..8bb362f
+--- /dev/null
++++ b/docs/accessibility.md
+@@ -0,0 +1,53 @@
++# Accessibility: Israeli standard IS 5568, level AA
++
++**Status:** proposal from the "interface and integration" side, for team review.
++Not yet in the spec; if accepted, add it to `MANAger_Product_Specification.md` (CLAUDE.md: the spec
++is the source of truth).
++
++## Legal basis (to verify)
++
++- Equal Rights for Persons with Disabilities Regulations (Accessibility Adjustments for Service),
++  2013 (תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013), regulation 35:
++  websites and apps must meet **IS 5568 (ת"י 5568) at level AA**, which is based on WCAG.
++- A public **accessibility statement** (הצהרת נגישות) is required.
++- Plain-language summary: Kol Zchut, "הנגשת אתרי אינטרנט ואפליקציות לאנשים עם מוגבלות".
++  **To verify by a team member**: that page blocks automated reading, so the exact WCAG version
++  required, the exemptions and the mandatory content of the statement were **not checked** against it.
++- Accessibility toolbars/plugins do not make a site compliant on their own.
++
++## Requirements for the Streamlit UI (build order step 5)
++
++| # | Requirement | How in Streamlit |
++|---|---|---|
++| A1 | Text contrast at least 4.5:1, meaningful icons/borders 3:1 | Theme colours from `design/DESIGN.md`; Streamlit captions have 60% opacity: override with CSS (`[data-testid="stCaptionContainer"] {opacity: 1}`) |
++| A2 | Page language declared (`lang="en"` in V1, `lang="he" dir="rtl"` on Hebrew text) | Streamlit sets `lang="en"`; mark Hebrew product names and addresses with `<span lang="he" dir="rtl">` |
++| A3 | Full keyboard use, visible focus | Native widgets; CSS `:focus-visible` ring 3px `#1A5FB4` |
++| A4 | Every control has a name | No icon-only buttons (`st.button("", icon=...)`): always a text label |
++| A5 | Decorative icons/emoji hidden from screen readers | `aria-hidden="true"` in custom HTML |
++| A6 | Colour never the only signal | Budget state, best price, price unknown: also in words |
++| A7 | Headings in order, one `h1` per page, unique page title | `st.title` / `st.Page(title=...)` |
++| A8 | Zoom allowed, reflow at 320px width | Default Streamlit layout; do not block zoom |
++| A9 | Links opening a new tab say so | Hidden text "(opens in a new tab)" |
++| A10 | Respect "reduce motion" | CSS `prefers-reduced-motion` |
++| A11 | Accessibility statement reachable from every screen, including before sign-in | A Streamlit page linked in the navigation |
++
++## How to test
++
++1. Automated: run **axe-core** (WCAG 2.0/2.1 A and AA rules) on every screen, target 0 violations.
++   The three Stitch prototypes in `design/stitch/` pass with 0 violations after this change
++   (tested with Tailwind compiled locally, mobile viewport 390px).
++2. Keyboard only: sign in, build a plan, swap a meal, open the list, check items, without a mouse.
++3. Screen reader: VoiceOver (iPhone/Mac) on the main flow.
++4. Before going public: review by a certified accessibility expert (מורשה נגישות שירות) if required.
++
++Automated tools find only part of the problems; steps 2 and 3 are required.
++
++## Accessibility statement draft (to publish in the app)
++
++> **הצהרת נגישות – MANAger**
++> אנחנו רוצים שכל אחד, כולל אנשים עם מוגבלות, יוכל להשתמש באפליקציה. האפליקציה פותחה לפי
++> התקן הישראלי ת"י 5568 ברמה AA. **מה עשינו:** [רשימה]. **מה עוד לא נגיש:** [רשימה].
++> **רכז/ת נגישות:** שם [ ], דוא"ל [ ], טלפון [ ]. **תאריך עדכון:** [ ].
++
++English version: same content. Fields in brackets are filled by the team; contact details will be
++public, so use a team address, not a personal phone number.
+-- 
+2.43.0
+
