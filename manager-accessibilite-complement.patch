@@ -1,0 +1,155 @@
+From 62f3bc05d7b228a9830506f6d64b383fbd26c961 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sun, 29 Nov 2026 09:19:14 +0000
+Subject: [PATCH] Accessibility: legal basis from Kol Zchut and statement draft
+
+- docs/accessibility.md: legal basis now taken from the Kol Zchut page
+  (who must comply, IS 5568 part 1, all content types, mobile-app
+  exemption only with a parallel accessible site, video, exemptions,
+  the four required parts of the accessibility statement)
+- docs/accessibility-statement.md: Hebrew and English draft with the
+  four required parts, including alternative ways to get information
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01QpgoZ7sfdpVF29UJCEax5V
+---
+ docs/accessibility-statement.md | 57 +++++++++++++++++++++++++++++++++
+ docs/accessibility.md           | 53 ++++++++++++++++++++----------
+ 2 files changed, 93 insertions(+), 17 deletions(-)
+ create mode 100644 docs/accessibility-statement.md
+
+diff --git a/docs/accessibility-statement.md b/docs/accessibility-statement.md
+new file mode 100644
+index 0000000..5811985
+--- /dev/null
++++ b/docs/accessibility-statement.md
+@@ -0,0 +1,57 @@
++# Accessibility statement (draft) / הצהרת נגישות (טיוטה)
++
++Fill the fields in [brackets] before publishing. Contact details will be public: use a team
++address, not a personal phone number. Keep the "last updated" date current.
++The four parts required by Kol Zchut are marked (1) to (4).
++
++---
++
++## הצהרת נגישות – MANAger
++
++אנחנו רוצים שכל אחד, כולל אנשים עם מוגבלות, יוכל להשתמש ב-MANAger: אנשים עיוורים ולקויי ראייה,
++חירשים וכבדי שמיעה, ואנשים עם מוגבלות קוגניטיבית או מוטורית.
++
++**(1) רמת הנגישות:** האתר הונגש לפי התקן הישראלי ת"י 5568 חלק 1, ברמה AA
++(המבוסס על ההנחיות הבינלאומיות לנגישות תכנים באינטרנט, WCAG).
++
++**(2) מה עשינו:**
++- ניגודיות צבעים מספקת לכל הטקסטים.
++- אפשר להשתמש באתר רק עם מקלדת, והפוקוס תמיד נראה.
++- לכל כפתור, שדה ותיבת סימון יש שם ברור, ואייקונים קישוטיים מוסתרים מקוראי מסך.
++- אפשר להגדיל את התצוגה בטלפון (הזום לא חסום).
++- מידע לא מועבר רק בצבע (למשל: מצב התקציב והמחיר הזול ביותר כתובים גם במילים).
++- כותרות מסודרות וכותרת ייחודית לכל מסך.
++- האתר מכבד את ההגדרה "הפחתת תנועה".
++
++**(3) מה עוד לא נגיש, ודרכים חלופיות:**
++- [לדוגמה: ממשק באנגלית בלבד בגרסה הראשונה; עברית תתווסף בגרסה 1.1.]
++- [לדוגמה: מפות וניווט הם שירות חיצוני (Google Maps).]
++- דרך חלופית: אפשר לפנות אלינו (פרטים למטה), ונשלח את תפריט השבוע ואת רשימת הקניות
++  בפורמט נגיש (טקסט פשוט או בדוא"ל).
++
++**(4) יצירת קשר בנושא נגישות:**
++נתקלתם בבעיה? נשמח לשמוע ולתקן.
++רכז/ת נגישות: [שם] · דוא"ל: [ ] · טלפון: [ ]
++
++תאריך עדכון ההצהרה: [ ]
++
++---
++
++## Accessibility statement – MANAger
++
++We want everyone, including people with disabilities, to be able to use MANAger.
++
++**(1) Level:** the site follows the Israeli standard IS 5568 part 1, level AA (based on WCAG).
++
++**(2) What we did:** sufficient colour contrast; full keyboard use with visible focus; every button,
++field and checkbox has a clear name, decorative icons are hidden from screen readers; zoom is
++allowed on phones; information is never given by colour alone; ordered headings and a unique
++title on every screen; "reduce motion" is respected.
++
++**(3) Not yet accessible, and alternatives:** [e.g. English-only interface in V1, Hebrew in V1.1;
++maps are an external service]. Alternative: contact us (below) and we will send your weekly plan
++and shopping list in an accessible format (plain text or by e-mail).
++
++**(4) Accessibility contact:** [name] · [e-mail] · [phone]
++
++Last updated: [date]
+diff --git a/docs/accessibility.md b/docs/accessibility.md
+index 8bb362f..6503aac 100644
+--- a/docs/accessibility.md
++++ b/docs/accessibility.md
+@@ -4,15 +4,38 @@
+ Not yet in the spec; if accepted, add it to `MANAger_Product_Specification.md` (CLAUDE.md: the spec
+ is the source of truth).
+ 
+-## Legal basis (to verify)
+-
+-- Equal Rights for Persons with Disabilities Regulations (Accessibility Adjustments for Service),
+-  2013 (תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013), regulation 35:
+-  websites and apps must meet **IS 5568 (ת"י 5568) at level AA**, which is based on WCAG.
+-- A public **accessibility statement** (הצהרת נגישות) is required.
+-- Plain-language summary: Kol Zchut, "הנגשת אתרי אינטרנט ואפליקציות לאנשים עם מוגבלות".
+-  **To verify by a team member**: that page blocks automated reading, so the exact WCAG version
+-  required, the exemptions and the mandatory content of the statement were **not checked** against it.
++## Legal basis
++
++Source: Kol Zchut, "הנגשת אתרי אינטרנט ואפליקציות לאנשים עם מוגבלות" (read from screenshots
++shared by the team on 2026-11-29; the page blocks automated reading).
++
++- Websites and apps that provide a **service to the public in Israel** (or information about such a
++  service) must be accessible to people with disabilities: blind and low-vision, deaf and
++  hard-of-hearing, cognitive and motor disabilities. This applies even if the site itself is not
++  Israeli. A site serving only people outside Israel is not covered.
++- Who must comply: private for-profit bodies (company, licensed business), public authorities, and
++  non-profits serving the public. **The obligation is on whoever operates or maintains the site,
++  not on whoever built it.**
++- **How:** an accessible site is one that applies the adjustments of the **Israeli standard IS 5568
++  part 1 (ת"י 5568 חלק 1)**, which adapts the international Web Content Accessibility Guidelines
++  (WCAG); a Hebrew translation of the guidelines exists. The level required by the regulations is
++  **AA** (regulation 35 of the 2013 service regulations; the level is not shown on the screenshots,
++  **to confirm** on the page or in the regulation text).
++- **All content** must be accessible: text, documents, images and video. Examples from the page:
++  for blind users, image descriptions and the ability to use links and forms; for motor
++  disabilities, full keyboard use; for deaf users, captions for videos and audio.
++- **Mobile apps:** smartphone and tablet apps must be accessible. There is an exemption for an app
++  **if an accessible website, adapted to mobile, gives the same service in parallel**, and the app
++  should link to that site where possible. MANAger is a mobile-first **website** (Streamlit), so
++  the site itself must be accessible.
++- **Video:** captions are required only for public authorities or bodies with average turnover
++  above 5 million NIS, for videos made after 25.10.2017 (not relevant to MANAger V1).
++- **Exemptions** may exist for: economic burden (not for public authorities), technological
++  impossibility, or a site with few participants. A student project should not rely on them.
++- An **accessibility statement** (הצהרת נגישות) must be published, giving: the level of
++  accessibility, how the site was made accessible, which services are not accessible **and the
++  alternative ways to get that information**, and a way to contact the operator about
++  accessibility problems. A draft is in `docs/accessibility-statement.md`.
+ - Accessibility toolbars/plugins do not make a site compliant on their own.
+ 
+ ## Requirements for the Streamlit UI (build order step 5)
+@@ -42,12 +65,8 @@ is the source of truth).
+ 
+ Automated tools find only part of the problems; steps 2 and 3 are required.
+ 
+-## Accessibility statement draft (to publish in the app)
+-
+-> **הצהרת נגישות – MANAger**
+-> אנחנו רוצים שכל אחד, כולל אנשים עם מוגבלות, יוכל להשתמש באפליקציה. האפליקציה פותחה לפי
+-> התקן הישראלי ת"י 5568 ברמה AA. **מה עשינו:** [רשימה]. **מה עוד לא נגיש:** [רשימה].
+-> **רכז/ת נגישות:** שם [ ], דוא"ל [ ], טלפון [ ]. **תאריך עדכון:** [ ].
++## Accessibility statement
+ 
+-English version: same content. Fields in brackets are filled by the team; contact details will be
+-public, so use a team address, not a personal phone number.
++A ready-to-fill draft (Hebrew and English) with the four required parts is in
++`docs/accessibility-statement.md`. Publish it as a page reachable from every screen, including
++before sign-in (requirement A11).
+-- 
+2.43.0
+
