@@ -143,6 +143,7 @@ ul.ingredients li b {white-space: nowrap; margin-left: 1rem;}
           border-top: 1px solid #F1E9DC; font-size: .88rem; color: var(--gris);}
 .magasin a {color: var(--terre); font-weight: 600; text-decoration: underline; white-space: nowrap;}
 .adresse {direction: rtl; unicode-bidi: plaintext;}
+.nom-he {margin: -0.9rem 0 0.5rem 1.9rem; color: #5A5148; font-size: 0.9rem;}
 </style>
 """
 

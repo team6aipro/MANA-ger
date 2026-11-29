@@ -44,11 +44,14 @@ st.markdown(f"""
 <h3>מה עוד לא נגיש במלואו</h3>
 <ul>
 <li>ממשק האפליקציה בצרפתית בלבד (שמות המוצרים מופיעים גם בעברית).</li>
-<li>ברשימת הקניות, שמות המוצרים בעברית לא מסומנים כעברית עבור קוראי מסך.</li>
 <li>חלק מהרכיבים מגיעים מספריית Streamlit, ואין לנו שליטה מלאה עליהם.</li>
 <li>מפות Google הן שירות חיצוני, והנגישות שלהן באחריות Google.</li>
 <li>האפליקציה עדיין לא נבדקה על ידי מורשה נגישות. זו גרסת הדגמה של פרויקט סטודנטים.</li>
 </ul>
+
+<h3>דרכים חלופיות לקבלת המידע</h3>
+<p>אם משהו באפליקציה אינו נגיש לכם, פנו אלינו (פרטים למטה) ונשלח לכם את תפריט השבוע ואת רשימת הקניות
+בפורמט נגיש, כטקסט פשוט או בדוא"ל. את רשימת הקניות אפשר גם להוריד בעצמכם כקובץ טקסט מעמוד „Courses".</p>
 
 <h3>רכז/ת נגישות</h3>
 <p>נתקלתם בבעיית נגישות? נשמח לשמוע ולתקן.<br>
@@ -69,9 +72,11 @@ clavier avec focus visible, lien « Aller au contenu », langue de la page décl
 hébreu marquées comme telles, icônes décoratives cachées aux lecteurs d'écran, boutons nommés,
 titres structurés, information jamais donnée par la seule couleur, liens « nouvel onglet » signalés,
 respect du réglage « réduire les animations ».</p>
-<p><b>Limites connues :</b> interface en français uniquement ; noms hébreux de la liste de courses
-non balisés ; certains composants Streamlit hors de notre contrôle ; Google Maps est un service
+<p><b>Limites connues :</b> interface en français uniquement ; certains composants Streamlit hors de notre contrôle ; Google Maps est un service
 externe ; pas encore d'audit par un expert certifié (מורשה נגישות) : c'est une démo étudiante.</p>
+<p><b>Moyens alternatifs :</b> si une partie de l'application n'est pas accessible pour vous, contactez-nous :
+nous vous enverrons le menu de la semaine et la liste de courses en format accessible (texte simple ou
+e-mail). La liste de courses peut aussi être téléchargée en fichier texte depuis la page « Courses ».</p>
 <p><b>Contact accessibilité :</b> {champ("coordinateur_nom")} · {champ("coordinateur_email")}
 · {champ("coordinateur_telephone")}<br>Mise à jour : {champ("date_mise_a_jour")}</p>
 </div>
