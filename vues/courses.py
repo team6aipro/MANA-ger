@@ -46,8 +46,10 @@ for rayon in sorted(rayons):
         st.markdown(f"**{rayon}**")
         for l in rayons[rayon]:
             prix = "prix inconnu" if l["cout"] is None else cx.shekels(l["cout"])
-            st.checkbox(f"{catalogue[l['id']]['emoji']} **{l['nom']}** · {l['a_acheter']} · {prix}  \n"
-                        f"{l['nom_he']}", key=f"achat_{semaine}_{l['id']}")
+            st.checkbox(f"{catalogue[l['id']]['emoji']} **{l['nom']}** · {l['a_acheter']} · {prix}",
+                        key=f"achat_{semaine}_{l['id']}")
+            # Nom hébreu hors du libellé : une case à cocher ne peut pas porter lang="he".
+            st.markdown(f'<div class="nom-he">{style.hebreu(l["nom_he"])}</div>', unsafe_allow_html=True)
 
 texte = f"Courses — {donnees.CHAINES[chaine]}\n" + "\n".join(
     f"[ ] {l['nom']} / {l['nom_he']} : {l['a_acheter']}" for l in pa["lignes"])
