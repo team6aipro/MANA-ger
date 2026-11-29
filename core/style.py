@@ -16,9 +16,31 @@ TYPES_PHOTOS = {".jpg": "jpeg", ".jpeg": "jpeg", ".png": "png", ".webp": "webp"}
 CSS = """
 <style>
 :root {
-  --terre: #C2562F; --terre-clair: #F6E3D8; --olive: #5E7A3A; --olive-clair: #E7EEDB;
-  --ciel: #3E6E8E; --ciel-clair: #DDE9F1; --pierre: #FBF7F0; --sable: #F1E9DC;
-  --encre: #2B2622; --gris: #7A7068; --ombre: 0 2px 10px rgba(60, 40, 20, .07);
+  /* Couleurs vérifiées : contraste >= 4,5:1 sur tous les fonds utilisés (WCAG AA / ת"י 5568) */
+  --terre: #A9441E; --terre-clair: #F6E3D8; --olive: #4A6129; --olive-clair: #E7EEDB;
+  --ciel: #2F5A75; --ciel-clair: #DDE9F1; --pierre: #FBF7F0; --sable: #F1E9DC;
+  --encre: #2B2622; --gris: #655C54; --ombre: 0 2px 10px rgba(60, 40, 20, .07);
+}
+
+/* ---------- Accessibilité ---------- */
+/* Texte lu par les lecteurs d'écran mais invisible à l'écran */
+.sr-only {position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+          overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;}
+/* Focus clavier toujours bien visible */
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible,
+[role="radio"]:focus-visible, [role="checkbox"]:focus-visible, [role="option"]:focus-visible,
+[tabindex]:focus-visible, summary:focus-visible {
+  outline: 3px solid #1A5FB4 !important; outline-offset: 2px !important;
+}
+/* Streamlit fournit déjà un lien « Skip to main content » en tête de page.
+   On masque ses petits liens d'ancre sur chaque titre : ils ajoutaient des arrêts
+   de tabulation inutiles (display:none les retire aussi du clavier et des lecteurs d'écran). */
+[data-testid="stHeaderActionElements"] {display: none !important;}
+/* Légendes Streamlit assez contrastées */
+[data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p {color: var(--gris) !important; opacity: 1 !important;}
+/* Pas d'animations pour qui les a désactivées dans son système */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {animation: none !important; transition: none !important; scroll-behavior: auto !important;}
 }
 .block-container {padding-top: 1.2rem; padding-bottom: 4rem; max-width: 760px;}
 header[data-testid="stHeader"] {background: transparent;}
@@ -63,7 +85,8 @@ header[data-testid="stHeader"] {background: transparent;}
 .t-vide {background: repeating-linear-gradient(45deg, #F1E9DC, #F1E9DC 8px, #F8F2E8 8px, #F8F2E8 16px);}
 .plat-info {flex: 1; min-width: 0;}
 .plat-jour {font-size: .75rem; text-transform: uppercase; letter-spacing: .07em; color: var(--terre); font-weight: 700;}
-.plat-nom {font-size: 1.08rem; font-weight: 700; line-height: 1.25; margin: .1rem 0 .3rem;}
+.plat-info .plat-nom {font-size: 1.08rem; font-weight: 700; line-height: 1.25; margin: .1rem 0 .3rem; padding: 0;
+                      letter-spacing: normal; font-family: inherit;}
 .plat-nom.fait {text-decoration: line-through; color: var(--gris);}
 .plat-prix {font-weight: 800; white-space: nowrap; font-size: 1rem;}
 .plat-prix small {display: block; font-weight: 400; color: var(--gris); font-size: .7rem; text-align: right;}
@@ -112,20 +135,36 @@ ul.ingredients li {display: flex; justify-content: space-between; padding: .45re
                    border-bottom: 1px dashed #E6DCCD;}
 ul.ingredients li b {white-space: nowrap; margin-left: 1rem;}
 .credit {font-size: .72rem; color: var(--gris); margin: -.5rem 0 .6rem; text-align: right;}
-.credit a {color: var(--gris);}
+.credit a {color: var(--gris); text-decoration: underline;}
 .astuce {background: #FFF6DB; border-radius: 14px; padding: .8rem 1rem; margin-top: .8rem;}
 
 /* Magasin */
 .magasin {display: flex; gap: .8rem; align-items: flex-start; margin-top: .55rem; padding-top: .55rem;
           border-top: 1px solid #F1E9DC; font-size: .88rem; color: var(--gris);}
-.magasin a {color: var(--terre); font-weight: 600; text-decoration: none; white-space: nowrap;}
+.magasin a {color: var(--terre); font-weight: 600; text-decoration: underline; white-space: nowrap;}
 .adresse {direction: rtl; unicode-bidi: plaintext;}
 </style>
 """
 
 
+NOUVEL_ONGLET = '<span class="sr-only"> (s\'ouvre dans un nouvel onglet)</span>'
+
+
 def appliquer() -> None:
     st.html(CSS)  # st.html : le CSS est injecté tel quel (pas d'interprétation Markdown)
+    # Langue de la page = français (Streamlit met « en » par défaut) : les lecteurs
+    # d'écran prononcent alors le texte avec la bonne voix.
+    st.html("<script>document.documentElement.lang = 'fr';</script>", unsafe_allow_javascript=True)
+
+
+def deco(texte: str) -> str:
+    """Emoji décoratif : caché aux lecteurs d'écran (sinon ils lisent « visage souriant »...)."""
+    return f'<span aria-hidden="true">{texte}</span>'
+
+
+def hebreu(texte: str) -> str:
+    """Texte en hébreu, marqué comme tel (langue + sens de lecture)."""
+    return f'<span lang="he" dir="rtl">{html.escape(texte)}</span>'
 
 
 def entete(titre: str, sous_titre: str = "") -> None:
@@ -161,19 +200,19 @@ def credit_photo(id_recette: str) -> str:
         return ""
     return (f'<div class="credit">Photo : {html.escape(c["auteur"])} · '
             f'<a href="{html.escape(c["page"])}" target="_blank" rel="noopener">{html.escape(c["licence"])}, '
-            f'Wikimedia Commons</a></div>')
+            f'Wikimedia Commons{NOUVEL_ONGLET}</a></div>')
 
 
 def visuel(recette: dict | None, cacherout: str, catalogue: dict) -> str:
     """HTML du carré illustré d'un plat (photo si disponible)."""
     if recette is None:
-        return '<div class="plat-visuel t-vide"><span class="e">🍽️</span></div>'
+        return '<div class="plat-visuel t-vide" aria-hidden="true"><span class="e">🍽️</span></div>'
     photo = _photo_base64(recette["id"])
     if photo:
-        return (f'<div class="plat-visuel t-{cacherout}"><img alt="" '
+        return (f'<div class="plat-visuel t-{cacherout}" aria-hidden="true"><img alt="" '
                 f'src="data:image/{photo[0]};base64,{photo[1]}"></div>')
     mini = "".join(catalogue[i["id"]].get("emoji", "") for i in recette["ingredients"][:3] if i["id"] in catalogue)
-    return (f'<div class="plat-visuel t-{cacherout}"><span class="e">{recette.get("emoji", "🍽️")}</span>'
+    return (f'<div class="plat-visuel t-{cacherout}" aria-hidden="true"><span class="e">{recette.get("emoji", "🍽️")}</span>'
             f'<span class="mini">{mini}</span></div>')
 
 
@@ -181,18 +220,21 @@ def visuel_grand(recette: dict, catalogue: dict) -> str:
     """Contenu de la grande image d'en-tête d'une fiche recette."""
     photo = _photo_base64(recette["id"])
     if photo:
-        return f'<img alt="" src="data:image/{photo[0]};base64,{photo[1]}">'
+        return f'<img alt="Photo : {html.escape(recette["nom"])}" src="data:image/{photo[0]};base64,{photo[1]}">'
     mini = "".join(catalogue[i["id"]].get("emoji", "") for i in recette["ingredients"][:5] if i["id"] in catalogue)
-    return f'<span class="e">{recette.get("emoji", "🍽️")}</span><span class="mini">{mini}</span>'
+    return (f'<span class="e" aria-hidden="true">{recette.get("emoji", "🍽️")}</span>'
+            f'<span class="mini" aria-hidden="true">{mini}</span>')
 
 
 def bloc_magasin(m: dict | None, lien_itineraire: str = "") -> str:
     """Ligne « adresse + itinéraire » d'un magasin (adresse publiée par la chaîne)."""
     if m is None:
         return ""
-    lien = (f'<a href="{lien_itineraire}" target="_blank" rel="noopener">📍 Itinéraire</a>'
+    lien = (f'<a href="{lien_itineraire}" target="_blank" rel="noopener">{deco("📍 ")}Itinéraire'
+            f'<span class="sr-only"> vers ce magasin avec Google Maps</span>{NOUVEL_ONGLET}</a>'
             if lien_itineraire else "")
-    return (f'<div class="magasin"><span style="flex:1"><span class="adresse">{html.escape(m["nom"])} · '
+    return (f'<div class="magasin"><span style="flex:1"><span class="sr-only">Adresse : </span>'
+            f'<span class="adresse" lang="he" dir="rtl">{html.escape(m["nom"])} · '
             f'{html.escape(m["adresse"])}</span></span>{lien}</div>')
 
 
@@ -200,13 +242,13 @@ def chips(props: dict, minutes: int | None = None, ia: bool = False) -> str:
     noms = {"parve": "Parvé", "halavi": "Halavi", "bassari": "Bassari"}
     out = [f'<span class="chip {props["cacherout"]}">{noms.get(props["cacherout"], "?")}</span>']
     if props["vegetarien"]:
-        out.append('<span class="chip">🌱 Végé</span>')
+        out.append(f'<span class="chip">{deco("🌱 ")}Végé<span class="sr-only">tarien</span></span>')
     if props["sans_gluten"]:
         out.append('<span class="chip">Sans gluten</span>')
     if minutes:
-        out.append(f'<span class="chip">⏱ {minutes} min</span>')
+        out.append(f'<span class="chip">{deco("⏱ ")}<span class="sr-only">Durée : </span>{minutes} min</span>')
     if ia:
-        out.append('<span class="chip">🤖 IA</span>')
+        out.append(f'<span class="chip">{deco("🤖 ")}<span class="sr-only">Recette créée par l\'</span>IA</span>')
     return f'<div class="chips">{"".join(out)}</div>'
 
 
@@ -215,16 +257,17 @@ def carte_plat(jour: str, recette: dict | None, props: dict | None, catalogue: d
     """HTML complet de l'en-tête d'une carte de plat."""
     if recette is None:
         return (f'<div class="plat">{visuel(None, "vide", catalogue)}<div class="plat-info">'
-                f'<div class="plat-jour">{jour}</div><div class="plat-nom fait">Pas de dîner prévu</div>'
+                f'<div class="plat-jour">{jour}</div><h3 class="plat-nom fait">Pas de dîner prévu</h3>'
                 '</div></div>')
     nom = html.escape(recette["nom"])  # le nom peut venir de l'IA : on l'échappe
-    coche = "✅ " if cuisine else ""
+    coche = (deco("✅ ") + '<span class="sr-only">Déjà cuisiné : </span>') if cuisine else ""
     return (f'<div class="plat">{visuel(recette, props["cacherout"], catalogue)}'
             f'<div class="plat-info">'
             + (f'<div class="plat-jour">{jour}</div>' if jour else "")
-            + f'<div class="plat-nom{" fait" if cuisine else ""}">{coche}{nom}</div>'
+            + f'<h3 class="plat-nom{" fait" if cuisine else ""}">{coche}{nom}</h3>'
             f'{chips(props, recette.get("minutes"), recette.get("source") == "ia")}</div>'
-            + (f'<div class="plat-prix">{prix}<small>{sous_prix}</small></div>' if prix else "")
+            + (f'<div class="plat-prix"><span class="sr-only">Coût : </span>{prix}<small>{sous_prix}</small></div>'
+               if prix else "")
             + "</div>")
 
 
@@ -234,11 +277,11 @@ def carte(html_interne: str, classe: str = "") -> None:
 
 def jauge_budget(cout: float, budget: float, texte_cout: str, texte_reste: str) -> None:
     ratio = 0 if budget <= 0 else cout / budget
-    couleur = "#5E7A3A" if ratio <= 0.85 else ("#D98E04" if ratio <= 1 else "#B3261E")
+    couleur = "#4A6129" if ratio <= 0.85 else ("#D98E04" if ratio <= 1 else "#B3261E")
     reste = budget - cout
     phrase = (f'<span class="vert">Il reste {texte_reste}</span>' if reste >= 0
               else f'<span class="rouge">Dépassement de {texte_reste}</span>')
     carte(f'<div class="carte-titre">Coût du menu</div>'
           f'<div class="carte-valeur">{texte_cout}</div>'
-          f'<div class="jauge"><div style="width:{min(ratio, 1) * 100:.0f}%;background:{couleur}"></div></div>'
+          f'<div class="jauge" aria-hidden="true"><div style="width:{min(ratio, 1) * 100:.0f}%;background:{couleur}"></div></div>'
           f'<div class="carte-sous">{phrase} sur votre budget</div>')

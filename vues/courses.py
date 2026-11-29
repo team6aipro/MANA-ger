@@ -47,7 +47,7 @@ for rayon in sorted(rayons):
         for l in rayons[rayon]:
             prix = "prix inconnu" if l["cout"] is None else cx.shekels(l["cout"])
             st.checkbox(f"{catalogue[l['id']]['emoji']} **{l['nom']}** · {l['a_acheter']} · {prix}  \n"
-                        f":gray[{l['nom_he']}]", key=f"achat_{semaine}_{l['id']}")
+                        f"{l['nom_he']}", key=f"achat_{semaine}_{l['id']}")
 
 texte = f"Courses — {donnees.CHAINES[chaine]}\n" + "\n".join(
     f"[ ] {l['nom']} / {l['nom_he']} : {l['a_acheter']}" for l in pa["lignes"])

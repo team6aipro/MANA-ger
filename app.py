@@ -3,7 +3,7 @@ import streamlit as st
 
 from core import auth, style
 
-VERSION = "4"
+VERSION = "5"
 
 st.set_page_config(page_title="Panier de la semaine", page_icon="🥙", layout="centered")
 style.appliquer()
@@ -16,7 +16,7 @@ def page_connexion():
     st.markdown('<div class="entete"><h1 class="marque">Panier <b>de la semaine</b></h1>'
                 "<p>7 dîners pour votre budget d'étudiant, et le supermarché le moins cher de Jérusalem.</p></div>",
                 unsafe_allow_html=True)
-    st.markdown('<div class="mosaique">' + "".join(f'<div class="{c}">{e}</div>' for e, c in MOSAIQUE)
+    st.markdown('<div class="mosaique" aria-hidden="true">' + "".join(f'<div class="{c}">{e}</div>' for e, c in MOSAIQUE)
                 + "</div>", unsafe_allow_html=True)
     st.markdown("""
 <div class="etapes">
@@ -48,8 +48,14 @@ def page_connexion():
 
 utilisateur = auth.utilisateur_courant()
 if utilisateur is None:
-    st.navigation([st.Page(page_connexion, title="Connexion", icon="🔑")], position="hidden").run()
-    st.caption(f"Version {VERSION}")
+    page_acc = st.Page("vues/accessibilite.py", title="Accessibilité", icon=":material/accessibility:")
+    page = st.navigation([st.Page(page_connexion, title="Connexion", icon="🔑", default=True), page_acc],
+                         position="hidden")
+    page.run()
+    st.divider()
+    with st.container(horizontal=True):
+        st.page_link(page_acc, label="Accessibilité · הצהרת נגישות", icon=":material/accessibility:")
+        st.caption(f"Version {VERSION}")
     st.stop()
 
 st.session_state["utilisateur"] = utilisateur
@@ -61,15 +67,16 @@ pages = [
     st.Page("vues/courses.py", title="Courses", icon=":material/shopping_cart:"),
     st.Page("vues/preferences.py", title="Profil", icon=":material/tune:"),
 ]
-page = st.navigation(pages, position="hidden")
+page_acc = st.Page("vues/accessibilite.py", title="Accessibilité", icon=":material/accessibility:")
+page = st.navigation(pages + [page_acc], position="hidden")
 
 # Barre de navigation maison : toujours visible, même sur téléphone.
 with st.container(horizontal=True, key="nav", gap="small"):
-    for i, p in enumerate(pages):
+    for i, p in enumerate(pages + [page_acc]):
         actif = p.url_path == page.url_path
         with st.container(key="navactif" if actif else f"nav{i}", width="content"):
             st.page_link(p, label=p.title, icon=p.icon)
-    if st.button("", icon=":material/logout:", help=f"Se déconnecter ({utilisateur['email']})",
+    if st.button("Quitter", icon=":material/logout:", help=f"Se déconnecter ({utilisateur['email']})",
                  type="tertiary"):
         auth.deconnexion()
 

@@ -115,7 +115,7 @@ for i, plat in enumerate(plats):
             st.button("Cuisiné" if not plat["cuisine"] else "Annuler", key=f"cu{i}",
                       icon=":material/check_circle:" if not plat["cuisine"] else ":material/undo:",
                       on_click=modifier, args=("cuisine", i))
-            st.button("", key=f"rt{i}", icon=":material/delete:", help="Retirer ce plat",
+            st.button("Retirer", key=f"rt{i}", icon=":material/delete:", help="Retirer ce plat du menu",
                       on_click=modifier, args=("retirer", i))
 
 st.caption("Le coût du menu compte les paquets entiers à acheter ; le prix « estimé » d'un plat ne compte "

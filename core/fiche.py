@@ -41,25 +41,25 @@ def afficher(recette: dict, nb: int, catalogue: dict, prix_txt: str) -> None:
     tuiles.append(("👥", "Pour", f"{nb} pers."))
     tuiles.append(("💰", "Coût estimé", prix_txt))
     st.markdown('<div class="tuiles">' + "".join(
-        f'<div><span>{e}</span><small>{t}</small><b>{v}</b></div>' for e, t, v in tuiles) + "</div>",
+        f'<div><span aria-hidden="true">{e}</span><small>{t}</small><b>{v}</b></div>' for e, t, v in tuiles) + "</div>",
         unsafe_allow_html=True)
 
-    st.markdown(f"#### Ingrédients · {nb} personne{'s' if nb > 1 else ''}")
+    st.markdown(f"### Ingrédients · {nb} personne{'s' if nb > 1 else ''}")
     lignes = []
     for ing in recette["ingredients"]:
         f = catalogue[ing["id"]]
         q = quantite_lisible(ing["quantite"] * nb, f["unite"])
-        lignes.append(f'<li><span>{f["emoji"]} {html.escape(f["nom_fr"])}</span><b>{q}</b></li>')
+        lignes.append(f'<li><span>{style.deco(f["emoji"] + " ")}{html.escape(f["nom_fr"])}</span><b>{q}</b></li>')
     st.markdown(f'<ul class="ingredients">{"".join(lignes)}</ul>', unsafe_allow_html=True)
     st.caption("Sel, poivre et eau : supposés déjà à la maison.")
 
-    st.markdown("#### Préparation")
+    st.markdown("### Préparation")
     st.caption("Cochez les étapes au fur et à mesure.")
     for n, etape in enumerate(recette["etapes"], 1):
         st.checkbox(f"**{n}.** {etape}", key=f"etape_{recette['id']}_{n}")
 
     if recette.get("astuce"):
-        st.markdown(f'<div class="astuce">💡 <b>Astuce</b> · {html.escape(recette["astuce"])}</div>',
+        st.markdown(f'<div class="astuce">{style.deco("💡 ")}<b>Astuce</b> · {html.escape(recette["astuce"])}</div>',
                     unsafe_allow_html=True)
 
 

@@ -32,7 +32,7 @@ recettes = cx.recettes()
 aujourdhui = (date.today().weekday() + 1) % 7
 plat = plats[aujourdhui]
 recette = recettes.get(plat["recette_id"])
-st.markdown('<div class="carte-titre" style="margin:.2rem 0 .4rem">Ce soir</div>', unsafe_allow_html=True)
+st.markdown('<h2 class="carte-titre" style="margin:.2rem 0 .4rem;padding:0">Ce soir</h2>', unsafe_allow_html=True)
 style.carte(style.carte_plat(menu.JOURS[aujourdhui], recette,
                              regles.proprietes(recette, catalogue) if recette else None,
                              catalogue, cuisine=plat["cuisine"]))

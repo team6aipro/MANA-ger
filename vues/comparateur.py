@@ -36,8 +36,9 @@ for n, ch in enumerate(classement):
         ecart = "le moins cher"
     else:
         ecart = f"+{cx.shekels(pa['total'] - meilleur)}"
-    style.carte(f'<div class="rang"><span class="medaille">{medailles[n] if not pa["manquants"] else "⚠️"}</span>'
-                f'<span class="nom">{donnees.CHAINES[ch]}</span>'
+    style.carte(f'<div class="rang"><span class="medaille" aria-hidden="true">{medailles[n] if not pa["manquants"] else "⚠️"}</span>'
+                + (f'<span class="sr-only">Rang {n + 1} :</span>' if not pa["manquants"] else "")
+                + f'<span class="nom">{donnees.CHAINES[ch]}</span>'
                 f'<span class="prix">{cx.shekels(pa["total"])}<span class="ecart">{ecart}</span></span></div>'
                 + style.bloc_magasin(m := magasins.trouver(ch, prefs["magasins"].get(ch)),
                                      magasins.lien_itineraire(m) if m else ""),

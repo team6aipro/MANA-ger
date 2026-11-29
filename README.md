@@ -27,6 +27,8 @@ Shufersal / Rami Levy / Osher Ad.
 | `scripts/maj_magasins.py` | Récupère tous les magasins de Jérusalem (adresses officielles) |
 | `core/fiche.py` | Fiche recette (temps, ingrédients, étapes) |
 | `core/magasins.py` | Magasins et liens Google Maps |
+| `vues/accessibilite.py` | Déclaration d'accessibilité (הצהרת נגישות) |
+| `data/accessibilite.json` | **À remplir** : contact du/de la responsable accessibilité |
 | `tests/` | Tests automatiques (`pytest`) |
 
 ## Étape 1 — Installer et lancer (mode démo)
@@ -98,3 +100,20 @@ python scripts/tester_sources_prix.py
 
 Envoyez le résultat : on décidera ensemble comment brancher les vrais prix
 (choix des codes-barres dans le catalogue, cache une fois par jour, promotions « club » ignorées).
+
+## Accessibilité (norme israélienne IS 5568, niveau AA)
+
+L'app vise la norme **ת"י 5568 niveau AA** (fondée sur WCAG), exigée par les
+*תקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013*.
+
+Fait et vérifié (outil **axe-core** : 0 erreur sur les 11 écrans ; test clavier complet) :
+contrastes ≥ 4,5:1, focus clavier visible, navigation 100 % clavier, langue de la page
+(`fr`) et adresses hébraïques balisées `lang="he"`, emojis décoratifs cachés aux lecteurs
+d'écran, boutons nommés (plus de boutons « icône seule »), titres structurés, liens
+« nouvel onglet » signalés, réglage « réduire les animations » respecté, et une page
+**Déclaration d'accessibilité** accessible depuis chaque écran.
+
+**À faire par l'équipe :** remplir `data/accessibilite.json` (nom, e-mail et téléphone
+du/de la responsable accessibilité), puis faire relire la déclaration en hébreu.
+Un audit automatique ne remplace pas un contrôle humain (lecteur d'écran VoiceOver/NVDA,
+idéalement par un מורשה נגישות).
