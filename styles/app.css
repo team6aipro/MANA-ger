@@ -457,3 +457,35 @@ pre code, [data-testid="stCode"] * {font-size: .875rem !important;}
 .tuiles > div > span {font-size: 1.6rem;}
 .tuiles b {font-size: 1.15rem;}
 .astuce {border-radius: 20px; padding: 1rem 1.2rem; font-size: 1rem;}
+
+/* ===== Accueil v3 ===== */
+.soir {display: grid; grid-template-columns: 1.1fr 1fr; border-radius: 30px; overflow: hidden; background: var(--carte); box-shadow: 0 22px 50px rgba(60,40,20,.2); margin-bottom: .6rem;}
+.soir-visuel {min-height: 340px; display: flex; align-items: center; justify-content: center; position: relative; background: linear-gradient(135deg, #E4EDD6, #CBDDB0);}
+.soir.t-bassari .soir-visuel {background: linear-gradient(135deg, #FADADA, #F0B4B4);}
+.soir.t-halavi .soir-visuel {background: linear-gradient(135deg, #DCEAF7, #B9D3EE);}
+.soir-visuel img {position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;}
+.soir-visuel .e {font-size: 9rem; filter: drop-shadow(0 12px 18px rgba(0,0,0,.25));}
+.soir-visuel .mini {position: absolute; bottom: 14px; left: 18px; font-size: 1.6rem; letter-spacing: 4px;}
+.soir-texte {padding: 2rem 2rem; display: flex; flex-direction: column; justify-content: center; gap: .6rem;}
+.soir-etiquette {align-self: flex-start; background: var(--terre); color: #fff; font-weight: 700; font-size: .9rem; padding: .3rem .9rem; border-radius: 999px;}
+.soir-texte h2 {font-size: clamp(1.8rem, 3.4vw, 2.6rem); line-height: 1.1; font-weight: 800; letter-spacing: -.03em; margin: 0; padding: 0;}
+.soir-texte p {margin: 0; color: var(--gris); font-size: 1.1rem;}
+.soir-infos {display: flex; flex-wrap: wrap; gap: .5rem; list-style: none; padding: 0 !important; margin: .4rem 0 0;}
+.soir-infos li {background: var(--sable); border-radius: 999px; padding: .3rem .9rem; font-weight: 600; margin: 0;}
+@media (max-width: 800px) {.soir {grid-template-columns: 1fr;} .soir-visuel {min-height: 220px;} .soir-visuel .e {font-size: 6rem;} .soir-texte {padding: 1.2rem;}}
+.st-key-actions_accueil {margin: .2rem 0 1.4rem;}
+.kpis {display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-bottom: 1.4rem;}
+.kpi {background: var(--carte); border-radius: 24px; box-shadow: var(--ombre-forte); padding: 1.1rem 1.3rem; display: flex; flex-direction: column; gap: .2rem; position: relative;}
+.kpi small {color: var(--gris); font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .85rem;}
+.kpi b {font-size: 2rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.15;}
+.kpi em {font-style: normal; color: var(--gris); font-size: .95rem;}
+.kpi .kpi-e {position: absolute; top: 1rem; right: 1.2rem; font-size: 1.8rem;}
+.kpi a {font-weight: 700; margin-top: .2rem;}
+.semaine-grille {display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: .6rem; list-style: none; padding: 0 !important; margin: 0 0 1.4rem;}
+.jour-tuile {background: var(--carte); border-radius: 20px; box-shadow: var(--ombre); padding: .8rem .4rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: .2rem; margin: 0; min-width: 0;}
+.jour-tuile .jt-jour {font-weight: 800; font-size: .95rem; text-transform: uppercase; letter-spacing: .05em; color: var(--gris);}
+.jour-tuile .jt-e {font-size: 2.2rem;}
+.jour-tuile .jt-nom {font-size: .875rem; line-height: 1.2; font-weight: 600; overflow-wrap: anywhere;}
+.jour-tuile.fait {background: var(--ok-bg);}
+.jour-tuile.auj {box-shadow: 0 0 0 3px var(--terre), 0 10px 22px rgba(143,51,20,.25);}
+@media (max-width: 800px) {.semaine-grille {grid-template-columns: repeat(2, minmax(0, 1fr));}}

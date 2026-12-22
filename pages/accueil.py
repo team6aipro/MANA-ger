@@ -48,79 +48,81 @@ for i, p in enumerate(plats):
     )
 nb_plats = sum(p["recette_id"] is not None for p in plats)
 nb_cuisines = sum(p["recette_id"] is not None and p["cuisine"] for p in plats)
-st.markdown(f'<ol class="semaine" aria-label="Votre semaine">{"".join(pastilles)}</ol>', unsafe_allow_html=True)
-st.progress(nb_cuisines / nb_plats if nb_plats else 0.0, text=f"{nb_cuisines} / {nb_plats} dîners cuisinés")
+besoins = calculs.besoins_semaine(plats, recettes, prefs["nb_personnes"])
+comp = calculs.comparer_chaines(besoins, catalogue, prix_chaines)
 
-gauche, droite = st.columns([3, 2], gap="medium")
+# --- Héros : le dîner de ce soir en grand ---
+plat = plats[aujourdhui]
+recette = recettes.get(plat["recette_id"])
+if recette:
+    props = regles.proprietes(recette, catalogue)
+    cout = cx.cout_portion_txt(recette, catalogue, prix_chaines)
+    st.markdown(
+        f'<section class="soir t-{props["cacherout"]}" aria-label="Dîner de ce soir">'
+        f'<div class="soir-visuel">{carte_recette.visuel_grand(recette, catalogue)}</div>'
+        '<div class="soir-texte"><span class="soir-etiquette">Ce soir · '
+        f"{menu.JOURS[aujourdhui]}</span>"
+        f"<h2>{html.escape(recette['nom'])}</h2>"
+        f"<p>{html.escape(recette.get('description', ''))}</p>"
+        f'<ul class="soir-infos"><li>⏱ {recette.get("minutes", "?")} min</li><li>💰 {cout} par portion</li>'
+        f"<li>{'✅ Déjà cuisiné' if plat['cuisine'] else '🍽️ À cuisiner'}</li></ul></div></section>",
+        unsafe_allow_html=True,
+    )
+    with st.container(key="actions_accueil"):
+        if st.button("Voir la recette de ce soir", icon=":material/menu_book:", type="primary"):
+            fiche.ouvrir(recette, prefs["nb_personnes"], catalogue, cout, semaine, True)
+else:
+    theme.etat_vide("🌙", "Pas de dîner prévu ce soir", "Ajoutez-en un depuis le menu.")
 
-with gauche:
-    plat = plats[aujourdhui]
-    recette = recettes.get(plat["recette_id"])
-    st.markdown('<h2 class="titre-section">Ce soir</h2>', unsafe_allow_html=True)
-    with st.container(key="jour_auj_accueil"):
-        st.markdown(
-            carte_recette.carte_jour(
-                menu.JOURS[aujourdhui],
-                recette,
-                regles.proprietes(recette, catalogue) if recette else None,
-                catalogue,
-                cout=cx.cout_portion_txt(recette, catalogue, prix_chaines) if recette else "",
-                cuisine=plat["cuisine"],
-                aujourdhui=True,
-            ),
-            unsafe_allow_html=True,
-        )
-        if recette:
-            with st.container(key="actions_accueil"):
-                if st.button(
-                    "Voir la recette de ce soir", icon=":material/menu_book:", type="primary", width="stretch"
-                ):
-                    fiche.ouvrir(
-                        recette,
-                        prefs["nb_personnes"],
-                        catalogue,
-                        cx.cout_portion_txt(recette, catalogue, prix_chaines),
-                        semaine,
-                        True,
-                    )
+# --- Trois chiffres clés ---
+tuiles = []
+if comp["moins_chere"]:
+    total = comp["paniers"][comp["moins_chere"]]["total"]
+    m = magasins.trouver(comp["moins_chere"], prefs["magasins"].get(comp["moins_chere"]))
+    pct = min(total / prefs["budget"], 1) * 100 if prefs["budget"] else 0
+    tuiles.append(
+        f'<div class="kpi"><span class="kpi-e" aria-hidden="true">💰</span><small>Courses de la semaine</small>'
+        f"<b>{cx.shekels(total)}</b>"
+        f'<div class="jauge" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{pct:.0f}" '
+        f'aria-label="Part du budget"><div class="ok" style="width:{pct:.0f}%"></div></div>'
+        f"<em>sur {cx.shekels(prefs['budget'])} de budget</em></div>"
+    )
+    tuiles.append(
+        f'<div class="kpi"><span class="kpi-e" aria-hidden="true">🏆</span><small>Magasin conseillé</small>'
+        f"<b>{html.escape(donnees.CHAINES[comp['moins_chere']])}</b>"
+        f"<em>{cx.shekels(comp['economie'])} économisés</em>"
+        + (f'<a href="{magasins.lien_itineraire(m)}" target="_blank" rel="noopener">Itinéraire ↗</a>' if m else "")
+        + "</div>"
+    )
+tuiles.append(
+    f'<div class="kpi"><span class="kpi-e" aria-hidden="true">👨‍🍳</span><small>Dîners cuisinés</small>'
+    f"<b>{nb_cuisines} / {nb_plats}</b>"
+    f'<div class="jauge" role="progressbar" aria-valuemin="0" aria-valuemax="100" '
+    f'aria-valuenow="{(nb_cuisines / nb_plats * 100) if nb_plats else 0:.0f}" aria-label="Dîners cuisinés">'
+    f'<div class="ok" style="width:{(nb_cuisines / nb_plats * 100) if nb_plats else 0:.0f}%"></div></div>'
+    "<em>cette semaine</em></div>"
+)
+st.markdown(f'<div class="kpis">{"".join(tuiles)}</div>', unsafe_allow_html=True)
 
-with gauche:
-    lignes = []
-    for d in (1, 2):
-        j = aujourdhui + d
-        if j > 6:
-            continue
-        r = recettes.get(plats[j]["recette_id"])
-        nom_r = html.escape(r["nom"]) if r else "Pas de dîner prévu"
-        quand = "Demain" if d == 1 else "Après-demain"
-        lignes.append(
-            f"<li><span><small>{quand} · {menu.JOURS[j]}</small><b>{nom_r}</b></span>"
-            + (f"<small>{cx.cout_portion_txt(r, catalogue, prix_chaines)}</small>" if r else "")
-            + "</li>"
-        )
-    if lignes:
-        st.markdown('<h2 class="titre-section">Les prochains dîners</h2>', unsafe_allow_html=True)
-        st.markdown(f'<ul class="prochains">{"".join(lignes)}</ul>', unsafe_allow_html=True)
+# --- La semaine, jour par jour ---
+jours = []
+for i, p in enumerate(plats):
+    r = recettes.get(p["recette_id"])
+    etat = "vide" if r is None else ("fait" if p["cuisine"] else "prevu")
+    texte = {"vide": "pas de dîner", "fait": "cuisiné", "prevu": "prévu"}[etat]
+    auj = " auj" if i == aujourdhui else ""
+    suite = ", aujourd'hui" if i == aujourdhui else ""
+    nom_r = html.escape(r["nom"]) if r else "—"
+    jours.append(
+        f'<li class="jour-tuile {etat}{auj}"><span class="jt-jour" aria-hidden="true">{menu.JOURS[i][:3]}</span>'
+        f'<span class="jt-e" aria-hidden="true">{(r or {}).get("emoji", "·")}</span>'
+        f'<span class="jt-nom">{nom_r}</span>'
+        f'<span class="sr-only">{menu.JOURS[i]} : {texte}{suite}</span></li>'
+    )
+st.markdown('<h2 class="titre-section">Votre semaine</h2>', unsafe_allow_html=True)
+st.markdown(f'<ol class="semaine-grille" aria-label="Votre semaine">{"".join(jours)}</ol>', unsafe_allow_html=True)
 
-with droite:
-    besoins = calculs.besoins_semaine(plats, recettes, prefs["nb_personnes"])
-    comp = calculs.comparer_chaines(besoins, catalogue, prix_chaines)
-    if comp["moins_chere"]:
-        total = comp["paniers"][comp["moins_chere"]]["total"]
-        theme.badge_budget(total, prefs["budget"], cx.shekels(total), cx.shekels(prefs["budget"]))
-        theme.carte(
-            f'<div class="carte-titre">Magasin conseillé</div>'
-            f'<div class="carte-valeur">🏆 {html.escape(donnees.CHAINES[comp["moins_chere"]])}</div>'
-            f'<div class="carte-sous">{cx.shekels(comp["economie"])} économisés par rapport à '
-            f'{donnees.CHAINES[comp["plus_chere"]]}</div>'
-            + carte_recette.bloc_magasin(
-                m := magasins.trouver(comp["moins_chere"], prefs["magasins"].get(comp["moins_chere"])),
-                magasins.lien_itineraire(m) if m else "",
-            ),
-            "gagnant",
-        )
-    st.markdown('<h2 class="titre-section">Raccourcis</h2>', unsafe_allow_html=True)
-    with st.container(key="raccourcis"):
-        st.page_link("pages/menu_semaine.py", label="Voir le menu", icon=":material/restaurant:")
-        st.page_link("pages/courses.py", label="Liste de courses", icon=":material/shopping_cart:")
-        st.page_link("pages/decouvrir.py", label="Découvrir des recettes", icon=":material/favorite:")
+with st.container(key="raccourcis"):
+    st.page_link("pages/menu_semaine.py", label="Voir le menu", icon=":material/restaurant:")
+    st.page_link("pages/courses.py", label="Liste de courses", icon=":material/shopping_cart:")
+    st.page_link("pages/decouvrir.py", label="Découvrir des recettes", icon=":material/favorite:")
