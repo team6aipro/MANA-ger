@@ -78,7 +78,7 @@ def test_page_swipe_s_affiche(utilisateur):
 def test_onboarding_enregistre_les_regles(utilisateur):
     at = ouvrir("onboarding.py", utilisateur)
     assert not at.exception, [e.value for e in at.exception]
-    for _ in range(3):
+    for _ in range(4):
         next(b for b in at.button if b.label == "Suivant").click().run()
     next(b for b in at.button if b.label == "Terminer").click().run()
     from core import db

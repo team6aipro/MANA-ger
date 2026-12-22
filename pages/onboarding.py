@@ -12,11 +12,22 @@ u = cx.utilisateur()
 prefs = cx.preferences()
 catalogue = donnees.catalogue()
 
-ETAPES = ["Allergies", "Alimentation", "Budget", "Temps"]
+EMOJI_ALLERGENES = {
+    "gluten": "🌾", "lait": "🥛", "oeufs": "🥚", "arachides": "🥜", "fruits_a_coque": "🌰", "sesame": "⚪",
+    "soja": "🫘", "poisson": "🐟", "crustaces": "🦐", "mollusques": "🐚", "moutarde": "🟡", "celeri": "🥬",
+    "lupin": "🌼", "sulfites": "🍷",
+}  # fmt: skip
+ETAPES = [
+    ("🚨", "Des allergies ?", "Ces plats ne vous seront JAMAIS proposés. Touchez ce qui s'applique, ou passez."),
+    ("🙅", "Des ingrédients que vous n'aimez pas ?", "Facultatif : on les évitera dans vos menus."),
+    ("🍽️", "Qu'est-ce que vous mangez ?", "Un plat ne mélange jamais viande et lait : c'est vérifié par le code."),
+    ("💰", "Votre budget et votre table", "Pour la semaine, en shekels, et le nombre de personnes."),
+    ("⏱", "Combien de temps pour cuisiner ?", "En semaine, le soir. On choisira des plats dans ce temps."),
+]
 PERSONNES = {1: "🧍 Seul", 2: "👥 2", 3: "👥 3", 4: "👥 4"}
 TYPES = {"parve": "🥕 Parvé", "halavi": "🧀 Halavi (lait)", "bassari": "🍗 Bassari (viande)"}
 REGIMES = {"vegetarien": "🌱 Végétarien", "sans_gluten": "🌾 Sans gluten"}
-TEMPS = {20: "20 min", 30: "30 min", 45: "45 min", 60: "1 h", 90: "Pas de limite"}
+TEMPS = {20: "⚡ 20 min", 30: "30 min", 45: "45 min", 60: "1 h", 90: "Pas de limite"}
 
 etat = st.session_state.setdefault(
     "onboarding",
@@ -33,31 +44,35 @@ etat = st.session_state.setdefault(
 )
 i = etat["etape"]
 
-theme.entete("Bienvenue 👋", "4 questions rapides pour des menus faits pour vous.")
-st.progress((i + 1) / len(ETAPES), text=f"Étape {i + 1} sur {len(ETAPES)} · {ETAPES[i]}")
+emoji, titre, aide = ETAPES[i]
+points = "".join(f'<li class="{"fait" if k < i else ("actuel" if k == i else "")}"></li>' for k in range(len(ETAPES)))
+st.markdown(
+    f'<ol class="points-etapes" aria-label="Étape {i + 1} sur {len(ETAPES)}">{points}</ol>'
+    f'<div class="question"><div class="grand" aria-hidden="true">{emoji}</div><h2>{titre}</h2><p>{aide}</p></div>',
+    unsafe_allow_html=True,
+)
 
-with st.container(border=True):
+with st.container(key="grandes-tuiles"):
     if i == 0:
-        st.markdown("**🚨 Avez-vous des allergies ?**")
         etat["allergenes"] = st.pills(
             "Allergies",
             list(regles.ALLERGENES),
             selection_mode="multi",
-            format_func=regles.ALLERGENES.get,
+            format_func=lambda k: f"{EMOJI_ALLERGENES.get(k, '')} {regles.ALLERGENES[k]}",
             default=etat["allergenes"],
             label_visibility="collapsed",
         )
-        st.caption("Ces plats ne vous seront JAMAIS proposés. Sans réponse, aucune allergie n'est déclarée.")
+    elif i == 1:
         noms = {k: v["nom_fr"] for k, v in catalogue.items()}
         etat["a_eviter"] = st.multiselect(
-            "Ingrédients que vous n'aimez pas (facultatif)",
+            "Ingrédients que vous n'aimez pas",
             list(noms),
             default=etat["a_eviter"],
             format_func=noms.get,
-            placeholder="Choisir des ingrédients",
+            placeholder="Chercher un ingrédient (poisson, champignons…)",
+            label_visibility="collapsed",
         )
-    elif i == 1:
-        st.markdown("**🍽️ Que mangez-vous ?**")
+    elif i == 2:
         etat["cacherout"] = st.pills(
             "Types de plats",
             list(TYPES),
@@ -66,7 +81,6 @@ with st.container(border=True):
             default=etat["cacherout"],
             label_visibility="collapsed",
         )
-        st.caption("Un plat ne mélange jamais viande et lait : c'est vérifié par le code.")
         etat["regimes"] = st.pills(
             "Régime",
             list(REGIMES),
@@ -75,15 +89,12 @@ with st.container(border=True):
             default=etat["regimes"],
             label_visibility="collapsed",
         )
-    elif i == 2:
-        st.markdown("**💰 Budget de la semaine**")
-        etat["budget"] = st.slider("Budget (₪)", 50, 1000, etat["budget"], step=10, format="%d\u00a0₪")
-        st.markdown("**🏠 Combien de personnes mangent ?**")
+    elif i == 3:
+        etat["budget"] = st.slider("Budget de la semaine (₪)", 50, 1000, etat["budget"], step=10, format="%d\u00a0₪")
         etat["nb"] = st.segmented_control(
             "Personnes", list(PERSONNES), format_func=PERSONNES.get, default=etat["nb"], label_visibility="collapsed"
         )
     else:
-        st.markdown("**⏱ Temps de cuisine maximum en semaine**")
         etat["temps"] = st.segmented_control(
             "Temps", list(TEMPS), format_func=TEMPS.get, default=etat["temps"], label_visibility="collapsed"
         )

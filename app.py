@@ -11,38 +11,27 @@ VERSION = "5"
 st.set_page_config(page_title="Panier de la semaine", page_icon="🥙", layout="wide")
 theme.appliquer()
 
-MOSAIQUE = [
-    ("🍳", "t-parve"),
-    ("🥗", "t-halavi"),
-    ("🍗", "t-bassari"),
-    ("🧆", "t-parve"),
-    ("🍝", "t-halavi"),
-    ("🍲", "t-parve"),
-    ("🥙", "t-bassari"),
-    ("🍆", "t-halavi"),
-]
-
 
 def page_connexion():
+    """Page d'accueil publique : une accroche, trois bénéfices, puis la connexion (tout centré)."""
     theme.etroite()
     st.markdown(
-        '<div class="entete"><h1 class="marque">Panier <b>de la semaine</b></h1>'
-        "<p>7 dîners pour votre budget d'étudiant, et le supermarché le moins cher de Jérusalem.</p></div>",
-        unsafe_allow_html=True,
-    )
-    st.markdown(
-        '<div class="mosaique" aria-hidden="true">'
-        + "".join(f'<div class="{c}">{e}</div>' for e, c in MOSAIQUE)
-        + "</div>",
-        unsafe_allow_html=True,
-    )
-    st.markdown(
         """
-<div class="etapes">
-  <div class="etape"><b>1</b><span>Indiquez votre budget, votre colocation et vos préférences (cacherout, végé…)</span></div>
-  <div class="etape"><b>2</b><span>Recevez 7 dîners simples, modifiables en un clic</span></div>
-  <div class="etape"><b>3</b><span>Comparez Shufersal, Rami Levy et Osher Ad, puis partez avec votre liste</span></div>
-</div>""",
+<section class="heros" aria-labelledby="titre-heros">
+  <p class="heros-sur">🥙 Panier de la semaine</p>
+  <h1 id="titre-heros">Vos 7 dîners,<br><span>au meilleur prix de Jérusalem.</span></h1>
+  <p class="heros-texte">Un menu pour la semaine selon votre budget, votre cacherout et vos goûts, puis la liste de courses
+  dans le supermarché le moins cher.</p>
+  <ul class="autocollants" aria-hidden="true"><li>🍳</li><li>🥗</li><li>🍗</li><li>🧆</li><li>🍝</li><li>🥙</li></ul>
+</section>
+<section aria-label="Les avantages">
+  <ul class="avantages">
+    <li><span aria-hidden="true">🎯</span><b>Sur mesure</b><small>Budget, allergies, cacherout : toujours respectés.</small></li>
+    <li><span aria-hidden="true">💸</span><b>Moins cher</b><small>Shufersal, Rami Levy et Osher Ad comparés.</small></li>
+    <li><span aria-hidden="true">❤️</span><b>À votre goût</b><small>Swipez des recettes, on apprend ce que vous aimez.</small></li>
+  </ul>
+</section>
+""",
         unsafe_allow_html=True,
     )
 
@@ -60,7 +49,7 @@ def page_connexion():
         )
     else:
         with st.container(border=True):
-            st.markdown("**Mode démo local** · aucune connexion Auth0 n'est configurée.")
+            st.markdown("**Essayer en mode démo** · saisissez une adresse e-mail")
             with st.form("demo", border=False):
                 email = st.text_input("Votre e-mail", placeholder="prenom@exemple.com", label_visibility="collapsed")
                 if st.form_submit_button("Entrer", type="primary", icon=":material/arrow_forward:", width="stretch"):
