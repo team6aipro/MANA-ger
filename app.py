@@ -79,6 +79,7 @@ st.session_state["utilisateur"] = utilisateur
 pages = [
     st.Page("pages/accueil.py", title="Accueil", icon=":material/home:", default=True),
     st.Page("pages/menu_semaine.py", title="Menu", icon=":material/restaurant:"),
+    st.Page("pages/recettes.py", title="Recettes", icon=":material/menu_book:"),
     st.Page("pages/comparateur.py", title="Prix", icon=":material/storefront:"),
     st.Page("pages/courses.py", title="Courses", icon=":material/shopping_cart:"),
     st.Page("pages/preferences.py", title="Profil", icon=":material/tune:"),
@@ -92,7 +93,7 @@ page_acc = st.Page("pages/accessibilite.py", title="Accessibilité", icon=":mate
 page = st.navigation(pages + pages_cachees + [page_acc], position="hidden")
 
 # En-tête fixe (bureau) : logo, onglets, menu du compte. Barre du bas (téléphone) : 5 icônes, rien ne passe à la ligne.
-ONGLETS = pages[:4]
+ONGLETS = pages[:5]  # le Profil est dans le menu du compte (rond avec l'initiale)
 initiale = (utilisateur.get("nom") or utilisateur["email"])[:1].upper()
 with st.container(horizontal=True, vertical_alignment="center", key="entete_app", gap="small"):
     st.markdown(
@@ -106,13 +107,13 @@ with st.container(horizontal=True, vertical_alignment="center", key="entete_app"
                 st.page_link(p, label=p.title, icon=p.icon)
     with st.popover(initiale, help=f"Mon compte ({utilisateur['email']})", key="compte"):
         st.caption(utilisateur["email"])
-        st.page_link(pages[4], label="Profil", icon=":material/tune:")
+        st.page_link(pages[5], label="Profil", icon=":material/tune:")
         st.page_link(page_acc, label="Accessibilité", icon=":material/accessibility:")
         if st.button("Se déconnecter", icon=":material/logout:", type="tertiary", key="quitter"):
             auth.deconnexion()
 
 with st.container(horizontal=True, key="nav_bas", gap="small"):
-    for p in pages:
+    for p in ONGLETS:
         with st.container(key="bas_actif" if p.url_path == page.url_path else f"bas_{p.url_path}"):
             st.page_link(p, label=p.title, icon=p.icon)
 

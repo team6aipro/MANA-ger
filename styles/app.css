@@ -489,3 +489,15 @@ pre code, [data-testid="stCode"] * {font-size: .875rem !important;}
 .jour-tuile.fait {background: var(--ok-bg);}
 .jour-tuile.auj {box-shadow: 0 0 0 3px var(--terre), 0 10px 22px rgba(143,51,20,.25);}
 @media (max-width: 800px) {.semaine-grille {grid-template-columns: repeat(2, minmax(0, 1fr));}}
+
+/* ===== Recettes : cartes sans barre d'actions, fiche plus lisible, barre du bas alignée ===== */
+[class*="st-key-jour_r_"] {padding-bottom: 1.3rem; height: 100%;}
+.st-key-grille {align-items: stretch;}
+[data-testid="stDialog"] > div {max-width: min(880px, calc(100% - 32px)) !important;}
+.hero {height: clamp(220px, 45vw, 380px);}
+@media (max-width: 760px) {
+  .st-key-nav_bas {grid-template-columns: repeat(5, minmax(0, 1fr));}
+  .st-key-nav_bas div {width: 100% !important; min-width: 0 !important;}
+  .st-key-nav_bas [data-testid="stPageLink"] a {padding: .2rem 0 !important; margin: 0 !important;}
+  .st-key-nav_bas [data-testid="stPageLink"] p {letter-spacing: -.02em;}
+}

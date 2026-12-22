@@ -84,7 +84,7 @@ def test_donnees_coherentes():
     for r in donnees.recettes_base():
         from services import regles
 
-        assert regles.erreurs_recette(r, CAT) == [], r["id"]
+        assert regles.erreurs_recette(r, CAT, 30 if r["source"] == "mealdb" else 12) == [], r["id"]
 
 
 def test_magasins_et_liens_maps():

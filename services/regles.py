@@ -43,14 +43,15 @@ def proprietes(recette: dict, catalogue: dict) -> dict:
     return {
         "cacherout": cacherout,
         "vegetarien": all(ing["vegetarien"] for ing in ings),
-        "sans_gluten": not any(ing["gluten"] for ing in ings),
+        "sans_gluten": not any(ing["gluten"] for ing in ings) and "gluten" not in recette.get("allergenes_en_plus", []),
         "allergenes": allergenes(recette, catalogue),
     }
 
 
 def allergenes(recette: dict, catalogue: dict) -> list[str]:
     """Allergènes présents dans la recette (union de ceux de ses ingrédients), triés."""
-    trouves: set[str] = set()
+    # Recettes importées : allergènes cités dans les étapes mais absents de la liste d'ingrédients.
+    trouves: set[str] = set(recette.get("allergenes_en_plus", []))
     for ing in recette["ingredients"]:
         fiche = catalogue.get(ing["id"])
         if fiche is not None:
@@ -63,7 +64,7 @@ def allergene_inconnu(recette: dict, catalogue: dict) -> bool:
     return any("allergenes" not in catalogue.get(i["id"], {"allergenes": []}) for i in recette["ingredients"])
 
 
-def erreurs_recette(recette, catalogue: dict) -> list[str]:
+def erreurs_recette(recette, catalogue: dict, max_ingredients: int = 12) -> list[str]:
     """Vérifie une recette (par ex. venant de l'IA). Liste vide = recette valide."""
     if not isinstance(recette, dict):
         return ["la recette n'est pas un objet JSON"]
@@ -81,8 +82,8 @@ def erreurs_recette(recette, catalogue: dict) -> list[str]:
     if not erreurs and recette["preparation"] + recette["cuisson"] == 0:
         erreurs.append("le temps total ne peut pas être 0 minute")
     ingredients = recette.get("ingredients")
-    if not isinstance(ingredients, list) or not 2 <= len(ingredients) <= 12:
-        erreurs.append("champ 'ingredients' doit être une liste de 2 à 12 éléments")
+    if not isinstance(ingredients, list) or not 2 <= len(ingredients) <= max_ingredients:
+        erreurs.append(f"champ 'ingredients' doit être une liste de 2 à {max_ingredients} éléments")
         return erreurs
     vus = set()
     for ing in ingredients:

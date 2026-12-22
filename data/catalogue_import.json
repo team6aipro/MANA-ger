@@ -1,0 +1,7610 @@
+{
+ "_note": "Ingrédients importés (scripts/import_mealdb). Prix FICTIFS.",
+ "ingredients": [
+  {
+   "id": "sel_de_celeri",
+   "nom_fr": "Sel de céleri",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "celeri"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧂",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "oignon_rouge",
+   "nom_fr": "Oignon rouge",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🧅",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 110
+  },
+  {
+   "id": "echalotes",
+   "nom_fr": "Échalotes",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🧅",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 30
+  },
+  {
+   "id": "oignons_nouveaux",
+   "nom_fr": "Oignons nouveaux",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🧅",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 20
+  },
+  {
+   "id": "ail_en_poudre",
+   "nom_fr": "Ail en poudre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧄",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "huile_vegetale",
+   "nom_fr": "Huile végétale",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫗",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "huile_d_arachide",
+   "nom_fr": "Huile d'arachide",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "arachides"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫗",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "huile_de_sesame",
+   "nom_fr": "Huile de sésame",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sesame"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫗",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "ghee",
+   "nom_fr": "Ghee",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧈",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "margarine_vegetale",
+   "nom_fr": "Margarine végétale",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧈",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sucre",
+   "nom_fr": "Sucre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sucre_roux",
+   "nom_fr": "Sucre roux",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sucre_glace",
+   "nom_fr": "Sucre glace",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sucre_vanille",
+   "nom_fr": "Sucre vanillé",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sucre_de_palme",
+   "nom_fr": "Sucre de palme",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sucre_de_coco",
+   "nom_fr": "Sucre de coco",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sirop_de_sucre",
+   "nom_fr": "Sirop de sucre",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍯",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pommes_de_terre_grenaille",
+   "nom_fr": "Pommes de terre grenaille",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥔",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 60
+  },
+  {
+   "id": "jaunes_d_oeufs",
+   "nom_fr": "Jaunes d'œufs",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "oeufs"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "blancs_d_oeufs",
+   "nom_fr": "Blancs d'œufs",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "oeufs"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "paprika",
+   "nom_fr": "Paprika",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "paprika_fume",
+   "nom_fr": "Paprika fumé",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "poivron_vert",
+   "nom_fr": "Poivron vert",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🫑",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 160
+  },
+  {
+   "id": "poivron_jaune",
+   "nom_fr": "Poivron jaune",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🫑",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 160
+  },
+  {
+   "id": "poivrons",
+   "nom_fr": "Poivrons",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🫑",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 160
+  },
+  {
+   "id": "poivron_roti",
+   "nom_fr": "Poivron rôti",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🫑",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 160
+  },
+  {
+   "id": "citron_vert",
+   "nom_fr": "Citron vert",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍋‍🟩",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 60
+  },
+  {
+   "id": "jus_de_citron_vert",
+   "nom_fr": "Jus de citron vert",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍋‍🟩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine",
+   "nom_fr": "Farine",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_de_ble",
+   "nom_fr": "Farine de blé",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_complete",
+   "nom_fr": "Farine complète",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "semoule",
+   "nom_fr": "Semoule",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "semoule_de_mais",
+   "nom_fr": "Semoule de maïs",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌽",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_de_mais_precuite",
+   "nom_fr": "Farine de maïs précuite",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌽",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "maizena",
+   "nom_fr": "Maïzena",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌽",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "tapioca",
+   "nom_fr": "Tapioca",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sarrasin",
+   "nom_fr": "Sarrasin",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_de_sarrasin",
+   "nom_fr": "Farine de sarrasin",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_de_pois_chiches",
+   "nom_fr": "Farine de pois chiches",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_de_manioc",
+   "nom_fr": "Farine de manioc",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_a_tempura",
+   "nom_fr": "Farine à tempura",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "crepes_de_riz",
+   "nom_fr": "Crêpes de riz",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🥞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_de_riz_gluant",
+   "nom_fr": "Farine de riz gluant",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "riz_gluant",
+   "nom_fr": "Riz gluant",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "lait_d_amande",
+   "nom_fr": "Lait d'amande",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "lait_de_soja",
+   "nom_fr": "Lait de soja",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "lait_concentre_non_sucre",
+   "nom_fr": "Lait concentré non sucré",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "lait_concentre_sucre",
+   "nom_fr": "Lait concentré sucré",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "gingembre",
+   "nom_fr": "Gingembre",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🫚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "gingembre_en_poudre",
+   "nom_fr": "Gingembre en poudre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_ail_gingembre",
+   "nom_fr": "Pâte ail-gingembre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sirop_de_gingembre",
+   "nom_fr": "Sirop de gingembre",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "tomates_cerises",
+   "nom_fr": "Tomates cerises",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍅",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "concentre_de_tomate",
+   "nom_fr": "Concentré de tomate",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥫",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "coulis_de_tomate",
+   "nom_fr": "Coulis de tomate",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥫",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "tomates_en_boite",
+   "nom_fr": "Tomates en boîte",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥫",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "ketchup",
+   "nom_fr": "Ketchup",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥫",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "jus_de_citron",
+   "nom_fr": "Jus de citron",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍋",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cumin",
+   "nom_fr": "Cumin",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "thym",
+   "nom_fr": "Thym",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "piment_rouge",
+   "nom_fr": "Piment rouge",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 15
+  },
+  {
+   "id": "piment_vert",
+   "nom_fr": "Piment vert",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 15
+  },
+  {
+   "id": "piment",
+   "nom_fr": "Piment",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 15
+  },
+  {
+   "id": "piment_en_flocons",
+   "nom_fr": "Piment en flocons",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "piment_seche",
+   "nom_fr": "Piment séché",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "piment_jalapeno",
+   "nom_fr": "Piment jalapeño",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 15
+  },
+  {
+   "id": "piment_doux",
+   "nom_fr": "Piment doux",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 40
+  },
+  {
+   "id": "piment_en_poudre",
+   "nom_fr": "Piment en poudre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "piment_de_cayenne",
+   "nom_fr": "Piment de Cayenne",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "bouillon_de_poule",
+   "nom_fr": "Bouillon de poule",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "celeri"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍲",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "bouillon_de_boeuf",
+   "nom_fr": "Bouillon de bœuf",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "celeri"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍲",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "bouillon_d_agneau",
+   "nom_fr": "Bouillon d'agneau",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍲",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "bouillon_de_legumes",
+   "nom_fr": "Bouillon de légumes",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "celeri"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍲",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "bouillon_de_poisson",
+   "nom_fr": "Bouillon de poisson",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍲",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "menthe",
+   "nom_fr": "Menthe",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "menthe_sechee",
+   "nom_fr": "Menthe séchée",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "riz_basmati",
+   "nom_fr": "Riz basmati",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "riz_jasmin",
+   "nom_fr": "Riz jasmin",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "laurier",
+   "nom_fr": "Laurier",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍃",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "creme_de_coco",
+   "nom_fr": "Crème de coco",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥥",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "noix_de_coco",
+   "nom_fr": "Noix de coco",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥥",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "noix_de_coco_rapee",
+   "nom_fr": "Noix de coco râpée",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥥",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "boeuf",
+   "nom_fr": "Bœuf",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🥩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "poitrine_de_boeuf",
+   "nom_fr": "Poitrine de bœuf",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🥩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "jarret_de_boeuf",
+   "nom_fr": "Jarret de bœuf",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🥩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "filet_de_boeuf",
+   "nom_fr": "Filet de bœuf",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🥩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "steak_de_boeuf",
+   "nom_fr": "Steak de bœuf",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🥩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "roti_de_boeuf",
+   "nom_fr": "Rôti de bœuf",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🥩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "queue_de_boeuf",
+   "nom_fr": "Queue de bœuf",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🥩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "boeuf_sale",
+   "nom_fr": "Bœuf salé",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🥩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "ailes_de_poulet",
+   "nom_fr": "Ailes de poulet",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🍗",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "agneau",
+   "nom_fr": "Agneau",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🍖",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "agneau_hache",
+   "nom_fr": "Agneau haché",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🍖",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "gigot_d_agneau",
+   "nom_fr": "Gigot d'agneau",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🍖",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "epaule_d_agneau",
+   "nom_fr": "Épaule d'agneau",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🍖",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cotelettes_d_agneau",
+   "nom_fr": "Côtelettes d'agneau",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🍖",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "souris_d_agneau",
+   "nom_fr": "Souris d'agneau",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🍖",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "viande_de_chevre",
+   "nom_fr": "Viande de chèvre",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🍖",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cannelle",
+   "nom_fr": "Cannelle",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🪵",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cannelle_baton",
+   "nom_fr": "Cannelle (bâton)",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🪵",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "piment_de_la_jamaique",
+   "nom_fr": "Piment de la Jamaïque",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "curcuma",
+   "nom_fr": "Curcuma",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🟡",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "basilic",
+   "nom_fr": "Basilic",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "celeri_branche",
+   "nom_fr": "Céleri branche",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "celeri"
+   ],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 40
+  },
+  {
+   "id": "sauce_de_poisson",
+   "nom_fr": "Sauce de poisson",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "levure_de_boulanger",
+   "nom_fr": "Levure de boulanger",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "levure_chimique",
+   "nom_fr": "Levure chimique",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧁",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "yaourt_grec",
+   "nom_fr": "Yaourt grec",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥣",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "aneth",
+   "nom_fr": "Aneth",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "aneth_seche",
+   "nom_fr": "Aneth séché",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "creme_aigre",
+   "nom_fr": "Crème aigre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "parmesan",
+   "nom_fr": "Parmesan",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "haricots_noirs_boite",
+   "nom_fr": "Haricots noirs (boîte)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "haricots_blancs_boite",
+   "nom_fr": "Haricots blancs (boîte)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "haricots_de_lima_boite",
+   "nom_fr": "Haricots de Lima (boîte)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "feves",
+   "nom_fr": "Fèves",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "origan",
+   "nom_fr": "Origan",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "herbes_italiennes",
+   "nom_fr": "Herbes italiennes",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cardamome",
+   "nom_fr": "Cardamome",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "poireau",
+   "nom_fr": "Poireau",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 200
+  },
+  {
+   "id": "chou",
+   "nom_fr": "Chou",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "chou_blanc",
+   "nom_fr": "Chou blanc",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "chou_rouge",
+   "nom_fr": "Chou rouge",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "chou_chinois",
+   "nom_fr": "Chou chinois",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "feuilles_de_chou",
+   "nom_fr": "Feuilles de chou",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 10
+  },
+  {
+   "id": "curry_en_poudre",
+   "nom_fr": "Curry en poudre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "moutarde"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "garam_masala",
+   "nom_fr": "Garam masala",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_curry_sans_crevettes",
+   "nom_fr": "Pâte de curry (sans crevettes)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_curry_massaman_sans_crevettes",
+   "nom_fr": "Pâte de curry massaman (sans crevettes)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_curry_rouge_sans_crevettes",
+   "nom_fr": "Pâte de curry rouge (sans crevettes)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_curry_vert_sans_crevettes",
+   "nom_fr": "Pâte de curry vert (sans crevettes)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "haricots_verts",
+   "nom_fr": "Haricots verts",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🫛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "avocat",
+   "nom_fr": "Avocat",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥑",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 200
+  },
+  {
+   "id": "nouilles_de_riz",
+   "nom_fr": "Nouilles de riz",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍜",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vermicelles",
+   "nom_fr": "Vermicelles",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍜",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "nouilles_aux_oeufs",
+   "nom_fr": "Nouilles aux œufs",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten",
+    "oeufs"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍜",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "raisins_secs",
+   "nom_fr": "Raisins secs",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sulfites"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍇",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "romarin",
+   "nom_fr": "Romarin",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "epis_de_mais",
+   "nom_fr": "Épis de maïs",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🌽",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 200
+  },
+  {
+   "id": "creme_liquide",
+   "nom_fr": "Crème liquide",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "creme_legere",
+   "nom_fr": "Crème légère",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "creme_epaisse",
+   "nom_fr": "Crème épaisse",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vinaigre_de_riz",
+   "nom_fr": "Vinaigre de riz",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vinaigre",
+   "nom_fr": "Vinaigre",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vinaigre_blanc",
+   "nom_fr": "Vinaigre blanc",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vinaigre_balsamique",
+   "nom_fr": "Vinaigre balsamique",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pain_naan_sans_lait",
+   "nom_fr": "Pain naan (sans lait)",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫓",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "potiron",
+   "nom_fr": "Potiron",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🎃",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "courge_butternut",
+   "nom_fr": "Courge butternut",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🎃",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "courge",
+   "nom_fr": "Courge",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🎃",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pain",
+   "nom_fr": "Pain",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pain_croustillant",
+   "nom_fr": "Pain croustillant",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pain_complet",
+   "nom_fr": "Pain complet",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pain_de_seigle",
+   "nom_fr": "Pain de seigle",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "seigle",
+   "nom_fr": "Seigle",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "baguette",
+   "nom_fr": "Baguette",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🥖",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "ciabatta",
+   "nom_fr": "Ciabatta",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🥖",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "petit_pain",
+   "nom_fr": "Petit pain",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pains_a_burger",
+   "nom_fr": "Pains à burger",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten",
+    "sesame"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍔",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "roquette",
+   "nom_fr": "Roquette",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "noix_de_muscade",
+   "nom_fr": "Noix de muscade",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "moutarde",
+   "nom_fr": "Moutarde",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "moutarde"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🟡",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "moutarde_de_dijon",
+   "nom_fr": "Moutarde de Dijon",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "moutarde"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🟡",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "moutarde_en_poudre",
+   "nom_fr": "Moutarde en poudre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "moutarde"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🟡",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "graines_de_moutarde",
+   "nom_fr": "Graines de moutarde",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "moutarde"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🟡",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "mayonnaise",
+   "nom_fr": "Mayonnaise",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "moutarde",
+    "oeufs"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "harissa",
+   "nom_fr": "Harissa",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_piquante",
+   "nom_fr": "Sauce piquante",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_piment",
+   "nom_fr": "Sauce piment",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_chili_douce",
+   "nom_fr": "Sauce chili douce",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_poivron",
+   "nom_fr": "Sauce poivron",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_poivron",
+   "nom_fr": "Pâte de poivron",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sriracha",
+   "nom_fr": "Sriracha",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "graines_de_sesame",
+   "nom_fr": "Graines de sésame",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sesame"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "⚪",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pois_casses",
+   "nom_fr": "Pois cassés",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "saumon_fume_effiloche",
+   "nom_fr": "Saumon fumé effiloché",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "olives_noires",
+   "nom_fr": "Olives noires",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫒",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "olives_vertes",
+   "nom_fr": "Olives vertes",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫒",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "coriandre_moulue",
+   "nom_fr": "Coriandre moulue",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "coriandre_en_graines",
+   "nom_fr": "Coriandre en graines",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "betterave",
+   "nom_fr": "Betterave",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🟣",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 100
+  },
+  {
+   "id": "betterave_cuite",
+   "nom_fr": "Betterave cuite",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🟣",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "laitue",
+   "nom_fr": "Laitue",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 250
+  },
+  {
+   "id": "jeunes_pousses",
+   "nom_fr": "Jeunes pousses",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "petits_pois",
+   "nom_fr": "Petits pois",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🟢",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pois_gourmands",
+   "nom_fr": "Pois gourmands",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🟢",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "macaronis",
+   "nom_fr": "Macaronis",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍝",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "spaghetti",
+   "nom_fr": "Spaghetti",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍝",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "linguine",
+   "nom_fr": "Linguine",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍝",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "tagliatelles",
+   "nom_fr": "Tagliatelles",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍝",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farfalle",
+   "nom_fr": "Farfalle",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍝",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "penne",
+   "nom_fr": "Penne",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍝",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "feuilles_de_lasagne",
+   "nom_fr": "Feuilles de lasagne",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍝",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "ciboulette",
+   "nom_fr": "Ciboulette",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "safran",
+   "nom_fr": "Safran",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌼",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "extrait_de_vanille",
+   "nom_fr": "Extrait de vanille",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍦",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vanille",
+   "nom_fr": "Vanille",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍦",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "gousse_de_vanille",
+   "nom_fr": "Gousse de vanille",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍦",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "arome_d_amande",
+   "nom_fr": "Arôme d'amande",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pignons_de_pin",
+   "nom_fr": "Pignons de pin",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "amandes",
+   "nom_fr": "Amandes",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "noix_de_cajou",
+   "nom_fr": "Noix de cajou",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pistaches",
+   "nom_fr": "Pistaches",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cacahuetes",
+   "nom_fr": "Cacahuètes",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "arachides"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥜",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "chataignes",
+   "nom_fr": "Châtaignes",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_tamarin",
+   "nom_fr": "Pâte de tamarin",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🟤",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "orange",
+   "nom_fr": "Orange",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍊",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 200
+  },
+  {
+   "id": "jus_d_orange",
+   "nom_fr": "Jus d'orange",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍊",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "abricots_secs",
+   "nom_fr": "Abricots secs",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sulfites"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍑",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "abricots",
+   "nom_fr": "Abricots",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍑",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 50
+  },
+  {
+   "id": "confiture_d_abricot",
+   "nom_fr": "Confiture d'abricot",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍑",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pruneaux",
+   "nom_fr": "Pruneaux",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍇",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "matiere_grasse_vegetale",
+   "nom_fr": "Matière grasse végétale",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧈",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_feuilletee_sans_beurre",
+   "nom_fr": "Pâte feuilletée (sans beurre)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🥐",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_brisee_sans_beurre",
+   "nom_fr": "Pâte brisée (sans beurre)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🥐",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_filo",
+   "nom_fr": "Pâte filo",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🥐",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fromage_de_chevre",
+   "nom_fr": "Fromage de chèvre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fromage",
+   "nom_fr": "Fromage",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cheddar",
+   "nom_fr": "Cheddar",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "gouda",
+   "nom_fr": "Gouda",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "gruyere",
+   "nom_fr": "Gruyère",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "emmental",
+   "nom_fr": "Emmental",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "bleu",
+   "nom_fr": "Bleu",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "brie",
+   "nom_fr": "Brie",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fromage_frais",
+   "nom_fr": "Fromage frais",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cottage_cheese",
+   "nom_fr": "Cottage cheese",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fromage_a_tartiner",
+   "nom_fr": "Fromage à tartiner",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "paneer",
+   "nom_fr": "Paneer",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_au_fromage",
+   "nom_fr": "Sauce au fromage",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fenouil",
+   "nom_fr": "Fenouil",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 250
+  },
+  {
+   "id": "graines_de_fenouil",
+   "nom_fr": "Graines de fenouil",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "graines_de_carvi",
+   "nom_fr": "Graines de carvi",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "badiane",
+   "nom_fr": "Badiane",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "⭐",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "eglefin_fume",
+   "nom_fr": "Églefin fumé",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cabillaud",
+   "nom_fr": "Cabillaud",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "morue_salee",
+   "nom_fr": "Morue salée",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "poisson_blanc",
+   "nom_fr": "Poisson blanc",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "filet_de_poisson",
+   "nom_fr": "Filet de poisson",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "filets_de_bar",
+   "nom_fr": "Filets de bar",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "barramundi",
+   "nom_fr": "Barramundi",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "truite",
+   "nom_fr": "Truite",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "maquereau",
+   "nom_fr": "Maquereau",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "hareng",
+   "nom_fr": "Hareng",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sardines",
+   "nom_fr": "Sardines",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "morue",
+   "nom_fr": "Morue",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "lentilles",
+   "nom_fr": "Lentilles",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "lentilles_vertes",
+   "nom_fr": "Lentilles vertes",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "lentilles_dal",
+   "nom_fr": "Lentilles dal",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "falafels",
+   "nom_fr": "Falafels",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten",
+    "sesame"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧆",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "tortillas_de_mais",
+   "nom_fr": "Tortillas de maïs",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌯",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "salsa",
+   "nom_fr": "Salsa",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍅",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "assaisonnement",
+   "nom_fr": "Assaisonnement",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧂",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "epices_cajun",
+   "nom_fr": "Épices cajun",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sumac",
+   "nom_fr": "Sumac",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "melasse_de_grenade",
+   "nom_fr": "Mélasse de grenade",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍷",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "grenade",
+   "nom_fr": "Grenade",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍎",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 250
+  },
+  {
+   "id": "ras_el_hanout",
+   "nom_fr": "Ras el hanout",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "epices_kabsa",
+   "nom_fr": "Épices kabsa",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "piment_d_alep",
+   "nom_fr": "Piment d'Alep",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cinq_epices",
+   "nom_fr": "Cinq-épices",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "poivre_du_sichuan",
+   "nom_fr": "Poivre du Sichuan",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fenugrec",
+   "nom_fr": "Fenugrec",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "clou_de_girofle",
+   "nom_fr": "Clou de girofle",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauge",
+   "nom_fr": "Sauge",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "marjolaine",
+   "nom_fr": "Marjolaine",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "estragon",
+   "nom_fr": "Estragon",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sarriette",
+   "nom_fr": "Sarriette",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "citronnelle",
+   "nom_fr": "Citronnelle",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "feuilles_de_combava",
+   "nom_fr": "Feuilles de combava",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍃",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "feuilles_de_pandan",
+   "nom_fr": "Feuilles de pandan",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍃",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "feuilles_de_bananier",
+   "nom_fr": "Feuilles de bananier",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍃",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "gochujang",
+   "nom_fr": "Gochujang",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten",
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_piment_fermente",
+   "nom_fr": "Pâte de piment fermenté",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten",
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "haricots_noirs_fermentes",
+   "nom_fr": "Haricots noirs fermentés",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten",
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_hoisin",
+   "nom_fr": "Sauce hoisin",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten",
+    "sesame",
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_aigre_douce",
+   "nom_fr": "Sauce aigre-douce",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_au_sesame",
+   "nom_fr": "Sauce au sésame",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sesame"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_a_l_ail",
+   "nom_fr": "Sauce à l'ail",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "oeufs"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧄",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "eau_de_rose",
+   "nom_fr": "Eau de rose",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌹",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "mahleb",
+   "nom_fr": "Mahleb",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "graines_de_pavot",
+   "nom_fr": "Graines de pavot",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pousses_de_bambou",
+   "nom_fr": "Pousses de bambou",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🎍",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pousses_de_soja",
+   "nom_fr": "Pousses de soja",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🌱",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "soja",
+   "nom_fr": "Soja",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "soja"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "tofu_soyeux",
+   "nom_fr": "Tofu soyeux",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "soja"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🧊",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "tofu_marine",
+   "nom_fr": "Tofu mariné",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "soja"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🧊",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pak_choi",
+   "nom_fr": "Pak choï",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "radis_daikon",
+   "nom_fr": "Radis daikon",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥕",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "radis",
+   "nom_fr": "Radis",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥕",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "navets",
+   "nom_fr": "Navets",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "rutabaga",
+   "nom_fr": "Rutabaga",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "panais",
+   "nom_fr": "Panais",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥕",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "celeri_rave",
+   "nom_fr": "Céleri-rave",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "celeri"
+   ],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "asperges",
+   "nom_fr": "Asperges",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "asperges_blanches",
+   "nom_fr": "Asperges blanches",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "chou_kale",
+   "nom_fr": "Chou kale",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "callaloo",
+   "nom_fr": "Callaloo",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "confiture_d_oseille",
+   "nom_fr": "Confiture d'oseille",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "oseille_sechee",
+   "nom_fr": "Oseille séchée",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "mloukhia",
+   "nom_fr": "Mloukhia",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥬",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "feuilles_de_vigne",
+   "nom_fr": "Feuilles de vigne",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍃",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cornichons",
+   "nom_fr": "Cornichons",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥒",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "jus_de_cornichons",
+   "nom_fr": "Jus de cornichons",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥒",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "capres",
+   "nom_fr": "Câpres",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫒",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "framboises",
+   "nom_fr": "Framboises",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍓",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "mures",
+   "nom_fr": "Mûres",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🫐",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fraises",
+   "nom_fr": "Fraises",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍓",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "canneberges",
+   "nom_fr": "Canneberges",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍓",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cerises",
+   "nom_fr": "Cerises",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍒",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "mangue",
+   "nom_fr": "Mangue",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥭",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 300
+  },
+  {
+   "id": "ananas_en_morceaux",
+   "nom_fr": "Ananas en morceaux",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍍",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "jus_d_ananas",
+   "nom_fr": "Jus d'ananas",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍍",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "papaye_verte",
+   "nom_fr": "Papaye verte",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥭",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "banane_plantain",
+   "nom_fr": "Banane plantain",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍌",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 200
+  },
+  {
+   "id": "manioc",
+   "nom_fr": "Manioc",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥔",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "taro",
+   "nom_fr": "Taro",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥔",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fruit_a_pain",
+   "nom_fr": "Fruit à pain",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍈",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "freekeh",
+   "nom_fr": "Freekeh",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "quinoa",
+   "nom_fr": "Quinoa",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "flocons_d_avoine",
+   "nom_fr": "Flocons d'avoine",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cereales_melangees",
+   "nom_fr": "Céréales mélangées",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "bretzels",
+   "nom_fr": "Bretzels",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🥨",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "cacao",
+   "nom_fr": "Cacao",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍫",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "oeufs_de_lin",
+   "nom_fr": "Œufs de lin",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌱",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_haricots_mungo",
+   "nom_fr": "Pâte de haricots mungo",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "longane",
+   "nom_fr": "Longane",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍈",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "legumes_rotis",
+   "nom_fr": "Légumes rôtis",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🥕",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "raifort",
+   "nom_fr": "Raifort",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥕",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "assaisonnement_sazon",
+   "nom_fr": "Assaisonnement sazón",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧂",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "graines_de_rocou",
+   "nom_fr": "Graines de rocou",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_rocou",
+   "nom_fr": "Pâte de rocou",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌶️",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sauce_lizano",
+   "nom_fr": "Sauce Lizano",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "graisse_d_agneau",
+   "nom_fr": "Graisse d'agneau",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥩",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "mincemeat",
+   "nom_fr": "Mincemeat",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥧",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "chapelure",
+   "nom_fr": "Chapelure",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vinaigre_de_vin_blanc",
+   "nom_fr": "Vinaigre de vin blanc",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sulfites"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vinaigre_de_vin_rouge",
+   "nom_fr": "Vinaigre de vin rouge",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sulfites"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vinaigre_de_cidre",
+   "nom_fr": "Vinaigre de cidre",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vinaigre_de_xeres",
+   "nom_fr": "Vinaigre de xérès",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sulfites"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍶",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vin_blanc_cacher",
+   "nom_fr": "Vin blanc cacher",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sulfites"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍷",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "vin_rouge_cacher",
+   "nom_fr": "Vin rouge cacher",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sulfites"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍷",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pilons_de_poulet",
+   "nom_fr": "Pilons de poulet",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🍗",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pleurotes",
+   "nom_fr": "Pleurotes",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍄",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pain_blanc",
+   "nom_fr": "Pain blanc",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sirop_d_erable",
+   "nom_fr": "Sirop d'érable",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍁",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "melasse",
+   "nom_fr": "Mélasse",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍯",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "bicarbonate",
+   "nom_fr": "Bicarbonate",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧁",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fecule_de_pomme_de_terre",
+   "nom_fr": "Fécule de pomme de terre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥔",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "eglefin",
+   "nom_fr": "Églefin",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "categorie": "Viande & poisson",
+   "emoji": "🐟",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_de_riz",
+   "nom_fr": "Farine de riz",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "petits_pains",
+   "nom_fr": "Petits pains",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 10,
+    "libelle": "sachet de 10"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍞",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "haricots_boite",
+   "nom_fr": "Haricots (boîte)",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🫘",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pommes",
+   "nom_fr": "Pommes",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍎",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 180
+  },
+  {
+   "id": "banane",
+   "nom_fr": "Banane",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍌",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 120
+  },
+  {
+   "id": "moutarde_a_l_ancienne",
+   "nom_fr": "Moutarde à l'ancienne",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "moutarde"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🟡",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "poivrons_doux",
+   "nom_fr": "Poivrons doux",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🫑",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "coeurs_de_palmier",
+   "nom_fr": "Cœurs de palmier",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌴",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "olives_farcies",
+   "nom_fr": "Olives farcies",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫒",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_de_galanga",
+   "nom_fr": "Pâte de galanga",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫚",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "oignon_en_poudre",
+   "nom_fr": "Oignon en poudre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧅",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "creme_vegetale_soja",
+   "nom_fr": "Crème végétale (soja)",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "yaourt_de_soja",
+   "nom_fr": "Yaourt de soja",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🥣",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "chocolat_noir",
+   "nom_fr": "Chocolat noir",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍫",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pepites_de_chocolat",
+   "nom_fr": "Pépites de chocolat",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait",
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍫",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "chocolat_au_lait",
+   "nom_fr": "Chocolat au lait",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait",
+    "soja"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍫",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "confiture_de_lait",
+   "nom_fr": "Confiture de lait",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🍮",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sirop_de_sucre_roux",
+   "nom_fr": "Sirop de sucre roux",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍯",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "sirop_de_dattes",
+   "nom_fr": "Sirop de dattes",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍯",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "zeste_de_citron",
+   "nom_fr": "Zeste de citron",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍋",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "zeste_d_orange",
+   "nom_fr": "Zeste d'orange",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍊",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fruits_secs",
+   "nom_fr": "Fruits secs",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sulfites"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍇",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "ecorces_confites",
+   "nom_fr": "Écorces confites",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sulfites"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍊",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "eau_de_fleur_d_oranger",
+   "nom_fr": "Eau de fleur d'oranger",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌸",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "confiture",
+   "nom_fr": "Confiture",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍓",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "confiture_de_framboises",
+   "nom_fr": "Confiture de framboises",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍓",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "confiture_de_cassis",
+   "nom_fr": "Confiture de cassis",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🫐",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "creme_anglaise",
+   "nom_fr": "Crème anglaise",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait",
+    "oeufs"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🍮",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "farine_de_seigle",
+   "nom_fr": "Farine de seigle",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🌾",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "myrtilles",
+   "nom_fr": "Myrtilles",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🫐",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "fruits_rouges_surgeles",
+   "nom_fr": "Fruits rouges surgelés",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍓",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "rhubarbe",
+   "nom_fr": "Rhubarbe",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "figues",
+   "nom_fr": "Figues",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍈",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 50
+  },
+  {
+   "id": "dattes",
+   "nom_fr": "Dattes",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌴",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "peches",
+   "nom_fr": "Pêches",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "categorie": "Légumes",
+   "emoji": "🍑",
+   "codes_barres": {},
+   "source": "mealdb",
+   "poids_piece_g": 150
+  },
+  {
+   "id": "lait_fermente",
+   "nom_fr": "Lait fermenté",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "bouteille 500 ml"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🥛",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "noix_de_pecan",
+   "nom_fr": "Noix de pécan",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "noisettes",
+   "nom_fr": "Noisettes",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "amandes_en_poudre",
+   "nom_fr": "Amandes en poudre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "amandes_effilees",
+   "nom_fr": "Amandes effilées",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "pate_d_amande",
+   "nom_fr": "Pâte d'amande",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌰",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "biscuits_sables",
+   "nom_fr": "Biscuits sablés",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten",
+    "lait"
+   ],
+   "principal": true,
+   "categorie": "Féculents",
+   "emoji": "🍪",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "meringues",
+   "nom_fr": "Meringues",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "oeufs"
+   ],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍥",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "creme_de_tartre",
+   "nom_fr": "Crème de tartre",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🧁",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "epices_a_pain_d_epices",
+   "nom_fr": "Épices à pain d'épices",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🌿",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "poudre_a_creme",
+   "nom_fr": "Poudre à crème",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "categorie": "Épicerie",
+   "emoji": "🍮",
+   "codes_barres": {},
+   "source": "mealdb"
+  },
+  {
+   "id": "glace_a_la_vanille",
+   "nom_fr": "Glace à la vanille",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "paquet 250 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait",
+    "oeufs"
+   ],
+   "principal": false,
+   "categorie": "Œufs & laitages",
+   "emoji": "🍨",
+   "codes_barres": {},
+   "source": "mealdb"
+  }
+ ]
+}

@@ -79,6 +79,11 @@ def afficher(recette: dict, nb_defaut: int, catalogue: dict, prix_txt: str, sema
 
     st.markdown("### Préparation")
     st.caption("Cochez les étapes au fur et à mesure.")
+    if recette.get("source") == "mealdb":
+        st.info(
+            "Étapes en anglais pour l'instant (source : TheMealDB). Temps estimés, quantités converties par personne.",
+            icon=":material/translate:",
+        )
     for n, etape in enumerate(recette["etapes"], 1):
         st.checkbox(f"**{n}.** {etape}", key=f"etape_{recette['id']}_{n}")
 

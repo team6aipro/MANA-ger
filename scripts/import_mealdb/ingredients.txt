@@ -1,0 +1,763 @@
+# en|fr|emoji|rayon|unité|poids_pièce_g|#allergènes|!type   (rayon: L légumes, V viande/poisson, O œufs-laitages, F féculents, E épicerie)
+# !Z = supposé déjà à la maison (ignoré) ; !X = non cacher ou inadapté : la recette est écartée
+salt|Sel|🧂|E|g|1|!Z
+sea salt|Sel|🧂|E|g|1|!Z
+kosher salt|Sel|🧂|E|g|1|!Z
+coarse salt|Sel|🧂|E|g|1|!Z
+celery salt|Sel de céleri|🧂|E|g|1|#ce
+onion salt|Sel|🧂|E|g|1|!Z
+water|Eau|💧|E|ml|1|!Z
+warm water|Eau|💧|E|ml|1|!Z
+boiling water|Eau|💧|E|ml|1|!Z
+cold water|Eau|💧|E|ml|1|!Z
+soda water|Eau|💧|E|ml|1|!Z
+black pepper|Poivre|🧂|E|g|1|!Z
+pepper|Poivre|🧂|E|g|1|!Z
+ground black pepper|Poivre|🧂|E|g|1|!Z
+whole black peppercorns|Poivre|🧂|E|g|1|!Z
+peppercorns|Poivre|🧂|E|g|1|!Z
+onion|Oignon|🧅|L|p|110
+onions|Oignon|🧅|L|p|110
+chopped onion|Oignon|🧅|L|p|110
+red onions|Oignon rouge|🧅|L|p|110
+shallots|Échalotes|🧅|L|p|30
+challots|Échalotes|🧅|L|p|30
+spring onions|Oignons nouveaux|🧅|L|p|20
+scallions|Oignons nouveaux|🧅|L|p|20
+garlic|Ail|🧄|L|g|5
+garlic clove|Ail|🧄|L|g|5
+garlic bulb|Ail|🧄|L|g|40
+minced garlic|Ail|🧄|L|g|5
+garlic powder|Ail en poudre|🧄|E|g|1
+garlic granules|Ail en poudre|🧄|E|g|1
+olive oil|Huile d'olive|🫒|E|ml|1
+extra virgin olive oil|Huile d'olive|🫒|E|ml|1
+vegetable oil|Huile végétale|🫗|E|ml|1
+oil|Huile végétale|🫗|E|ml|1
+sunflower oil|Huile végétale|🫗|E|ml|1
+rapeseed oil|Huile végétale|🫗|E|ml|1
+canola oil|Huile végétale|🫗|E|ml|1
+ground nut oil|Huile d'arachide|🫗|E|ml|1|#ar
+peanut oil|Huile d'arachide|🫗|E|ml|1|#ar
+sesame seed oil|Huile de sésame|🫗|E|ml|1|#se
+butter|Beurre|🧈|O|g|1|#la
+unsalted butter|Beurre|🧈|O|g|1|#la
+melted butter|Beurre|🧈|O|g|1|#la
+ghee|Ghee|🧈|O|g|1|#la
+vegan butter|Margarine végétale|🧈|E|g|1
+sugar|Sucre|🍬|E|g|1
+brown sugar|Sucre roux|🍬|E|g|1
+caster sugar|Sucre|🍬|E|g|1
+golden caster sugar|Sucre|🍬|E|g|1
+granulated sugar|Sucre|🍬|E|g|1
+icing sugar|Sucre glace|🍬|E|g|1
+vanilla sugar|Sucre vanillé|🍬|E|g|1
+palm sugar|Sucre de palme|🍬|E|g|1
+coco sugar|Sucre de coco|🍬|E|g|1
+sugar syrup|Sirop de sucre|🍯|E|ml|1
+honey|Miel|🍯|E|g|1
+clear honey|Miel|🍯|E|g|1
+potatoes|Pommes de terre|🥔|L|p|170
+red potatoes|Pommes de terre|🥔|L|p|170
+russet potato|Pommes de terre|🥔|L|p|250
+small potatoes|Pommes de terre|🥔|L|p|80
+new potatoes|Pommes de terre grenaille|🥔|L|p|60
+baby new potatoes|Pommes de terre grenaille|🥔|L|p|40
+jersey royal potatoes|Pommes de terre grenaille|🥔|L|p|60
+sweet potatoes|Patate douce|🍠|L|p|250
+parsley|Persil|🌿|L|g|1
+chopped parsley|Persil|🌿|L|g|1
+freshly chopped parsley|Persil|🌿|L|g|1
+carrots|Carottes|🥕|L|p|80
+egg|Œufs|🥚|O|p|55|#oe!p
+eggs|Œufs|🥚|O|p|55|#oe!p
+egg yolks|Jaunes d'œufs|🥚|O|p|20|#oe!p
+egg white|Blancs d'œufs|🥚|O|p|35|#oe!p
+paprika|Paprika|🌶️|E|g|1
+smoked paprika|Paprika fumé|🌶️|E|g|1
+hot smoked paprika|Paprika fumé|🌶️|E|g|1
+red pepper|Poivron rouge|🫑|L|p|160
+red peppers|Poivron rouge|🫑|L|p|160
+green pepper|Poivron vert|🫑|L|p|160
+yellow pepper|Poivron jaune|🫑|L|p|160
+mixed peppers|Poivrons|🫑|L|p|160
+sweet red peppers|Poivron rouge|🫑|L|p|160
+roasted pepper|Poivron rôti|🫑|L|p|160
+romano pepper|Poivron rouge|🫑|L|p|160
+lime|Citron vert|🍋‍🟩|L|p|60
+lime juice|Jus de citron vert|🍋‍🟩|E|ml|1
+coriander|Coriandre|🌿|L|g|1
+cilantro|Coriandre|🌿|L|g|1
+coriander leaves|Coriandre|🌿|L|g|1
+cilantro leaves|Coriandre|🌿|L|g|1
+flour|Farine|🌾|F|g|1|#gl
+plain flour|Farine|🌾|F|g|1|#gl
+all purpose flour|Farine|🌾|F|g|1|#gl
+all-purpose flour|Farine|🌾|F|g|1|#gl
+self-raising flour|Farine|🌾|F|g|1|#gl
+strong white bread flour|Farine de blé|🌾|F|g|1|#gl
+bread flour|Farine de blé|🌾|F|g|1|#gl
+strong wholemeal flour|Farine complète|🌾|F|g|1|#gl
+farine|Farine|🌾|F|g|1|#gl
+semolina|Semoule|🌾|F|g|1|#gl
+semolina flour|Semoule|🌾|F|g|1|#gl
+cornmeal|Semoule de maïs|🌽|F|g|1
+fine yellow cornmeal|Semoule de maïs|🌽|F|g|1
+white cornmeal|Semoule de maïs|🌽|F|g|1
+yellow masarepa|Farine de maïs précuite|🌽|F|g|1
+corn flour|Maïzena|🌽|E|g|1
+cornstarch|Maïzena|🌽|E|g|1
+starch|Maïzena|🌽|E|g|1
+tapioca|Tapioca|🌾|F|g|1
+buckwheat|Sarrasin|🌾|F|g|1
+buckwheat flour|Farine de sarrasin|🌾|F|g|1
+chickpea flour|Farine de pois chiches|🫘|F|g|1
+cassava flour|Farine de manioc|🌾|F|g|1
+tempura flour|Farine à tempura|🌾|F|g|1|#gl
+rice flour pancakes|Crêpes de riz|🥞|F|g|1
+sticky rice flour|Farine de riz gluant|🌾|F|g|1
+glutinous rice|Riz gluant|🍚|F|g|1
+milk|Lait|🥛|O|ml|1|#la
+whole milk|Lait|🥛|O|ml|1|#la
+almond milk|Lait d'amande|🥛|E|ml|1|#fc
+soya milk|Lait de soja|🥛|E|ml|1|#so
+evaporated milk|Lait concentré non sucré|🥛|O|ml|1|#la
+sweetened condensed milk|Lait concentré sucré|🥛|O|ml|1|#la
+ginger|Gingembre|🫚|L|g|1
+ground ginger|Gingembre en poudre|🫚|E|g|1
+ginger paste|Gingembre|🫚|L|g|1
+ginger garlic paste|Pâte ail-gingembre|🫚|E|g|1
+ginger cordial|Sirop de gingembre|🫚|E|ml|1
+tomato|Tomates|🍅|L|p|120
+tomatoes|Tomates|🍅|L|p|120
+plum tomatoes|Tomates|🍅|L|p|80
+vine tomatoes|Tomates|🍅|L|p|120
+cherry tomatoes|Tomates cerises|🍅|L|g|1
+grape tomatoes|Tomates cerises|🍅|L|g|1
+baby plum tomatoes|Tomates cerises|🍅|L|g|1
+tomato puree|Concentré de tomate|🥫|E|g|1
+tomato purée|Concentré de tomate|🥫|E|g|1
+tomato sauce|Sauce tomate|🥫|E|g|1
+passata|Coulis de tomate|🥫|E|g|1
+tinned tomatos|Tomates en boîte|🥫|E|g|1
+chopped tomatoes|Tomates en boîte|🥫|E|g|1
+canned tomatoes|Tomates en boîte|🥫|E|g|1
+diced tomatoes|Tomates en boîte|🥫|E|g|1
+tomato ketchup|Ketchup|🥫|E|g|1
+lemon|Citron|🍋|L|p|100
+lemons|Citron|🍋|L|p|100
+lemon juice|Jus de citron|🍋|E|ml|1
+cumin|Cumin|🌶️|E|g|1
+ground cumin|Cumin|🌶️|E|g|1
+cumin seeds|Cumin|🌶️|E|g|1
+thyme|Thym|🌿|L|g|1
+fresh thyme|Thym|🌿|L|g|1
+soy sauce|Sauce soja|🍶|E|ml|1|#so,gl
+red chilli|Piment rouge|🌶️|L|p|15
+green chilli|Piment vert|🌶️|L|p|15
+chilli|Piment|🌶️|L|p|15
+red chilli flakes|Piment en flocons|🌶️|E|g|1
+chilli flakes|Piment en flocons|🌶️|E|g|1
+red pepper flakes|Piment en flocons|🌶️|E|g|1
+dried chillies|Piment séché|🌶️|E|g|1
+birds-eye chillies|Piment|🌶️|L|p|5
+jalapeno|Piment jalapeño|🌶️|L|p|15
+habanero pepper|Piment|🌶️|L|p|10
+scotch bonnet|Piment|🌶️|L|p|15
+banana pepper|Piment doux|🌶️|L|p|40
+padron peppers|Piment doux|🌶️|L|p|10
+chilli powder|Piment en poudre|🌶️|E|g|1
+chili powder|Piment en poudre|🌶️|E|g|1
+hot chilli powder|Piment en poudre|🌶️|E|g|1
+red chilli powder|Piment en poudre|🌶️|E|g|1
+cayenne pepper|Piment de Cayenne|🌶️|E|g|1
+chicken stock|Bouillon de poule|🍲|E|ml|1|#ce!b
+chicken stock cube|Bouillon de poule|🍲|E|p|10|#ce!b
+chicken bouillon powder|Bouillon de poule|🍲|E|g|1|#ce!b
+beef stock|Bouillon de bœuf|🍲|E|ml|1|#ce!b
+beef stock cubes|Bouillon de bœuf|🍲|E|p|10|#ce!b
+hot beef stock|Bouillon de bœuf|🍲|E|ml|1|#ce!b
+lamb stock|Bouillon d'agneau|🍲|E|ml|1|!b
+vegetable stock|Bouillon de légumes|🍲|E|ml|1|#ce
+vegetable stock cube|Bouillon de légumes|🍲|E|p|10|#ce
+fish stock|Bouillon de poisson|🍲|E|ml|1|#po
+mint|Menthe|🌿|L|g|1
+dried mint|Menthe séchée|🌿|E|g|1
+rice|Riz|🍚|F|g|1
+basmati rice|Riz basmati|🍚|F|g|1
+jasmine rice|Riz jasmin|🍚|F|g|1
+brown rice|Riz complet|🍚|F|g|1
+paella rice|Riz à paella|🍚|F|g|1
+bay leaf|Laurier|🍃|E|p|1
+bay leaves|Laurier|🍃|E|p|1
+coconut milk|Lait de coco|🥥|E|ml|1
+coconut cream|Crème de coco|🥥|E|ml|1
+coconut|Noix de coco|🥥|E|g|1
+desiccated coconut|Noix de coco râpée|🥥|E|g|1
+beef|Bœuf|🥩|V|g|1|!b
+ground beef|Bœuf haché|🥩|V|g|1|!b
+minced beef|Bœuf haché|🥩|V|g|1|!b
+lean minced beef|Bœuf haché|🥩|V|g|1|!b
+lean minced steak|Bœuf haché|🥩|V|g|1|!b
+beef brisket|Poitrine de bœuf|🥩|V|g|1|!b
+beef shin|Jarret de bœuf|🥩|V|g|1|!b
+beef fillet|Filet de bœuf|🥩|V|g|1|!b
+fillet of steak|Filet de bœuf|🥩|V|g|1|!b
+sirloin steak|Steak de bœuf|🥩|V|g|1|!b
+sirloin steak tips|Steak de bœuf|🥩|V|g|1|!b
+beef flank steak|Steak de bœuf|🥩|V|g|1|!b
+flank steak|Steak de bœuf|🥩|V|g|1|!b
+skirty steak|Steak de bœuf|🥩|V|g|1|!b
+feather blade beef|Bœuf à braiser|🥩|V|g|1|!b
+chuck roast|Rôti de bœuf|🥩|V|g|1|!b
+oxtail|Queue de bœuf|🥩|V|g|1|!b
+corned beef|Bœuf salé|🥩|V|g|1|!b
+shredded meat|Viande effilochée|🥩|V|g|1|!b
+doner meat|Viande de kebab|🥩|V|g|1|#gl!b
+beef gravy|Sauce brune|🍲|E|ml|1|!b
+chicken thighs|Cuisses de poulet|🍗|V|g|1|!b
+chicken legs|Cuisses de poulet|🍗|V|g|1|!b
+chicken breast|Blanc de poulet|🍗|V|g|1|!b
+chicken breasts|Blanc de poulet|🍗|V|g|1|!b
+chicken|Poulet|🍗|V|g|1|!b
+chicken wings|Ailes de poulet|🍗|V|g|1|!b
+turkey|Dinde|🍗|V|g|1|!b
+lamb|Agneau|🍖|V|g|1|!b
+lamb mince|Agneau haché|🍖|V|g|1|!b
+lamb leg|Gigot d'agneau|🍖|V|g|1|!b
+lamb shoulder|Épaule d'agneau|🍖|V|g|1|!b
+lamb loin chops|Côtelettes d'agneau|🍖|V|g|1|!b
+lamb shanks|Souris d'agneau|🍖|V|g|1|!b
+goat meat|Viande de chèvre|🍖|V|g|1|!b
+parsley flakes|Persil|🌿|E|g|1
+cinnamon|Cannelle|🪵|E|g|1
+ground cinnamon|Cannelle|🪵|E|g|1
+cinnamon stick|Cannelle (bâton)|🪵|E|p|3
+allspice|Piment de la Jamaïque|🌶️|E|g|1
+ground allspice|Piment de la Jamaïque|🌶️|E|g|1
+turmeric|Curcuma|🟡|E|g|1
+turmeric powder|Curcuma|🟡|E|g|1
+ground turmeric|Curcuma|🟡|E|g|1
+basil|Basilic|🌿|L|g|1
+basil leaves|Basilic|🌿|L|g|1
+fresh basil|Basilic|🌿|L|g|1
+cucumber|Concombre|🥒|L|p|150
+celery|Céleri branche|🥬|L|g|40|#ce
+fish sauce|Sauce de poisson|🐟|E|ml|1|#po
+thai fish sauce|Sauce de poisson|🐟|E|ml|1|#po
+yeast|Levure de boulanger|🍞|E|g|1
+instant yeast|Levure de boulanger|🍞|E|g|1
+fast action yeast|Levure de boulanger|🍞|E|g|1
+baking powder|Levure chimique|🧁|E|g|1
+greek yogurt|Yaourt grec|🥣|O|g|1|#la
+yogurt|Yaourt nature|🥣|O|g|1|#la
+natural yoghurt|Yaourt nature|🥣|O|g|1|#la
+full fat yogurt|Yaourt nature|🥣|O|g|1|#la
+strained yoghurt|Yaourt grec|🥣|O|g|1|#la
+dill|Aneth|🌿|L|g|1
+dried dill|Aneth séché|🌿|E|g|1
+sour cream|Crème aigre|🥛|O|g|1|#la
+soured cream and chive dip|Crème aigre|🥛|O|g|1|#la
+full fat sour cream|Crème aigre|🥛|O|g|1|#la
+feta|Feta|🧀|O|g|1|#la
+parmesan|Parmesan|🧀|O|g|1|#la
+parmesan cheese|Parmesan|🧀|O|g|1|#la
+parmigiano-reggiano|Parmesan|🧀|O|g|1|#la
+chickpeas|Pois chiches (boîte)|🫘|F|g|1
+kidney beans|Haricots rouges (boîte)|🫘|F|g|1
+black beans|Haricots noirs (boîte)|🫘|F|g|1
+cannellini beans|Haricots blancs (boîte)|🫘|F|g|1
+butter beans|Haricots blancs (boîte)|🫘|F|g|1
+great northern beans|Haricots blancs (boîte)|🫘|F|g|1
+lima beans|Haricots de Lima (boîte)|🫘|F|g|1
+broad beans|Fèves|🫘|F|g|1
+refried beans|Haricots frits (boîte)|🫘|F|g|1
+aubergine|Aubergine|🍆|L|p|300
+egg plants|Aubergine|🍆|L|p|300
+oregano|Origan|🌿|E|g|1
+dried oregano|Origan|🌿|E|g|1
+italian seasoning|Herbes italiennes|🌿|E|g|1
+cardamom|Cardamome|🌿|E|g|1
+ground cardomom|Cardamome|🌿|E|g|1
+leek|Poireau|🥬|L|p|200
+cabbage|Chou|🥬|L|g|1
+white cabbage|Chou blanc|🥬|L|g|1
+red cabbage|Chou rouge|🥬|L|g|1
+chinese cabbage|Chou chinois|🥬|L|g|1
+chinese leaf|Chou chinois|🥬|L|g|1
+hispi (sweetheart) cabbage|Chou pointu|🥬|L|g|1
+cabbage leaves|Feuilles de chou|🥬|L|g|10
+curry powder|Curry en poudre|🍛|E|g|1|#mo
+jamaican curry powder|Curry en poudre|🍛|E|g|1|#mo
+garam masala|Garam masala|🍛|E|g|1
+biryani masala|Garam masala|🍛|E|g|1
+madras paste|Pâte de curry (sans crevettes)|🍛|E|g|1
+massaman curry paste|Pâte de curry massaman (sans crevettes)|🍛|E|g|1
+thai red curry paste|Pâte de curry rouge (sans crevettes)|🍛|E|g|1
+red curry paste|Pâte de curry rouge (sans crevettes)|🍛|E|g|1
+thai green curry paste|Pâte de curry vert (sans crevettes)|🍛|E|g|1
+green beans|Haricots verts|🫛|L|g|1
+chinese long beans|Haricots verts|🫛|L|g|1
+avocado|Avocat|🥑|L|p|200
+rice noodles|Nouilles de riz|🍜|F|g|1
+brown rice noodle|Nouilles de riz|🍜|F|g|1
+vermicelli pasta|Vermicelles|🍜|F|g|1|#gl
+noodles|Nouilles|🍜|F|g|1|#gl
+egg noodles|Nouilles aux œufs|🍜|F|g|1|#gl,oe
+worcestershire sauce|Sauce Worcestershire|🍶|E|ml|1|!X
+mushrooms|Champignons|🍄|L|g|1
+shiitake mushrooms|Champignons shiitaké|🍄|L|g|1
+lamb kidney|Rognons d'agneau|🍖|V|g|1|!X
+mozzarella|Mozzarella|🧀|O|g|1|#la
+mozzarella balls|Mozzarella|🧀|O|g|1|#la
+raisins|Raisins secs|🍇|E|g|1|#su
+light raisins|Raisins secs|🍇|E|g|1|#su
+rosemary|Romarin|🌿|L|g|1
+sweetcorn|Maïs (boîte)|🌽|E|g|1
+creamed corn|Maïs à la crème (boîte)|🌽|E|g|1|#la
+corn on the cob|Épis de maïs|🌽|L|p|200
+heavy cream|Crème liquide|🥛|O|ml|1|#la
+double cream|Crème liquide|🥛|O|ml|1|#la
+single cream|Crème légère|🥛|O|ml|1|#la
+whipping cream|Crème liquide|🥛|O|ml|1|#la
+cream|Crème liquide|🥛|O|ml|1|#la
+clotted cream|Crème épaisse|🥛|O|g|1|#la
+creme fraiche|Crème fraîche|🥛|O|g|1|#la
+rice vinegar|Vinaigre de riz|🍶|E|ml|1
+vinegar|Vinaigre|🍶|E|ml|1
+white vinegar|Vinaigre blanc|🍶|E|ml|1
+malt vinegar|Vinaigre de malt|🍶|E|ml|1|#gl
+balsamic vinegar|Vinaigre balsamique|🍶|E|ml|1
+spinach|Épinards|🥬|L|g|1
+pita bread|Pita|🫓|F|p|60|#gl
+naan bread|Pain naan (sans lait)|🫓|F|p|90|#gl
+pumpkin|Potiron|🎃|L|g|1
+pumpkin puree|Purée de potiron|🎃|E|g|1
+butternut squash|Courge butternut|🎃|L|g|1
+squash|Courge|🎃|L|g|1
+zapallo squash|Courge|🎃|L|g|1
+bread|Pain|🍞|F|g|1|#gl
+toast|Pain|🍞|F|g|1|#gl
+crusty bread|Pain croustillant|🍞|F|g|1|#gl
+wholegrain bread|Pain complet|🍞|F|g|1|#gl
+rye bread|Pain de seigle|🍞|F|g|1|#gl
+rye|Seigle|🍞|F|g|1|#gl
+baguette|Baguette|🥖|F|p|250|#gl
+ciabatta|Ciabatta|🥖|F|p|250|#gl
+bun|Petit pain|🍞|F|p|80|#gl
+sesame seed burger buns|Pains à burger|🍔|F|p|80|#gl,se
+rocket|Roquette|🥬|L|g|1
+nutmeg|Noix de muscade|🌰|E|g|1
+ground nutmeg|Noix de muscade|🌰|E|g|1
+mustard|Moutarde|🟡|E|g|1|#mo
+english mustard|Moutarde|🟡|E|g|1|#mo
+dijon mustard|Moutarde de Dijon|🟡|E|g|1|#mo
+mustard powder|Moutarde en poudre|🟡|E|g|1|#mo
+mustard seeds|Graines de moutarde|🟡|E|g|1|#mo
+mayonnaise|Mayonnaise|🥚|E|g|1|#oe,mo
+harissa spice|Harissa|🌶️|E|g|1
+hotsauce|Sauce piquante|🌶️|E|ml|1
+tobasco sauce|Sauce piquante|🌶️|E|ml|1
+chilli sauce|Sauce piment|🌶️|E|ml|1
+sweet chilli sauce|Sauce chili douce|🌶️|E|ml|1
+red pepper sauce|Sauce poivron|🌶️|E|ml|1
+red pepper paste|Pâte de poivron|🌶️|E|g|1
+sriracha|Sriracha|🌶️|E|ml|1
+sesame seed|Graines de sésame|⚪|E|g|1|#se
+tahini|Tahini|🥜|E|g|1|#se
+tahini paste|Tahini|🥜|E|g|1|#se
+yellow split peas|Pois cassés|🫛|F|g|1
+courgettes|Courgettes|🥒|L|p|200
+zucchini|Courgettes|🥒|L|p|200
+cumin seeds|Cumin|🌶️|E|g|1
+salmon|Saumon|🐟|V|g|1|#po!p
+hot smoked flaked salmon|Saumon fumé effiloché|🐟|V|g|1|#po!p
+black olives|Olives noires|🫒|E|g|1
+green olives|Olives vertes|🫒|E|g|1
+ground coriander|Coriandre moulue|🌿|E|g|1
+coriander seeds|Coriandre en graines|🌿|E|g|1
+beetroot|Betterave|🟣|L|p|100
+cooked beetroot|Betterave cuite|🟣|L|g|1
+beets|Betterave|🟣|L|p|100
+lettuce|Laitue|🥬|L|p|250
+little gem lettuce|Laitue|🥬|L|p|100
+iceberg lettuce|Laitue|🥬|L|p|400
+baby lettuce leaves|Jeunes pousses|🥬|L|g|1
+peas|Petits pois|🟢|L|g|1
+petit pois|Petits pois|🟢|L|g|1
+sugar snap peas|Pois gourmands|🟢|L|g|1
+macaroni|Macaronis|🍝|F|g|1|#gl
+spaghetti|Spaghetti|🍝|F|g|1|#gl
+linguine pasta|Linguine|🍝|F|g|1|#gl
+fettuccine|Tagliatelles|🍝|F|g|1|#gl
+farfalle|Farfalle|🍝|F|g|1|#gl
+penne rigate|Penne|🍝|F|g|1|#gl
+lasagne sheets|Feuilles de lasagne|🍝|F|g|1|#gl
+chives|Ciboulette|🌿|L|g|1
+chopped chive|Ciboulette|🌿|L|g|1
+saffron|Safran|🌼|E|g|1
+vanilla extract|Extrait de vanille|🍦|E|ml|1
+vanilla|Vanille|🍦|E|ml|1
+vanilla pod|Gousse de vanille|🍦|E|p|3
+almond essence|Arôme d'amande|🌰|E|ml|1|#fc
+walnuts|Noix|🌰|E|g|1|#fc
+pine nuts|Pignons de pin|🌰|E|g|1|#fc
+almonds|Amandes|🌰|E|g|1|#fc
+cashew nuts|Noix de cajou|🌰|E|g|1|#fc
+pistachio|Pistaches|🌰|E|g|1|#fc
+peanuts|Cacahuètes|🥜|E|g|1|#ar
+roasted peanut|Cacahuètes|🥜|E|g|1|#ar
+unsalted peanuts|Cacahuètes|🥜|E|g|1|#ar
+peanut butter|Beurre de cacahuète|🥜|E|g|1|#ar
+cooked chestnut|Châtaignes|🌰|E|g|1|#fc
+tamarind paste|Pâte de tamarin|🟤|E|g|1
+tamarind ball|Pâte de tamarin|🟤|E|g|1
+orange|Orange|🍊|L|p|200
+orange juice|Jus d'orange|🍊|E|ml|1
+broccoli|Brocoli|🥦|L|g|1
+purple sprouting broccoli|Brocoli|🥦|L|g|1
+cannellini beans|Haricots blancs (boîte)|🫘|F|g|1
+dried apricots|Abricots secs|🍑|E|g|1|#su
+apricot|Abricots|🍑|L|p|50
+apricot jam|Confiture d'abricot|🍑|E|g|1
+prunes|Pruneaux|🍇|E|g|1
+shortening|Matière grasse végétale|🧈|E|g|1
+puff pastry|Pâte feuilletée (sans beurre)|🥐|F|g|1|#gl
+shortcrust pastry|Pâte brisée (sans beurre)|🥐|F|g|1|#gl
+ready rolled shortcrust pastry|Pâte brisée (sans beurre)|🥐|F|g|1|#gl
+filo pastry|Pâte filo|🥐|F|g|1|#gl
+phyllo dough|Pâte filo|🥐|F|g|1|#gl
+couscous|Couscous|🌾|F|g|1|#gl
+goats cheese|Fromage de chèvre|🧀|O|g|1|#la
+cheese|Fromage|🧀|O|g|1|#la
+cheddar cheese|Cheddar|🧀|O|g|1|#la
+mature cheddar|Cheddar|🧀|O|g|1|#la
+gouda cheese|Gouda|🧀|O|g|1|#la
+gruyère|Gruyère|🧀|O|g|1|#la
+emmentaler cheese|Emmental|🧀|O|g|1|#la
+stilton cheese|Bleu|🧀|O|g|1|#la
+brie|Brie|🧀|O|g|1|#la
+queso fresco|Fromage frais|🧀|O|g|1|#la
+cottage cheese|Cottage cheese|🧀|O|g|1|#la
+farmers cheese|Fromage blanc|🧀|O|g|1|#la
+cream cheese|Fromage à tartiner|🧀|O|g|1|#la
+paneer|Paneer|🧀|O|g|1|#la
+cheese curds|Fromage frais|🧀|O|g|1|#la
+liquid cheese|Sauce au fromage|🧀|O|g|1|#la
+shredded mexican cheese|Fromage râpé|🧀|O|g|1|#la
+shredded monterey jack cheese|Fromage râpé|🧀|O|g|1|#la
+monterey jack cheese|Fromage râpé|🧀|O|g|1|#la
+colby jack cheese|Fromage râpé|🧀|O|g|1|#la
+panquehue cheese|Fromage frais|🧀|O|g|1|#la
+västerbottensost cheese|Fromage|🧀|O|g|1|#la
+fennel|Fenouil|🥬|L|p|250
+fennel bulb|Fenouil|🥬|L|p|250
+fennel seeds|Graines de fenouil|🥬|E|g|1
+caraway seed|Graines de carvi|🌿|E|g|1
+star anise|Badiane|⭐|E|p|1
+smoked haddock|Églefin fumé|🐟|V|g|1|#po!p
+cod|Cabillaud|🐟|V|g|1|#po!p
+salt cod|Morue salée|🐟|V|g|1|#po!p
+white fish|Poisson blanc|🐟|V|g|1|#po!p
+fish fillet|Filet de poisson|🐟|V|g|1|#po!p
+sea bass fillets|Filets de bar|🐟|V|g|1|#po!p
+barramundi|Barramundi|🐟|V|g|1|#po!p
+red snapper|Vivaneau|🐟|V|g|1|#po!p
+rainbow trout|Truite|🐟|V|g|1|#po!p
+trout|Truite|🐟|V|g|1|#po!p
+mackerel|Maquereau|🐟|V|g|1|#po!p
+herring|Hareng|🐟|V|g|1|#po!p
+sardines|Sardines|🐟|V|g|1|#po!p
+pilchards|Sardines|🐟|V|g|1|#po!p
+tuna|Thon|🐟|V|g|1|#po!p
+codfish bulljaw|Morue|🐟|V|g|1|#po!p
+lentils|Lentilles|🫘|F|g|1
+french lentils|Lentilles vertes|🫘|F|g|1
+brown lentils|Lentilles|🫘|F|g|1
+green red lentils|Lentilles|🫘|F|g|1
+toor dal|Lentilles dal|🫘|F|g|1
+double cream|Crème liquide|🥛|O|ml|1|#la
+hummus|Houmous|🥣|E|g|1|#se
+falafel|Falafels|🧆|E|g|1|#gl,se
+tortillas|Tortillas|🌯|F|p|40|#gl
+flour tortilla|Tortillas|🌯|F|p|40|#gl
+corn tortillas|Tortillas de maïs|🌯|F|p|30
+hard taco shells|Coques à tacos|🌮|F|p|15
+corn arepa filled with mozarella cheese|Arepa au fromage|🫓|F|p|150|#la
+salsa|Salsa|🍅|E|g|1
+green salsa|Salsa verte|🍅|E|g|1
+pico de gallo sauce|Salsa|🍅|E|g|1
+enchilada sauce|Sauce enchilada|🍅|E|ml|1|#gl
+fajita seasoning|Épices fajitas|🌶️|E|g|1
+all-purpose seasoning|Assaisonnement|🧂|E|g|1
+seasoning|Assaisonnement|🧂|E|g|1
+cajun|Épices cajun|🌶️|E|g|1
+jerk|Épices jerk|🌶️|E|g|1
+sumac|Sumac|🌿|E|g|1
+za'atar|Zaatar|🌿|E|g|1
+pomegranate molasses|Mélasse de grenade|🍷|E|ml|1
+pomegranate|Grenade|🍎|L|p|250
+ras el hanout|Ras el hanout|🌶️|E|g|1
+kabse spice|Épices kabsa|🌶️|E|g|1
+pul biber|Piment d'Alep|🌶️|E|g|1
+chinese five spice powder|Cinq-épices|🌶️|E|g|1
+five spice powder|Cinq-épices|🌶️|E|g|1
+sichuan pepper|Poivre du Sichuan|🌶️|E|g|1
+fenugreek|Fenugrec|🌿|E|g|1
+clove|Clou de girofle|🌿|E|p|1
+cloves|Clou de girofle|🌿|E|p|1
+ground clove|Clou de girofle|🌿|E|g|1
+sage|Sauge|🌿|L|g|1
+marjoram|Marjolaine|🌿|L|g|1
+tarragon leaves|Estragon|🌿|L|g|1
+summer savoury|Sarriette|🌿|L|g|1
+lemongrass|Citronnelle|🌿|L|g|1
+lemongrass stalks|Citronnelle|🌿|L|g|1
+kaffir lime leaves|Feuilles de combava|🍃|E|p|1
+lime leaves|Feuilles de combava|🍃|E|p|1
+pandan leaves|Feuilles de pandan|🍃|E|p|1
+banana leaves|Feuilles de bananier|🍃|E|p|10
+mint sauce|Sauce à la menthe|🌿|E|g|1
+gochujang|Gochujang|🌶️|E|g|1|#so,gl
+doubanjiang|Pâte de piment fermenté|🌶️|E|g|1|#so,gl
+fermented black beans|Haricots noirs fermentés|🫘|E|g|1|#so,gl
+hoisin sauce|Sauce hoisin|🍶|E|ml|1|#so,gl,se
+duck sauce|Sauce aigre-douce|🍶|E|ml|1
+chinese sesame sauce|Sauce au sésame|🍶|E|ml|1|#se
+garlic sauce|Sauce à l'ail|🧄|E|g|1|#oe
+rose water|Eau de rose|🌹|E|ml|1
+ground mahleb|Mahleb|🌿|E|g|1
+khus khus|Graines de pavot|🌿|E|g|1
+poppy seeds|Graines de pavot|🌿|E|g|1
+bamboo shoot|Pousses de bambou|🎍|E|g|1
+bean sprouts|Pousses de soja|🌱|L|g|1
+soya bean|Soja|🫘|F|g|1|#so
+tofu|Tofu|🧊|V|g|1|#so!p
+silken tofu|Tofu soyeux|🧊|V|g|1|#so!p
+marinated tofu|Tofu mariné|🧊|V|g|1|#so!p
+stir-fry vegetables|Légumes pour wok|🥦|L|g|1
+pak choi|Pak choï|🥬|L|g|1
+bok choi|Pak choï|🥬|L|g|1
+baby pak koi|Pak choï|🥬|L|g|1
+chinese cabbage|Chou chinois|🥬|L|g|1
+daikon radish|Radis daikon|🥕|L|g|1
+radish|Radis|🥕|L|g|1
+turnips|Navets|🥬|L|g|1
+swede|Rutabaga|🥬|L|g|1
+parsnips|Panais|🥕|L|g|1
+celeriac|Céleri-rave|🥬|L|g|1|#ce
+jerusalem artichokes|Topinambours|🥔|L|g|1
+asparagus|Asperges|🥬|L|g|1
+white asparagus|Asperges blanches|🥬|L|g|1
+kale|Chou kale|🥬|L|g|1
+callaloo|Callaloo|🥬|L|g|1
+sorrel jam|Confiture d'oseille|🥬|E|g|1
+dried sorrel|Oseille séchée|🥬|E|g|1
+mulukhiyah|Mloukhia|🥬|L|g|1
+pickled grape leaves|Feuilles de vigne|🍃|E|g|1
+vine leaves|Feuilles de vigne|🍃|E|g|1
+dill pickles|Cornichons|🥒|E|g|1
+pickle juice|Jus de cornichons|🥒|E|ml|1
+capers|Câpres|🫒|E|g|1
+raspberries|Framboises|🍓|L|g|1
+blackberries|Mûres|🫐|L|g|1
+strawberries|Fraises|🍓|L|g|1
+cranberry|Canneberges|🍓|E|g|1
+cherry|Cerises|🍒|L|g|1
+mango|Mangue|🥭|L|p|300
+pineapple chunks|Ananas en morceaux|🍍|E|g|1
+pineapple juice|Jus d'ananas|🍍|E|ml|1
+green papaya|Papaye verte|🥭|L|g|1
+plantain|Banane plantain|🍌|L|p|200
+fried ripe bananas|Bananes plantain frites|🍌|L|p|150
+yuca|Manioc|🥔|L|g|1
+cassava|Manioc|🥔|L|g|1
+taro|Taro|🥔|L|g|1
+yautia|Taro|🥔|L|g|1
+white yam|Igname|🥔|L|g|1
+cassaba|Manioc|🥔|L|g|1
+breadfruit|Fruit à pain|🍈|L|g|1
+ackee|Ackee|🍈|L|g|1
+grits|Grits de maïs|🌽|F|g|1
+freekeh|Freekeh|🌾|F|g|1|#gl
+bulgur wheat|Boulgour|🌾|F|g|1|#gl
+quinoa|Quinoa|🌾|F|g|1
+ground oats|Flocons d'avoine|🌾|F|g|1|#gl
+mixed grain|Céréales mélangées|🌾|F|g|1|#gl
+fries|Frites|🍟|F|g|1
+pretzels|Bretzels|🥨|F|g|1|#gl
+dried apricots|Abricots secs|🍑|E|g|1|#su
+cacao|Cacao|🍫|E|g|1
+flax eggs|Œufs de lin|🌱|E|g|1
+mung bean paste|Pâte de haricots mungo|🫘|E|g|1
+longan|Longane|🍈|E|g|1
+roasted vegetables|Légumes rôtis|🥕|L|g|1
+vinaigrette dressing|Vinaigrette|🥗|E|ml|1|#mo
+horseradish|Raifort|🥕|E|g|1
+sazon goya with azafran|Assaisonnement sazón|🧂|E|g|1
+sazon|Assaisonnement sazón|🧂|E|g|1
+achiote seeds|Graines de rocou|🌶️|E|g|1
+achiote paste|Pâte de rocou|🌶️|E|g|1
+salsa lizano|Sauce Lizano|🍶|E|ml|1
+suet|Graisse de bœuf|🥩|E|g|1|!b
+lamb fat|Graisse d'agneau|🥩|E|g|1|!b
+mincemeat|Mincemeat|🥧|E|g|1
+breadcrumbs|Chapelure|🍞|F|g|1|#gl
+white wine vinegar|Vinaigre de vin blanc|🍶|E|ml|1|#su
+red wine vinegar|Vinaigre de vin rouge|🍶|E|ml|1|#su
+apple cider vinegar|Vinaigre de cidre|🍶|E|ml|1
+cider vinegar|Vinaigre de cidre|🍶|E|ml|1
+sherry vinegar|Vinaigre de xérès|🍶|E|ml|1|#su
+white wine|Vin blanc cacher|🍷|E|ml|1|#su
+dry white wine|Vin blanc cacher|🍷|E|ml|1|#su
+red wine|Vin rouge cacher|🍷|E|ml|1|#su
+oyster sauce|Sauce d'huître|🍶|E|ml|1|!X
+floury potatoes|Pommes de terre|🥔|L|p|200
+frozen peas|Petits pois|🟢|L|g|1
+chicken drumsticks|Pilons de poulet|🍗|V|g|1|!b
+udon noodles|Nouilles udon|🍜|F|g|1|#gl
+oyster mushrooms|Pleurotes|🍄|L|g|1
+rice paper sheets|Galettes de riz|🫓|F|p|5
+water chestnut|Châtaignes d'eau|🌰|E|g|1
+black eyed peas|Pois à œil noir|🫘|F|g|1
+white bread|Pain blanc|🍞|F|g|1|#gl
+coconut oil|Huile de coco|🥥|E|ml|1
+barbeque sauce|Sauce barbecue|🍖|E|ml|1
+maple syrup|Sirop d'érable|🍁|E|ml|1
+black treacle|Mélasse|🍯|E|g|1
+bicarbonate of soda|Bicarbonate|🧁|E|g|1
+bowtie pasta|Farfalle|🍝|F|g|1|#gl
+potato starch|Fécule de pomme de terre|🥔|E|g|1
+gruyere cheese|Gruyère|🧀|O|g|1|#la
+swiss cheese|Emmental|🧀|O|g|1|#la
+fromage frais|Fromage frais|🧀|O|g|1|#la
+pecorino|Pecorino|🧀|O|g|1|#la
+chimichurri sauce|Sauce chimichurri|🌿|E|g|1
+savoy cabbage|Chou de Milan|🥬|L|g|1
+napa cabbage|Chou chinois|🥬|L|g|1
+haddock|Églefin|🐟|V|g|1|#po!p
+oats|Flocons d'avoine|🌾|F|g|1|#gl
+sweet smoked paprika|Paprika fumé|🌶️|E|g|1
+carrot|Carottes|🥕|L|p|80
+rice flour|Farine de riz|🌾|F|g|1
+muscovado sugar|Sucre roux|🍬|E|g|1
+bread rolls|Petits pains|🍞|F|p|60|#gl
+stale bread|Pain rassis|🍞|F|g|1|#gl
+dried white beans|Haricots blancs secs|🫘|F|g|1
+runner beans|Haricots verts|🫛|L|g|1
+pinto beans|Haricots pinto (boîte)|🫘|F|g|1
+canned beans|Haricots (boîte)|🫘|F|g|1
+apples|Pommes|🍎|L|p|180
+grapefruit|Pamplemousse|🍊|L|p|300
+banana|Banane|🍌|L|p|120
+tabasco sauce|Sauce piquante|🌶️|E|ml|1
+wholegrain mustard|Moutarde à l'ancienne|🟡|E|g|1|#mo
+salted butter|Beurre|🧈|O|g|1|#la
+unsweetened coconut milk|Lait de coco|🥥|E|ml|1
+sushi rice|Riz à sushi|🍚|F|g|1
+wood ear mushrooms|Champignons noirs|🍄|L|g|1
+flat rice noodles|Nouilles de riz|🍜|F|g|1
+duck legs|Cuisses de canard|🍗|V|g|1|!b
+sweet peppadew peppers|Poivrons doux|🫑|L|g|1
+chinese broccoli|Brocoli chinois|🥦|L|g|1
+chilli bean paste|Pâte de piment fermenté|🌶️|E|g|1|#so,gl
+szechuan peppercorns|Poivre du Sichuan|🌶️|E|g|1
+palm hearts|Cœurs de palmier|🌴|E|g|1
+pimento stuffed olives|Olives farcies|🫒|E|g|1
+galangal paste|Pâte de galanga|🫚|E|g|1
+beef cutlet|Escalope de bœuf|🥩|V|g|1|!b
+beef stock concentrate|Bouillon de bœuf|🍲|E|g|1|#ce!b
+ground onion|Oignon en poudre|🧅|E|g|1
+bryndza cheese|Fromage de brebis|🧀|O|g|1|#la
+# ingrédients de remplacement (adaptation cachère)
+_creme_vegetale|Crème végétale (soja)|🥛|E|ml|1|#so
+_yaourt_soja|Yaourt de soja|🥣|E|g|1|#so
+# desserts et pains
+condensed milk|Lait concentré sucré|🥛|O|ml|1|#la
+dark chocolate|Chocolat noir|🍫|E|g|1|#so
+plain chocolate|Chocolat noir|🍫|E|g|1|#so
+chocolate chips|Pépites de chocolat|🍫|E|g|1|#so,la
+milk chocolate|Chocolat au lait|🍫|E|g|1|#so,la
+white chocolate|Chocolat blanc|🍫|E|g|1|#so,la
+powdered sugar|Sucre glace|🍬|E|g|1
+ground sugar|Sucre glace|🍬|E|g|1
+dark brown soft sugar|Sucre roux|🍬|E|g|1
+light brown soft sugar|Sucre roux|🍬|E|g|1
+dark soft brown sugar|Sucre roux|🍬|E|g|1
+demerara sugar|Sucre roux|🍬|E|g|1
+cocoa|Cacao|🍫|E|g|1
+cocoa powder|Cacao|🍫|E|g|1
+unsweetened cocoa|Cacao|🍫|E|g|1
+dulce de leche|Confiture de lait|🍮|O|g|1|#la
+golden syrup|Sirop de sucre roux|🍯|E|g|1
+molasses|Mélasse|🍯|E|g|1
+date molasses|Sirop de dattes|🍯|E|g|1
+lemon zest|Zeste de citron|🍋|E|g|1
+orange zest|Zeste d'orange|🍊|E|g|1
+unwaxed lemon|Citron|🍋|L|p|100
+dried fruit|Fruits secs|🍇|E|g|1|#su
+currants|Raisins secs|🍇|E|g|1|#su
+sultanas|Raisins secs|🍇|E|g|1|#su
+mixed peel|Écorces confites|🍊|E|g|1|#su
+orange blossom water|Eau de fleur d'oranger|🌸|E|ml|1
+jam|Confiture|🍓|E|g|1
+raspberry jam|Confiture de framboises|🍓|E|g|1
+strawberry jam|Confiture de fraises|🍓|E|g|1
+blackcurrant jam|Confiture de cassis|🫐|E|g|1
+custard|Crème anglaise|🍮|O|ml|1|#la,oe
+wheat flour|Farine|🌾|F|g|1|#gl
+white flour|Farine|🌾|F|g|1|#gl
+strong white flour|Farine de blé|🌾|F|g|1|#gl
+rye flour|Farine de seigle|🌾|F|g|1|#gl
+porridge oats|Flocons d'avoine|🌾|F|g|1|#gl
+rolled oats|Flocons d'avoine|🌾|F|g|1|#gl
+blueberries|Myrtilles|🫐|L|g|1
+frozen mixed berries|Fruits rouges surgelés|🍓|L|g|1
+rhubarb|Rhubarbe|🌿|L|g|1
+figs|Figues|🍈|L|p|50
+pitted dates|Dattes|🌴|E|g|1
+dates|Dattes|🌴|E|g|1
+peaches|Pêches|🍑|L|p|150
+pears|Poires|🍐|L|p|170
+plums|Prunes|🍇|L|p|60
+cherries|Cerises|🍒|L|g|1
+bramley apples|Pommes|🍎|L|p|180
+braeburn apples|Pommes|🍎|L|p|180
+apple|Pommes|🍎|L|p|180
+bananas|Banane|🍌|L|p|120
+pineapple|Ananas|🍍|L|p|1200
+oranges|Orange|🍊|L|p|200
+sour milk|Lait fermenté|🥛|O|ml|1|#la
+buttermilk|Lait fermenté|🥛|O|ml|1|#la
+ricotta|Ricotta|🧀|O|g|1|#la
+mascarpone|Mascarpone|🧀|O|g|1|#la
+ground walnuts|Noix|🌰|E|g|1|#fc
+pecan nuts|Noix de pécan|🌰|E|g|1|#fc
+hazlenuts|Noisettes|🌰|E|g|1|#fc
+hazelnuts|Noisettes|🌰|E|g|1|#fc
+ground almonds|Amandes en poudre|🌰|E|g|1|#fc
+flaked almonds|Amandes effilées|🌰|E|g|1|#fc
+almond paste|Pâte d'amande|🌰|E|g|1|#fc
+almond extract|Arôme d'amande|🌰|E|ml|1|#fc
+coconut flakes|Noix de coco râpée|🥥|E|g|1
+tamarind pulp|Pâte de tamarin|🟤|E|g|1
+margarine|Margarine végétale|🧈|E|g|1
+free-range egg, beaten|Œufs|🥚|O|p|55|#oe!p
+free-range eggs, beaten|Œufs|🥚|O|p|55|#oe!p
+egg whites|Blancs d'œufs|🥚|O|p|35|#oe!p
+digestive biscuits|Biscuits sablés|🍪|F|g|1|#gl,la
+maria cookies|Biscuits sablés|🍪|F|g|1|#gl,la
+graham cracker crumbs|Biscuits sablés|🍪|F|g|1|#gl,la
+oreo cookies|Biscuits au cacao|🍪|F|g|1|#gl,so
+meringue nests|Meringues|🍥|E|g|1|#oe
+cream of tartar|Crème de tartre|🧁|E|g|1
+speculaas spice mix|Épices à pain d'épices|🌿|E|g|1
+gingerbread spice|Épices à pain d'épices|🌿|E|g|1
+mixed spice|Épices à pain d'épices|🌿|E|g|1
+vanilla essence|Extrait de vanille|🍦|E|ml|1
+custard powder|Poudre à crème|🍮|E|g|1
+maple syrup|Sirop d'érable|🍁|E|ml|1
+ice cubes|Glaçons|🧊|E|g|1|!Z
+ice cream|Glace à la vanille|🍨|O|g|1|#la,oe
+vanilla ice cream|Glace à la vanille|🍨|O|g|1|#la,oe
+potato|Pommes de terre|🥔|L|p|170

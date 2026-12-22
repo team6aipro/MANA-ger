@@ -112,12 +112,16 @@ for categorie, nom_rayon in RAYONS + [(c, c) for c in sorted(inconnues)]:
                 key=f"achat_{semaine}_{ligne['id']}",
             )
             # Nom hébreu hors du libellé : une case à cocher ne peut pas porter lang="he".
-            if cx.preferences().get("afficher_hebreu", True):
+            if ligne["nom_he"] and cx.preferences().get("afficher_hebreu", True):
                 st.markdown(f'<div class="nom-he">{theme.hebreu(ligne["nom_he"])}</div>', unsafe_allow_html=True)
 
 texte = f"Courses — {donnees.CHAINES[chaine]}\n" + "\n".join(
     f"[ ] {ligne['nom']}"
-    + (f" / {bidi.isoler_texte(ligne['nom_he'])}" if cx.preferences().get("afficher_hebreu", True) else "")
+    + (
+        f" / {bidi.isoler_texte(ligne['nom_he'])}"
+        if ligne["nom_he"] and cx.preferences().get("afficher_hebreu", True)
+        else ""
+    )
     + f" : {ligne['a_acheter']}"
     for ligne in pa["lignes"]
 )

@@ -34,7 +34,11 @@ class ErreurIA(Exception):
 
 
 def _liste_catalogue(catalogue: dict) -> str:
-    return "\n".join(f'- {i["id"]} ({i["nom_fr"]}, unité: {i["unite"]}, {i["cacherout"]})' for i in catalogue.values())
+    return "\n".join(
+        f'- {i["id"]} ({i["nom_fr"]}, unité: {i["unite"]}, {i["cacherout"]})'
+        for i in catalogue.values()
+        if i.get("source") != "mealdb"  # catalogue de base seulement : la demande reste courte
+    )
 
 
 def _demande(nb: int, prefs: dict, catalogue: dict) -> str:

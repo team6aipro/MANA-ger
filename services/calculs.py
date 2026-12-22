@@ -61,7 +61,7 @@ def ligne_achat(ingredient: dict, quantite: float, prix_unitaire: float | None) 
     return {
         "id": ingredient["id"],
         "nom": ingredient["nom_fr"],
-        "nom_he": ingredient["nom_he"],
+        "nom_he": ingredient.get("nom_he", ""),
         "quantite": quantite,
         "unite": ingredient["unite"],
         "a_acheter": a_acheter,

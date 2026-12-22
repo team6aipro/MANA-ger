@@ -102,21 +102,15 @@ with st.form("prefs", border=False):
         )
 
     with st.container(border=True):
-        st.markdown("**🚫 Ingrédients à éviter** · touchez pour exclure")
-        a_eviter = []
-        categories = {}
-        for ing in catalogue.values():
-            categories.setdefault(ing["categorie"], []).append(ing["id"])
-        for cat, ids in categories.items():
-            choix = st.pills(
-                cat,
-                ids,
-                selection_mode="multi",
-                format_func=lambda i: f'{catalogue[i]["emoji"]} {catalogue[i]["nom_fr"]}',
-                default=[i for i in ids if i in prefs["a_eviter"]],
-                key=f"eviter_{cat}",
-            )
-            a_eviter += choix
+        st.markdown("**🚫 Ingrédients à éviter**")
+        a_eviter = st.multiselect(
+            "Ingrédients à éviter",
+            sorted(catalogue, key=lambda i: catalogue[i]["nom_fr"]),
+            default=[i for i in prefs["a_eviter"] if i in catalogue],
+            format_func=lambda i: f'{catalogue[i]["emoji"]} {catalogue[i]["nom_fr"]}',
+            placeholder="Chercher un ingrédient à exclure…",
+            label_visibility="collapsed",
+        )
 
     with st.container(border=True):
         st.markdown("**🏪 Mes magasins** · le plus proche de chez vous")

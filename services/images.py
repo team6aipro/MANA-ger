@@ -74,7 +74,13 @@ def credit(id_recette: str) -> dict | None:
     }
 
 
-NOMS_SOURCES = {"wikimedia": "Wikimedia Commons", "unsplash": "Unsplash", "pexels": "Pexels", "local": ""}
+NOMS_SOURCES = {
+    "wikimedia": "Wikimedia Commons",
+    "unsplash": "Unsplash",
+    "pexels": "Pexels",
+    "themealdb": "",
+    "local": "",
+}
 
 
 def credit_html(id_recette: str, nouvel_onglet: str) -> str:

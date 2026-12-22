@@ -93,7 +93,10 @@ def choisir_plat(i: int):
 
     if not liste:
         st.info("Aucun plat ne correspond. Essayez moins de filtres, ou créez des recettes avec l'IA (bas de page).")
-    for r in liste:
+    MAX = 30  # au-delà, la fenêtre devient lente : la recherche affine
+    if len(liste) > MAX:
+        st.caption(f"{MAX} plats affichés sur {len(liste)}. Utilisez la recherche pour affiner.")
+    for r in liste[:MAX]:
         with st.container(border=True):
             st.markdown(
                 carte_recette.carte_plat(

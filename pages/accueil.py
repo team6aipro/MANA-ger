@@ -125,4 +125,5 @@ st.markdown(f'<ol class="semaine-grille" aria-label="Votre semaine">{"".join(jou
 with st.container(key="raccourcis"):
     st.page_link("pages/menu_semaine.py", label="Voir le menu", icon=":material/restaurant:")
     st.page_link("pages/courses.py", label="Liste de courses", icon=":material/shopping_cart:")
+    st.page_link("pages/recettes.py", label="Toutes les recettes", icon=":material/menu_book:")
     st.page_link("pages/decouvrir.py", label="Découvrir des recettes", icon=":material/favorite:")

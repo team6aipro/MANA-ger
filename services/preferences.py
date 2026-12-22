@@ -47,6 +47,8 @@ NOMS_TYPE = {
     "poele": "les plats à la poêle",
     "oeufs": "les plats aux œufs",
     "soupe": "les soupes",
+    "dessert": "les desserts",
+    "accompagnement": "les pains et accompagnements",
 }
 
 

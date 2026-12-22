@@ -9,7 +9,7 @@ RECETTES = donnees.recettes_base()
 
 def test_toutes_les_recettes_de_base_sont_valides():
     for r in RECETTES:
-        assert regles.erreurs_recette(r, CAT) == [], r["id"]
+        assert regles.erreurs_recette(r, CAT, 30 if r["source"] == "mealdb" else 12) == [], r["id"]
 
 
 def test_recettes_assez_nombreuses_et_ids_uniques():

@@ -1,0 +1,408 @@
+# id|titre français   (un « - » à la place du titre = plat écarté : pas un dîner, ou déjà dans l'appli)
+53527|-
+53262|Kebab Adana
+53158|Patatas bravas à l'air fryer
+53525|-
+53284|-
+53282|Carottes à l'algérienne
+53288|Salade de poivrons à l'algérienne (Flafla)
+53281|Boulettes de bœuf à l'algérienne (Kefta)
+53529|-
+53495|Curry de poisson cambodgien (Amok trey)
+53430|Petit-déjeuner d'Antigua à la morue
+53439|Arepa
+53334|Arepa Pabellón
+53329|Arepa pelua
+53278|Aubergines grillées et houmous
+53267|Salade d'aubergines et couscous
+53099|Burgers à l'australienne
+53107|Purée d'avocat et pommes de terre grenaille
+53050|Poulet Ayam Percik
+53094|Baba ganoush
+52807|Baingan bharta (aubergine fumée)
+53456|-
+53460|-
+53559|-
+52959|Saumon au four, fenouil et tomates
+53548|-
+53440|Balchi di Pisca
+53451|Curry de poisson du Bangladesh au radis daikon
+53103|Barramundi aux épices marocaines
+52997|Bowls banh mi au bœuf et mayonnaise sriracha
+52812|Pot-au-feu de poitrine de bœuf
+53070|Bœuf Caldereta
+53359|Bœuf Mandi
+53068|Bœuf Mechado
+53238|Pho de bœuf
+53053|Bœuf Rendang
+52834|Bœuf Stroganoff
+52824|Rôti de bœuf du dimanche
+53307|-
+53313|Latkes de betterave
+53078|Soupe de betterave (Borchtch)
+53466|Poulet Waterzooi belge
+53453|Curry de poulet du Bengale aux pommes de terre
+53069|Bistek
+53546|Soupe de haricots noirs
+53536|Marmite de haricots noirs
+53080|-
+53401|Bolani aux pommes de terre
+53438|-
+53311|Borchtch au bœuf
+52914|Pommes de terre boulangère
+53305|Chou farci braisé
+53476|-
+53076|Omelette au pain
+53458|Fruit à pain au beurre
+53562|Tacos de fruit à pain
+52842|Soupe brocoli et bleu
+52940|Poulet mijoté à la jamaïcaine
+53126|Ragoût norvégien de bœuf et légumes
+53060|Burek
+53077|Soupe au chou (Chtchi)
+53256|Cacik
+52819|Tacos de poisson cajun
+53141|Carbonada criolla
+53564|-
+53507|Salade de pommes de terre des Caïmans
+52969|Chakchouka tunisienne
+53310|-
+53290|Burek au fromage
+53442|-
+53016|Sandwich au poulet croustillant
+52846|Marmite de poulet et champignons
+53459|Roti au poulet et pommes de terre
+52956|Congee au poulet
+52850|Couscous au poulet
+52765|Gratin d'enchiladas au poulet
+52818|Poulet fajita et macaroni au fromage
+53367|Riz sauté au poulet
+52795|Poulet Handi
+53531|Poulet à l'orange
+53565|Poulet lollipop
+53358|Poulet Mandi
+52920|Poulet Marengo
+53011|Salade grecque au poulet et quinoa
+53218|Chawarma de poulet, sauce yaourt à l'ail
+53261|Ailes de poulet cumin, citron et ail
+53516|-
+53513|-
+53265|Côtelettes d'agneau au piment et gingembre
+53365|Poulet à l'orange à la chinoise
+53372|Œufs aux tomates sautés à la chinoise
+53289|Soupe algérienne à l'agneau et au freekeh
+53283|Ragoût algérien de pommes de terre
+53446|Soupe claire aux boulettes de semoule
+53561|Œufs mimosa à la morue
+53523|-
+53526|Pommes de terre farcies à la colombienne
+52977|Soupe Corba
+53431|Épis de maïs, citron vert et beurre de coco
+52998|Bœuf salé et chou à l'irlandaise
+53350|Bœuf salé et chou à la jamaïcaine
+53096|Hachis de bœuf salé
+53490|Poivrons farcis au cottage cheese et feta
+52779|-
+53532|Soupe crémeuse de maïs
+53530|Poulet crémeux à la moutarde
+52841|Soupe crémeuse à la tomate
+53419|Poisson frit croustillant au gingembre
+52830|Tacos de poulet au four
+53473|Épinards au curry du Botswana
+52785|Dal fry
+53411|Feuilles de vigne farcies (Dolma)
+53563|-
+53567|-
+53379|-
+53486|Soupe de haricots blancs
+52955|Soupe aux œufs
+53134|Empanadas
+53557|Ailes de poulet extra croustillantes
+53254|Ezme
+53139|-
+53266|Falafels
+53091|Sandwich pita falafel, sauce tahini
+53123|Fårikål (ragoût norvégien)
+53092|Haricots verts à l'huile d'olive
+52919|Gratin dauphinois au fenouil
+53030|-
+53064|Fettuccine Alfredo
+52835|Fettuccine Alfredo crémeux
+53079|Soupe de poisson (Oukha)
+53413|-
+52815|Lentilles françaises à l'ail et au thym
+52915|Omelette française
+52996|Poulet à l'oignon, carottes rôties et purée
+53061|Sardines fraîches
+52957|-
+53025|Ful medames
+53541|Gallo pinto
+52951|Poulet du général Tso
+53012|Gigantes plaki
+53274|Aubergines grillées, sauce au sésame
+53272|-
+53255|Aubergines grillées, pois chiches et sauce aux noix
+53478|Maïs grillé, mayonnaise à l'ail et fromage
+53074|Aubergine grillée au lait de coco
+52829|Sandwich grillé au macaroni et fromage
+53041|Sardines grillées à la portugaise
+53450|-
+53397|-
+53340|Hodge Podge canadien
+52967|-
+52993|Poulet au balsamique, brocoli et pommes de terre croustillantes
+53269|-
+53552|-
+53253|Imam bayildi, agneau et tzatziki
+53436|-
+52938|Chaussons jamaïcains au bœuf
+53353|-
+53363|-
+53345|Curry de poulet jamaïcain
+53354|Curry de chèvre jamaïcain
+53355|-
+53356|-
+53352|Riz et haricots jamaïcains à l'Instant Pot
+53357|Riz et pois jamaïcains
+53364|Chou vapeur jamaïcain
+52937|Poulet jerk, riz et pois
+53335|Jiggs Dinner
+53220|Kabsa
+53398|Kadu borani
+52971|Kafteji
+52769|Kapsalon
+53125|Boulettes de bœuf maigres aux oignons caramélisés
+53445|Kaspressknödel (boulettes au fromage)
+52887|Kedgeree
+53449|Dolma de chou à l'agneau
+52974|Keleya zaara
+52813|Poulet frit à l'américaine
+53112|Curry de bœuf kényan
+53494|-
+53286|-
+52868|Curry de haricots rouges
+53257|Burgers kofta
+53027|Koshari
+53434|-
+53408|-
+52978|Kumpir
+53412|Ragoût de chou et viande (Lakra me mish)
+53407|Tourte à la courgette (Lakror)
+53009|Souvlaki d'agneau au citron
+52877|Tourte à l'agneau et aux pommes de terre
+52805|Biryani d'agneau
+53083|Pilaf d'agneau (Plov)
+52808|Agneau Rogan josh
+52843|Tajine d'agneau
+52782|Agneau, tomates et épices douces
+53010|Burgers d'agneau, tzatziki
+53426|-
+52973|Soupe Leblebi
+53437|Gigot d'agneau à l'arménienne
+53211|Ragoût de bœuf à la citronnelle et nouilles
+52947|Mapo tofu au bœuf
+53504|-
+53472|-
+53433|-
+53538|-
+53402|Raviolis afghans (Mantu)
+52827|Curry de bœuf massaman
+53400|Agneau et riz Mastawa
+53140|Matambre à la pizza
+52865|Matar paneer
+52968|Chèvre rôtie (Mbuzi choma)
+52777|Salade de pâtes méditerranéenne
+53560|-
+53109|Mini tourtes au bœuf et au piment
+52927|Viande fumée de Montréal
+53047|Soupe de carottes à la marocaine
+53006|Moussaka
+53029|Mloukhia au bœuf
+53403|-
+53038|Purée irlandaise à la moutarde
+53223|Mutabbaq
+53497|Soupe de nouilles cambodgienne au poulet
+53245|Salade de nouilles au saumon
+53117|Smørrebrød aux asperges et crème de raifort
+53121|-
+53500|-
+53422|-
+53501|Sandwich baguette cambodgien au poulet
+52851|Curry de poulet aux noix
+53331|-
+52943|Queue de bœuf aux fèves
+53417|Pain à la tomate catalan
+53150|Poivrons de Padrón
+53534|Pommes de terre à la crème et au fromage
+53573|Salade de papaye
+53429|-
+53520|Pastel de choclo au poulet
+53517|Pastel de papas chilien
+53017|Chaussons polonais au bœuf
+53172|Patatas bravas
+52930|Pâté chinois
+53471|-
+53539|Picadillo de haricots verts au bœuf
+52837|Pasta puttanesca aux sardines
+53160|Pisto aux œufs
+53014|-
+53566|-
+53540|Poulet en sauce
+53297|Salade de grenade
+53521|Ragoût de haricots chilien
+53042|Sandwich de bœuf portugais au piri-piri
+53489|Moussaka de pommes de terre
+53280|Poulet rôti à l'algérienne
+52804|Poutine
+53410|Gratin de poireau et riz
+52921|Gâteau d'omelettes provençal
+53230|Brocoli en tempura, sauce nuoc cham
+53383|Ramen aux œufs
+52933|Rappie pie au poulet
+52809|Poisson Recheado Masala
+53204|Brochettes de poulet au curry rouge
+52941|Soupe de haricots rouges au bœuf
+52811|Ribollita
+53506|-
+53273|Aubergine rôtie, chèvre et pain plat
+53268|Poulet rôti, sauce crémeuse aux noix
+53118|-
+53020|Bouillon de poulet polonais (Rosol)
+53052|Roti john
+53308|-
+52960|Salade de saumon et avocat
+53234|Soupe de nouilles au saumon
+53248|Wraps de nouilles au saumon
+53511|Bœuf salé et haricots
+53171|Tortilla à la morue
+52936|Morue et ackee
+53498|Curry rouge khmer
+53503|Ragoût aigre cambodgien
+53443|Satee
+53247|Bar au gingembre, piment et oignons nouveaux
+53378|Salade de concombre au sésame
+53470|Seswaa
+53215|Chakchouka saoudienne
+52963|-
+53219|Chakchouka à la feta
+53028|Chawarma
+53226|-
+53217|-
+53491|Salade Shopska
+53371|Haricots verts sautés à la sichuanaise
+53369|Tofu soyeux, sauce soja et sésame
+53023|Harengs à l'huile polonais
+53260|Agneau rôti lentement, cannelle et fenouil
+53259|Purée d'aubergine fumée
+52964|Kedgeree à l'églefin fumé
+52992|Pains de viande laqués, purée au wasabi
+53164|Poulet à l'espagnole
+53155|Tourte au poulet espagnole
+52872|Tortilla espagnole
+53175|Épaule d'agneau mijotée aux haricots
+53105|Poulet barbecue épicé et fumé
+53142|Tortilla épicée
+52771|Penne all'arrabbiata
+52797|Salade de pommes de terre nord-africaine
+52866|Linguine à la courge
+53229|Salade de nouilles vietnamienne au bœuf
+53201|Poulet sauté au piment et basilic
+52817|Aubergine sautée, harissa, pois chiches et yaourt
+53067|Poivrons farcis au quinoa et haricots noirs
+53435|Feuilles de vigne farcies
+53008|Tomates farcies à l'agneau
+53558|-
+53113|Sukuma wiki
+52911|Pistou d'été
+53376|Poulet aigre-doux
+53089|-
+53095|Riz syrien à la viande
+53093|Spaghetti syriens
+53447|Tafelspitz
+52869|Lentilles au tahini
+53287|-
+53026|Tamiya
+52806|Poulet tandoori
+53246|Salade de carottes, chou et oignon
+53404|Agneau au yaourt au four (Tavë kosi)
+53405|Gratin de poireau sans viande
+53448|-
+52772|-
+53206|Galettes de poulet, sauce chili douce
+53208|Bouillon thaï coco et légumes
+53214|Soupe thaïe verte au poulet
+52814|Curry vert thaï au poulet
+53210|Soupe thaïe au potiron
+53202|Poisson vapeur à la thaïlandaise
+52912|Soufflés aux trois fromages
+53240|Tofu, légumes verts et noix de cajou sautés
+53075|Tortang talong
+52975|Briks au thon et à l'œuf
+52972|Soupe tunisienne à l'agneau
+53251|Lahmacun turc
+53263|Pilaf d'agneau turc
+53252|Riz turc aux vermicelles
+53270|Agneau à la turque
+53114|-
+52794|-
+52775|Lasagnes végétales
+52863|Gratin de légumes
+52867|Chili végétarien
+53222|Chakchouka végétarienne
+53325|Arepas vénézuéliennes
+53327|-
+53332|Chaussons vénézuéliens
+53228|Truite au caramel vietnamienne
+53232|Salade de poulet vietnamienne
+53231|Souris d'agneau vietnamiennes, patates douces
+53241|Petits paquets de légumes vietnamiens
+53236|Marmite de légumes vietnamienne
+53225|Lahsa yéménite (chakchouka)
+53097|-
+53189|Galettes de pommes de terre slovaques
+53169|Ajo blanco
+52874|Tourte au bœuf et à la moutarde
+53071|Bœuf Asado
+52873|Ragoût de bœuf aux boulettes
+53013|Burger façon Big Mac
+52979|Bitterballen
+53492|Salade verte bulgare
+53488|Chou au bœuf haché
+53576|Beignets de carottes et haricots
+52796|Poulet Alfredo primavera
+52879|Hachis parmentier au poulet
+52870|Fajitas aux pois chiches
+53555|Salade de pommes de terre classique
+53480|-
+53072|Aubergine croustillante
+53056|Agneau Peka croate
+53309|Salade de concombre et fenouil
+52907|-
+53031|Fatteh égyptien
+53043|Boulettes de poisson portugaises
+52903|Soupe à l'oignon
+53258|Wrap à l'agneau au cumin et coleslaw
+52820|Curry katsu au poulet
+53277|Boulettes d'agneau aux abricots
+53461|Macaroni pie
+53135|Milanesa
+53059|Soupe aux champignons et sarrasin
+53487|Soupe de pleurotes
+53039|Poulet piri-piri et coleslaw
+53299|Kotlety polonais
+53173|Gaspacho express
+52908|Ratatouille
+53115|-
+52816|-
+53545|Ropa vieja
+53374|Aubergines à la sichuanaise
+53484|Salade de cœurs de palmier et tomates
+53479|-
+53110|Poulet laqué
+53275|-
+53312|Coleslaw au chou acidulé
+53212|Pilons de poulet thaïs
+53207|Tom kha gai
+53057|Goulash croate traditionnel
+52852|-
+53000|Hachis parmentier végétarien

@@ -11,9 +11,15 @@ def nouveau_plat(recette_id: str | None) -> dict:
     return {"recette_id": recette_id, "cuisine": False}
 
 
+def genre(recette: dict) -> str:
+    """« diner », « dessert » ou « accompagnement » (les deux derniers ne sont jamais proposés comme dîner)."""
+    t = recette.get("type_plat")
+    return t if t in ("dessert", "accompagnement") else "diner"
+
+
 def candidats(recettes: dict, prefs: dict, catalogue: dict) -> list[str]:
-    """Ids des recettes compatibles avec les préférences."""
-    return [rid for rid, r in recettes.items() if regles.compatible(r, prefs, catalogue)]
+    """Ids des DÎNERS compatibles avec les préférences."""
+    return [rid for rid, r in recettes.items() if genre(r) == "diner" and regles.compatible(r, prefs, catalogue)]
 
 
 def cout_plat(recette: dict, catalogue: dict, prix_chaines: dict, nb_personnes: int) -> float | None:
