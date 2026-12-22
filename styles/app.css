@@ -414,3 +414,30 @@ pre code, [data-testid="stCode"] * {font-size: .875rem !important;}
 @media (max-width: 900px) {.resume {grid-template-columns: minmax(0, 1fr);}}
 .photo-carte::after {display: none;}
 .photo-carte:has(img)::after {display: block;}
+
+/* ===== Prix : podium des magasins ===== */
+.eco-hero {background: var(--degrade-marque); color: #fff; border-radius: 28px; padding: 1.8rem 1.6rem; margin: .2rem 0 1.4rem; text-align: center; box-shadow: 0 20px 44px rgba(143,51,20,.3);}
+.eco-hero .eco-titre {text-transform: uppercase; letter-spacing: .08em; font-size: .9rem; font-weight: 700; color: #FFE2D2;}
+.eco-hero .eco-valeur {font-size: clamp(2.6rem, 8vw, 4rem); font-weight: 800; letter-spacing: -.03em; line-height: 1.1; margin: .3rem 0;}
+.eco-hero p {margin: 0; color: #FFEDE3 !important; font-size: 1.1rem;}
+.podium {display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-bottom: 1rem;}
+.magasin-carte {background: var(--carte); border: 1px solid var(--bord-doux); border-radius: 24px; padding: 1.2rem 1.3rem; box-shadow: var(--ombre);}
+.magasin-carte.gagnant {border: 2px solid var(--olive); box-shadow: 0 14px 34px rgba(74,97,41,.22);}
+.magasin-carte .rang {display: flex; align-items: center; gap: .6rem; font-weight: 700; font-size: 1.15rem;}
+.magasin-carte .medaille {font-size: 1.7rem;}
+.magasin-carte .prix-gros {font-size: 2.2rem; font-weight: 800; letter-spacing: -.02em; margin: .5rem 0 .4rem;}
+.magasin-carte .barre {height: 10px; background: var(--sable); border-radius: 999px; overflow: hidden;}
+.magasin-carte .barre div {height: 100%; background: var(--terre); border-radius: 999px;}
+.magasin-carte.gagnant .barre div {background: var(--olive);}
+.magasin-carte .ecart-ligne {margin: .4rem 0 .8rem; color: var(--gris); font-size: .95rem; font-weight: 600;}
+.magasin-carte .magasin {border-top: 1px solid var(--bord-doux); padding-top: .7rem; display: flex; justify-content: space-between; align-items: center; gap: .6rem; flex-wrap: wrap;}
+
+/* ===== Courses ===== */
+.courses-hero {background: var(--degrade-marque); color: #fff; border-radius: 26px; padding: 1.4rem 1.5rem; margin: .4rem 0 1rem; box-shadow: 0 18px 40px rgba(143,51,20,.28);}
+.courses-hero .eco-valeur {font-size: 2.8rem; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; margin: .2rem 0 .6rem;}
+.courses-hero .eco-titre {text-transform: uppercase; letter-spacing: .08em; font-size: .9rem; font-weight: 700; color: #FFE2D2;}
+.courses-hero .jauge {background: rgba(255,255,255,.28);} .courses-hero .jauge > div {background: #fff !important;}
+.courses-hero p {margin: .2rem 0 .8rem; color: #FFEDE3 !important;}
+.courses-hero .magasin {border-top: 1px solid rgba(255,255,255,.3); padding-top: .7rem; display: flex; justify-content: space-between; align-items: center; gap: .6rem; flex-wrap: wrap; color: #fff;}
+.courses-hero .magasin a {color: #fff; font-weight: 700;}
+.rayon {font-size: 1.1rem; margin-bottom: .4rem;}

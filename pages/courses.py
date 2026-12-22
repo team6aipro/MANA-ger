@@ -64,14 +64,20 @@ chaine = (
 pa = comp["paniers"][chaine]
 
 coches = sum(st.session_state.get(f"achat_{semaine}_{ligne['id']}", False) for ligne in pa["lignes"])
-theme.carte(
-    f'<div class="carte-titre">Total chez {donnees.CHAINES[chaine]}</div>'
-    f'<div class="carte-valeur">{cx.shekels(pa["total"])}</div>'
-    f'<div class="carte-sous">{coches} / {len(pa["lignes"])} produits dans le panier</div>'
+pct = coches / len(pa["lignes"]) * 100 if pa["lignes"] else 0
+st.markdown(
+    '<div class="courses-hero">'
+    f'<div class="eco-titre">Total chez {donnees.CHAINES[chaine]}</div>'
+    f'<div class="eco-valeur">{cx.shekels(pa["total"])}</div>'
+    f'<div class="jauge" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="{pct:.0f}" '
+    f'aria-label="Produits mis dans le panier"><div class="ok" style="width:{pct:.0f}%"></div></div>'
+    f'<p>{coches} / {len(pa["lignes"])} produits dans le panier</p>'
     + carte_recette.bloc_magasin(
         mag := magasins.trouver(chaine, prefs["magasins"].get(chaine)),
         magasins.lien_itineraire(mag) if mag else "",
     )
+    + "</div>",
+    unsafe_allow_html=True,
 )
 if mag:
     with st.container(horizontal=True, gap="small"):
@@ -80,11 +86,11 @@ if mag:
 
 # Rayons dans l'ordre du parcours du magasin, avec des noms de rayons.
 RAYONS = [
-    ("Légumes", "Fruits et légumes"),
-    ("Viande & poisson", "Boucherie et poissonnerie"),
-    ("Œufs & laitages", "Crèmerie"),
-    ("Féculents", "Épicerie sèche"),
-    ("Épicerie", "Épicerie"),
+    ("Légumes", "🥬 Fruits et légumes"),
+    ("Viande & poisson", "🥩 Boucherie et poissonnerie"),
+    ("Œufs & laitages", "🧀 Crèmerie"),
+    ("Féculents", "🌾 Épicerie sèche"),
+    ("Épicerie", "🫙 Épicerie"),
 ]
 par_categorie: dict[str, list] = {}
 for ligne in pa["lignes"]:
