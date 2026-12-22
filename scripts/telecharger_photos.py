@@ -33,7 +33,17 @@ API = "https://commons.wikimedia.org/w/api.php"
 ENTETES = {"User-Agent": "PanierDeLaSemaine/1.0 (projet etudiant; script telecharger_photos.py)"}
 
 # Source des photos : « wikimedia » (sans clé) ou « pexels » (clé gratuite PEXELS_API_KEY).
-FOURNISSEUR = "pexels" if "--pexels" in sys.argv else "wikimedia"
+FOURNISSEUR = "pexels" if "--pexels" in sys.argv else ("themealdb" if "--themealdb" in sys.argv else "wikimedia")
+
+# TheMealDB (sans clé) : correspondances vérifiées à la main, plat de l'appli -> identifiant TheMealDB.
+# Seuls les plats qui ressemblent vraiment à la photo sont listés ; les autres gardent leur illustration.
+MEALDB = {
+    "shakshuka": "52963", "houmous_pita": "53269", "aubergine_tahini_boulgour": "52816",
+    "poulet_pommes_de_terre": "52993", "salade_thon_mais": "52852", "chili_boeuf": "52826",
+    "saumon_riz_brocoli": "52773", "bol_poulet_teriyaki": "52772", "riz_haricots_rouges": "53506",
+    "poulet_coco_riz": "53327", "salade_patate_douce_noix": "53275", "salade_feta_pita": "53491",
+    "cuisses_patate_douce": "53287",
+}  # fmt: skip
 
 LICENCES_OK = ("public domain", "pd", "cc0", "cc by", "cc-by")
 TYPES_OK = ("image/jpeg", "image/png", "image/webp")
@@ -163,7 +173,31 @@ def chercher_pexels(mots: str) -> list[dict]:
         return candidats_pexels(json.load(r))
 
 
-def chercher(mots: str) -> list[dict]:
+def chercher_mealdb(id_plat: str) -> list[dict]:
+    """Photo d'un plat TheMealDB (https://www.themealdb.com), choisi à la main dans MEALDB."""
+    ident = MEALDB.get(id_plat)
+    if not ident:
+        return []
+    req = urllib.request.Request(f"https://www.themealdb.com/api/json/v1/1/lookup.php?i={ident}", headers=ENTETES)
+    with ouvrir(req, 30) as r:
+        meal = (json.load(r).get("meals") or [None])[0]
+    if not meal or not meal.get("strMealThumb"):
+        return []
+    return [
+        {
+            "fichier": f"themealdb-{ident}",
+            "url_image": meal["strMealThumb"],
+            "page": f"https://www.themealdb.com/meal/{ident}",
+            "auteur": "TheMealDB",
+            "licence": "Photo TheMealDB (usage non commercial)",
+            "url_licence": "https://www.themealdb.com/api.php",
+        }
+    ]
+
+
+def chercher(mots: str, id_plat: str = "") -> list[dict]:
+    if FOURNISSEUR == "themealdb":
+        return chercher_mealdb(id_plat)
     if FOURNISSEUR == "pexels":
         return chercher_pexels(mots)
     return chercher_wikimedia(mots)
@@ -213,7 +247,10 @@ def main():
             refuses.append(credits[id_recette]["fichier"])
         pris = {c["fichier"] for k, c in credits.items() if k != id_recette}  # une photo = un seul plat
         try:
-            choix = next((c for c in chercher(mots) if c["fichier"] not in refuses and c["fichier"] not in pris), None)
+            choix = next(
+                (c for c in chercher(mots, id_recette) if c["fichier"] not in refuses and c["fichier"] not in pris),
+                None,
+            )
         except Exception as e:
             print(f"✗ {id_recette} : ÉCHEC de la recherche ({type(e).__name__}: {e})")
             continue
@@ -233,7 +270,7 @@ def main():
         (PHOTOS / f"{id_recette}{ext}").write_bytes(donnees)
         credits[id_recette] = {**choix, "refuses": refuses}
         enregistrer_en_base(id_recette, choix, f"{id_recette}{ext}")
-        time.sleep(4)  # Wikimedia limite le rythme des requêtes
+        time.sleep(0 if FOURNISSEUR == "themealdb" else 4)  # Wikimedia limite le rythme des requêtes
         print(f"✓ {id_recette} : {choix['fichier']} — {choix['auteur']} ({choix['licence']})")
 
     CREDITS.write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")

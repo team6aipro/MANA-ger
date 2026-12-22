@@ -1,0 +1,119 @@
+{
+ "shakshuka": {
+  "fichier": "themealdb-52963",
+  "url_image": "https://www.themealdb.com/images/media/meals/g373701551450225.jpg",
+  "page": "https://www.themealdb.com/meal/52963",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "poulet_pommes_de_terre": {
+  "fichier": "themealdb-52993",
+  "url_image": "https://www.themealdb.com/images/media/meals/kvbotn1581012881.jpg",
+  "page": "https://www.themealdb.com/meal/52993",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "houmous_pita": {
+  "fichier": "themealdb-53269",
+  "url_image": "https://www.themealdb.com/images/media/meals/gpon5u1763801180.jpg",
+  "page": "https://www.themealdb.com/meal/53269",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "aubergine_tahini_boulgour": {
+  "fichier": "themealdb-52816",
+  "url_image": "https://www.themealdb.com/images/media/meals/ysqrus1487425681.jpg",
+  "page": "https://www.themealdb.com/meal/52816",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "salade_feta_pita": {
+  "fichier": "themealdb-53491",
+  "url_image": "https://www.themealdb.com/images/media/meals/bqx8mc1782684286.jpg",
+  "page": "https://www.themealdb.com/meal/53491",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "riz_haricots_rouges": {
+  "fichier": "themealdb-53506",
+  "url_image": "https://www.themealdb.com/images/media/meals/j8c1d51782772399.jpg",
+  "page": "https://www.themealdb.com/meal/53506",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "poulet_coco_riz": {
+  "fichier": "themealdb-53327",
+  "url_image": "https://www.themealdb.com/images/media/meals/z2sw3o1764378271.jpg",
+  "page": "https://www.themealdb.com/meal/53327",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "cuisses_patate_douce": {
+  "fichier": "themealdb-53287",
+  "url_image": "https://www.themealdb.com/images/media/meals/d8bfyg1764117503.jpg",
+  "page": "https://www.themealdb.com/meal/53287",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "chili_boeuf": {
+  "fichier": "themealdb-52826",
+  "url_image": "https://www.themealdb.com/images/media/meals/uuqvwu1504629254.jpg",
+  "page": "https://www.themealdb.com/meal/52826",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "salade_thon_mais": {
+  "fichier": "themealdb-52852",
+  "url_image": "https://www.themealdb.com/images/media/meals/yypwwq1511304979.jpg",
+  "page": "https://www.themealdb.com/meal/52852",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "saumon_riz_brocoli": {
+  "fichier": "themealdb-52773",
+  "url_image": "https://www.themealdb.com/images/media/meals/xxyupu1468262513.jpg",
+  "page": "https://www.themealdb.com/meal/52773",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "bol_poulet_teriyaki": {
+  "fichier": "themealdb-52772",
+  "url_image": "https://www.themealdb.com/images/media/meals/wvpsxx1468256321.jpg",
+  "page": "https://www.themealdb.com/meal/52772",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ },
+ "salade_patate_douce_noix": {
+  "fichier": "themealdb-53275",
+  "url_image": "https://www.themealdb.com/images/media/meals/z458v91763817681.jpg",
+  "page": "https://www.themealdb.com/meal/53275",
+  "auteur": "TheMealDB",
+  "licence": "Photo TheMealDB (usage non commercial)",
+  "url_licence": "https://www.themealdb.com/api.php",
+  "refuses": []
+ }
+}
