@@ -1,3 +1,5 @@
+import html
+
 import streamlit as st
 
 from components import theme
@@ -13,6 +15,20 @@ premiere_fois = db.lire_preferences(u["id"]) is None
 theme.entete("Mon profil", "Ces réglages servent à choisir vos dîners et à vérifier votre budget.")
 prefs = cx.preferences()
 catalogue = donnees.catalogue()
+_nom = prefs.get("prenom") or u["email"].split("@")[0]
+_puces = [
+    f"💰 {int(prefs['budget'])} ₪ / semaine",
+    f"👥 {prefs['nb_personnes']} personne{'s' if prefs['nb_personnes'] > 1 else ''}",
+    f"🚨 {len(prefs.get('allergenes', []))} allergie{'s' if len(prefs.get('allergenes', [])) > 1 else ''}",
+    f"🚫 {len(prefs['a_eviter'])} ingrédient{'s' if len(prefs['a_eviter']) > 1 else ''} évité{'s' if len(prefs['a_eviter']) > 1 else ''}",
+]
+st.markdown(
+    f'<div class="profil-hero"><div class="avatar-gros" aria-hidden="true">{html.escape(_nom[:1].upper())}</div>'
+    f'<div><div class="profil-nom">{html.escape(_nom)}</div><ul class="puces-profil">'
+    + "".join(f"<li>{p}</li>" for p in _puces)
+    + "</ul></div></div>",
+    unsafe_allow_html=True,
+)
 
 TYPES = {"parve": "🥕 Parvé", "halavi": "🧀 Halavi (lait)", "bassari": "🍗 Bassari (viande)"}
 REGIMES = {"vegetarien": "🌱 Végétarien", "sans_gluten": "🌾 Sans gluten"}
