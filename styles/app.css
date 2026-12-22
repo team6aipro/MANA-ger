@@ -290,3 +290,9 @@ details.info p {margin: .2rem 0 .4rem; color: var(--gris);}
 [data-testid="stMainBlockContainer"] a[data-testid="stPageLink-NavLink"] {min-height: 44px;}
 a[data-testid^="stBaseLinkButton"] {min-height: 44px;}
 pre code, [data-testid="stCode"] * {font-size: .875rem !important;}
+
+.ingredients-cle {margin: -.4rem 0 0; padding: 0 1rem .8rem; color: var(--gris);}
+.st-key-actions_swipe button, .st-key-actions_swipe_2 button {min-height: 52px; flex: 1 1 0;}
+.st-key-jour_swipe .photo-carte {aspect-ratio: auto; height: 240px;}
+.st-key-jour_swipe {position: relative;}
+@media (max-width: 760px) {.st-key-jour_swipe .photo-carte {height: 190px;}}

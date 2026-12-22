@@ -7,6 +7,7 @@ from components import badges, carte_recette, fiche, theme
 from core import config, db, donnees
 from core import contexte as cx
 from services import calculs, formats, ia, menu, regles
+from services import preferences as gouts
 
 u = cx.utilisateur()
 prefs = cx.preferences()
@@ -20,7 +21,14 @@ theme.entete("Menu de la semaine", f"{formats.semaine_du(semaine)} · {nb} perso
 
 
 def generer():
-    nouveaux, msgs = menu.generer(recettes, prefs, catalogue, prix_chaines, graine=random.randrange(10**9))
+    nouveaux, msgs = menu.generer(
+        recettes,
+        prefs,
+        catalogue,
+        prix_chaines,
+        graine=random.randrange(10**9),
+        interactions=db.interactions(u["id"]),
+    )
     cx.sauver_menu(db.debut_semaine(), nouveaux)
     st.session_state["messages_menu"] = msgs
     st.toast("Nouveau menu prêt !", icon="🍽️")
@@ -133,6 +141,7 @@ if total > prefs["budget"]:
 st.markdown(badges.legende(), unsafe_allow_html=True)
 
 # --- Les 7 jours : grille responsive (CSS grid sur le conteneur « grille ») ---
+profil_gouts = gouts.profil(db.interactions(u["id"]), recettes, catalogue)
 aujourdhui = (date.today().weekday() + 1) % 7  # dimanche = 0, comme en Israël
 with st.container(key="grille"):
     for i, plat in enumerate(plats):
@@ -155,6 +164,7 @@ with st.container(key="grille"):
                     cout=cout_txt(recette),
                     cuisine=plat["cuisine"],
                     aujourdhui=i == aujourdhui,
+                    raison=gouts.explication(recette, profil_gouts, catalogue),
                 ),
                 unsafe_allow_html=True,
             )

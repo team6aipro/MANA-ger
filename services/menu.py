@@ -2,7 +2,7 @@
 
 import random
 
-from . import calculs, regles
+from . import calculs, preferences, regles
 
 JOURS = ["Dimanche", "Lundi", "Mardi", "Mercredi", "Jeudi", "Vendredi", "Samedi"]
 
@@ -36,26 +36,30 @@ def cout_semaine(plats, recettes, prefs, catalogue, prix_chaines) -> float:
 
 
 def generer(
-    recettes: dict, prefs: dict, catalogue: dict, prix_chaines: dict, graine: int | None = None
+    recettes: dict,
+    prefs: dict,
+    catalogue: dict,
+    prix_chaines: dict,
+    graine: int | None = None,
+    interactions: list[dict] | None = None,
 ) -> tuple[list[dict], list[str]]:
     """Propose 7 dîners qui respectent les préférences et, si possible, le budget.
 
     Renvoie (plats, messages). Le budget est vérifié par le code.
     """
     messages = []
-    rng = random.Random(graine)
     ids = candidats(recettes, prefs, catalogue)
     if not ids:
         return [nouveau_plat(None) for _ in JOURS], [
             "Aucune recette ne correspond à vos préférences. Assouplissez-les ou créez des recettes avec l'IA."
         ]
-    rng.shuffle(ids)
     if len(ids) < 7:
         messages.append(
             f"Seulement {len(ids)} recettes compatibles : certains plats reviennent plusieurs fois. "
             "Créez de nouvelles recettes avec l'IA pour plus de variété."
         )
-    choix = [ids[i % len(ids)] for i in range(7)]
+    # Les goûts (s'il y en a) ne choisissent que PARMI les recettes déjà compatibles avec les règles strictes.
+    choix = preferences.choisir_menu(ids, recettes, catalogue, interactions or [], 7, graine)
 
     cout = {rid: cout_plat(recettes[rid], catalogue, prix_chaines, prefs["nb_personnes"]) or 0.0 for rid in ids}
     # Tant que le panier dépasse le budget : on remplace le plat le plus cher

@@ -3,7 +3,8 @@ import streamlit as st
 from components import theme
 from core import contexte as cx
 from core import db, donnees
-from services import magasins
+from services import magasins, regles
+from services import preferences as gouts
 
 theme.etroite()
 
@@ -15,6 +16,7 @@ catalogue = donnees.catalogue()
 
 TYPES = {"parve": "🥕 Parvé", "halavi": "🧀 Halavi (lait)", "bassari": "🍗 Bassari (viande)"}
 REGIMES = {"vegetarien": "🌱 Végétarien", "sans_gluten": "🌾 Sans gluten"}
+TEMPS = {20: "20 min", 30: "30 min", 45: "45 min", 60: "1 h", 90: "Pas de limite"}
 PERSONNES = {1: "🧍 Seul", 2: "👥 2", 3: "👥 3", 4: "👥 4"}
 
 with st.form("prefs", border=False):
@@ -61,6 +63,25 @@ with st.form("prefs", border=False):
             selection_mode="multi",
             format_func=REGIMES.get,
             default=[r for r in REGIMES if prefs[r]],
+            label_visibility="collapsed",
+        )
+
+    with st.container(border=True):
+        st.markdown("**🚨 Allergies** · ces plats ne seront jamais proposés")
+        allergenes = st.pills(
+            "Allergies",
+            list(regles.ALLERGENES),
+            selection_mode="multi",
+            format_func=regles.ALLERGENES.get,
+            default=prefs.get("allergenes", []),
+            label_visibility="collapsed",
+        )
+        st.markdown("**⏱ Temps de cuisine maximum**")
+        temps_max = st.segmented_control(
+            "Temps",
+            list(TEMPS),
+            format_func=TEMPS.get,
+            default=prefs.get("temps_max") or 90,
             label_visibility="collapsed",
         )
 
@@ -117,6 +138,8 @@ if envoye:
                 "vegetarien": "vegetarien" in regimes,
                 "sans_gluten": "sans_gluten" in regimes,
                 "a_eviter": a_eviter,
+                "allergenes": allergenes or [],
+                "temps_max": None if temps_max in (None, 90) else temps_max,
                 "magasins": choix_magasins,
             },
         )
@@ -125,3 +148,25 @@ if envoye:
             st.page_link("pages/menu_semaine.py", label="Créer mon menu", icon=":material/arrow_forward:")
         else:
             st.caption("Les plats du menu qui ne correspondent plus à votre profil sont signalés dans le Menu.")
+
+
+# --- Mes goûts : ce que l'appli a appris (modifiable) ---
+st.markdown('<h2 class="titre-section">Mes goûts</h2>', unsafe_allow_html=True)
+mes_interactions = db.interactions(u["id"])
+resume = gouts.resume_gouts(gouts.profil(mes_interactions, cx.recettes(), catalogue), catalogue)
+with st.container(border=True):
+    if resume["aimes"]:
+        st.markdown("**On a appris que vous aimez :** " + ", ".join(resume["aimes"]))
+    else:
+        st.write("Pas encore de goûts appris : swipez quelques recettes pour commencer.")
+    if resume["evites"]:
+        st.markdown("**Vous aimez moins :** " + ", ".join(resume["evites"]))
+    with st.container(horizontal=True):
+        st.page_link("pages/decouvrir.py", label="Découvrir des recettes", icon=":material/favorite:")
+        st.page_link("pages/onboarding.py", label="Refaire le questionnaire", icon=":material/quiz:")
+        with st.popover("Réinitialiser mes goûts", icon=":material/delete:"):
+            st.write("Effacer tout ce que l'appli a appris ? Votre profil (allergies, budget…) est conservé.")
+            if st.button("Oui, tout effacer", key="reset_gouts", icon=":material/delete:"):
+                db.reinitialiser_gouts(u["id"])
+                st.session_state.pop("swipe", None)
+                st.rerun()

@@ -64,3 +64,27 @@ def test_badges_ont_une_definition():
     h = badges.chips({"cacherout": "halavi", "vegetarien": False, "sans_gluten": False})
     assert "Halavi = à base de lait" in h
     assert "ni lait ni viande" in badges.legende() and "à base de viande" in badges.legende()
+
+
+def test_swipe_complet_et_annuler(utilisateur):
+    from core import db
+
+    db.ecrire_preferences(utilisateur["id"], {**db.PREFS_DEFAUT, "onboarding_fait": True})
+    at = ouvrir("decouvrir.py", utilisateur)
+    assert not at.exception, [e.value for e in at.exception]
+    at.button[1].click().run()  # « J'aime »
+    assert [i["action"] for i in db.interactions(utilisateur["id"])] == ["like"]
+    annuler = next(b for b in at.button if b.label == "Annuler")
+    annuler.click().run()
+    assert db.interactions(utilisateur["id"]) == []
+
+
+def test_onboarding_enregistre_les_regles(utilisateur):
+    at = ouvrir("onboarding.py", utilisateur)
+    assert not at.exception, [e.value for e in at.exception]
+    for _ in range(3):
+        next(b for b in at.button if b.label == "Suivant").click().run()
+    next(b for b in at.button if b.label == "Terminer").click().run()
+    from core import db
+
+    assert db.lire_preferences(utilisateur["id"])["onboarding_fait"] is True
