@@ -1,4 +1,5 @@
-from core import calculs, donnees, menu
+from core import donnees
+from services import calculs, menu
 
 CAT = donnees.catalogue()
 
@@ -19,8 +20,10 @@ def test_vente_au_poids_avec_pieces():
 
 
 def test_besoins_additionnes_et_plats_retires_ignores():
-    recettes = {"a": {"ingredients": [{"id": "riz", "quantite": 100}]},
-                "b": {"ingredients": [{"id": "riz", "quantite": 50}, {"id": "oeufs", "quantite": 1}]}}
+    recettes = {
+        "a": {"ingredients": [{"id": "riz", "quantite": 100}]},
+        "b": {"ingredients": [{"id": "riz", "quantite": 50}, {"id": "oeufs", "quantite": 1}]},
+    }
     plats = [{"recette_id": "a"}, {"recette_id": "b"}, {"recette_id": None}]
     assert calculs.besoins_semaine(plats, recettes, 2) == {"riz": 300, "oeufs": 2}
 
@@ -40,8 +43,14 @@ def test_budget():
 
 
 def test_menu_genere_respecte_preferences_et_budget():
-    prefs = {"budget": 1000, "nb_personnes": 2, "cacherout": ["parve", "halavi"],
-             "vegetarien": True, "sans_gluten": False, "a_eviter": ["tahini"]}
+    prefs = {
+        "budget": 1000,
+        "nb_personnes": 2,
+        "cacherout": ["parve", "halavi"],
+        "vegetarien": True,
+        "sans_gluten": False,
+        "a_eviter": ["tahini"],
+    }
     recettes = {r["id"]: r for r in donnees.recettes_base()}
     prix = donnees.prix()["chaines"]
     plats, _ = menu.generer(recettes, prefs, CAT, prix, graine=1)
@@ -53,29 +62,51 @@ def test_menu_genere_respecte_preferences_et_budget():
 
 
 def test_menu_budget_serre_choisit_moins_cher():
-    prefs = {"budget": 1, "nb_personnes": 1, "cacherout": ["parve", "halavi", "bassari"],
-             "vegetarien": False, "sans_gluten": False, "a_eviter": []}
+    prefs = {
+        "budget": 1,
+        "nb_personnes": 1,
+        "cacherout": ["parve", "halavi", "bassari"],
+        "vegetarien": False,
+        "sans_gluten": False,
+        "a_eviter": [],
+    }
     recettes = {r["id"]: r for r in donnees.recettes_base()}
     _, messages = menu.generer(recettes, prefs, CAT, donnees.prix()["chaines"], graine=1)
     assert any("budget" in m for m in messages)
 
 
 def test_donnees_coherentes():
-    assert len(CAT) == 30
+    assert len(CAT) >= 50
     p = donnees.prix()
     assert p["fictif"] is True
     for chaine in donnees.CHAINES:
         assert set(p["chaines"][chaine]) == set(CAT)
     for r in donnees.recettes_base():
-        from core import regles
-        assert regles.erreurs_recette(r, CAT) == [], r["id"]
+        from services import regles
+
+        assert regles.erreurs_recette(r, CAT, 30 if r["source"] == "mealdb" else 12) == [], r["id"]
 
 
 def test_magasins_et_liens_maps():
-    from core import magasins
+    from services import magasins
+
     for chaine in donnees.CHAINES:
         assert magasins.de_la_chaine(chaine), chaine
     m = magasins.trouver("rami_levy", "inexistant")  # repli sur le premier magasin
     assert m["chaine"] == "rami_levy"
     assert magasins.lien_carte(m).startswith("https://www.google.com/maps/search/?api=1&query=")
     assert " " not in magasins.lien_itineraire(m)
+
+
+def test_deux_couts_courses_et_valeur_des_repas():
+    """Les courses comptent des paquets entiers ; la valeur des repas, seulement la part mangée."""
+    recettes = {"a": {"ingredients": [{"id": "riz", "quantite": 100}]}}
+    plats = [{"recette_id": "a"}] * 3 + [{"recette_id": None}]
+    prix = {"riz": 10.0}  # un sac de 1 kg coûte 10 ₪
+    besoins = calculs.besoins_semaine(plats, recettes, 1)  # 300 g
+    courses = calculs.panier(besoins, CAT, prix)["total"]
+    valeur = calculs.valeur_repas(plats, recettes, CAT, prix, 1)
+    assert courses == 10.0  # 1 sac entier
+    assert valeur == 3.0  # 3 × 100 g
+    assert valeur <= courses
+    assert calculs.valeur_repas(plats, recettes, CAT, {}, 1) == 0.0  # prix inconnu : ignoré

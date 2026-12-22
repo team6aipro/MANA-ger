@@ -5,6 +5,7 @@
 - Sinon : « mode démo local » (simple e-mail, sans mot de passe) pour tester
   sur votre ordinateur. NE PAS utiliser ce mode en ligne.
 """
+
 import streamlit as st
 
 from . import db

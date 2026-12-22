@@ -52,7 +52,9 @@
    "minutes": 25,
    "preparation": 10,
    "cuisson": 15,
-   "astuce": "Servez directement dans la poêle, avec la pita pour saucer."
+   "astuce": "Servez directement dans la poêle, avec la pita pour saucer.",
+   "type_plat": "oeufs",
+   "cuisine": "orientale"
   },
   {
    "id": "pates_tomate_fromage",
@@ -96,7 +98,9 @@
    "minutes": 20,
    "preparation": 5,
    "cuisson": 15,
-   "astuce": "Gardez un peu d'eau de cuisson : elle rend la sauce plus onctueuse."
+   "astuce": "Gardez un peu d'eau de cuisson : elle rend la sauce plus onctueuse.",
+   "type_plat": "pates",
+   "cuisine": "italienne"
   },
   {
    "id": "mujadara",
@@ -136,7 +140,9 @@
    "minutes": 35,
    "preparation": 10,
    "cuisson": 25,
-   "astuce": "Les oignons doivent être bien dorés, presque caramélisés : c'est tout le goût du plat."
+   "astuce": "Les oignons doivent être bien dorés, presque caramélisés : c'est tout le goût du plat.",
+   "type_plat": "riz_cereales",
+   "cuisine": "orientale"
   },
   {
    "id": "poulet_pommes_de_terre",
@@ -180,7 +186,9 @@
    "minutes": 50,
    "preparation": 10,
    "cuisson": 40,
-   "astuce": "Retournez les pommes de terre à mi-cuisson pour qu'elles dorent des deux côtés."
+   "astuce": "Retournez les pommes de terre à mi-cuisson pour qu'elles dorent des deux côtés.",
+   "type_plat": "gratin_four",
+   "cuisine": "francaise"
   },
   {
    "id": "taboule_pois_chiches",
@@ -228,7 +236,9 @@
    "minutes": 20,
    "preparation": 20,
    "cuisson": 0,
-   "astuce": "Encore meilleur après 30 min au frais : préparez-le à l'avance."
+   "astuce": "Encore meilleur après 30 min au frais : préparez-le à l'avance.",
+   "type_plat": "salade",
+   "cuisine": "orientale"
   },
   {
    "id": "houmous_pita",
@@ -272,7 +282,9 @@
    "minutes": 10,
    "preparation": 10,
    "cuisson": 0,
-   "astuce": "Ajoutez l'eau petit à petit pour un houmous bien lisse."
+   "astuce": "Ajoutez l'eau petit à petit pour un houmous bien lisse.",
+   "type_plat": "sandwich_wrap",
+   "cuisine": "orientale"
   },
   {
    "id": "boulettes_boeuf",
@@ -317,7 +329,9 @@
    "minutes": 40,
    "preparation": 15,
    "cuisson": 25,
-   "astuce": "Mouillez-vous les mains pour former les boulettes sans qu'elles collent."
+   "astuce": "Mouillez-vous les mains pour former les boulettes sans qu'elles collent.",
+   "type_plat": "mijote",
+   "cuisine": "mediterraneenne"
   },
   {
    "id": "omelette_courgettes",
@@ -361,7 +375,9 @@
    "minutes": 15,
    "preparation": 5,
    "cuisson": 10,
-   "astuce": "Cuisez à feu doux : l'omelette reste moelleuse."
+   "astuce": "Cuisez à feu doux : l'omelette reste moelleuse.",
+   "type_plat": "oeufs",
+   "cuisine": "francaise"
   },
   {
    "id": "aubergine_tahini_boulgour",
@@ -402,7 +418,9 @@
    "minutes": 45,
    "preparation": 10,
    "cuisson": 35,
-   "astuce": "Quadrillez la chair de l'aubergine au couteau pour qu'elle cuise plus vite."
+   "astuce": "Quadrillez la chair de l'aubergine au couteau pour qu'elle cuise plus vite.",
+   "type_plat": "riz_cereales",
+   "cuisine": "orientale"
   },
   {
    "id": "gratin_pommes_de_terre",
@@ -442,7 +460,9 @@
    "minutes": 60,
    "preparation": 15,
    "cuisson": 45,
-   "astuce": "Des rondelles fines et régulières cuisent de façon égale."
+   "astuce": "Des rondelles fines et régulières cuisent de façon égale.",
+   "type_plat": "gratin_four",
+   "cuisine": "francaise"
   },
   {
    "id": "pates_thon",
@@ -482,7 +502,9 @@
    "minutes": 17,
    "preparation": 5,
    "cuisson": 12,
-   "astuce": "Ajoutez le thon à la fin pour qu'il ne se dessèche pas."
+   "astuce": "Ajoutez le thon à la fin pour qu'il ne se dessèche pas.",
+   "type_plat": "pates",
+   "cuisine": "italienne"
   },
   {
    "id": "salade_feta_pita",
@@ -525,7 +547,9 @@
    "minutes": 10,
    "preparation": 10,
    "cuisson": 0,
-   "astuce": "Coupez tous les légumes de la même taille pour une jolie salade."
+   "astuce": "Coupez tous les légumes de la même taille pour une jolie salade.",
+   "type_plat": "salade",
+   "cuisine": "mediterraneenne"
   },
   {
    "id": "soupe_lentilles",
@@ -573,7 +597,9 @@
    "minutes": 35,
    "preparation": 10,
    "cuisson": 25,
-   "astuce": "Mixez plus ou moins longtemps selon la texture que vous aimez."
+   "astuce": "Mixez plus ou moins longtemps selon la texture que vous aimez.",
+   "type_plat": "soupe",
+   "cuisine": "orientale"
   },
   {
    "id": "poulet_riz_poivrons",
@@ -617,7 +643,9 @@
    "minutes": 30,
    "preparation": 10,
    "cuisson": 20,
-   "astuce": "Saisissez le poulet à feu vif pour qu'il reste tendre."
+   "astuce": "Saisissez le poulet à feu vif pour qu'il reste tendre.",
+   "type_plat": "poele",
+   "cuisine": "internationale"
   },
   {
    "id": "pita_fromage_blanc",
@@ -656,7 +684,9 @@
    "minutes": 5,
    "preparation": 5,
    "cuisson": 0,
-   "astuce": "Idéal les soirs pressés : aucune cuisson."
+   "astuce": "Idéal les soirs pressés : aucune cuisson.",
+   "type_plat": "sandwich_wrap",
+   "cuisine": "israelienne"
   },
   {
    "id": "riz_saute_legumes",
@@ -700,7 +730,1091 @@
    "minutes": 25,
    "preparation": 10,
    "cuisson": 15,
-   "astuce": "Le riz cuit la veille et refroidi donne le meilleur résultat."
+   "astuce": "Le riz cuit la veille et refroidi donne le meilleur résultat.",
+   "type_plat": "poele",
+   "cuisine": "asiatique"
+  },
+  {
+   "id": "soupe_patate_douce",
+   "nom": "Soupe de patate douce",
+   "description": "Un velouté doux et onctueux, prêt en 30 minutes.",
+   "ingredients": [
+    {
+     "id": "patate_douce",
+     "quantite": 1
+    },
+    {
+     "id": "oignon",
+     "quantite": 0.5
+    },
+    {
+     "id": "ail",
+     "quantite": 3
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 10
+    },
+    {
+     "id": "epices",
+     "quantite": 3
+    }
+   ],
+   "etapes": [
+    "Épluchez la patate douce et coupez-la en cubes. Émincez l'oignon, écrasez l'ail.",
+    "Faites revenir l'oignon et l'ail 3 min dans l'huile, puis ajoutez la patate douce et les épices.",
+    "Couvrez d'eau à hauteur, portez à ébullition et laissez cuire 20 min jusqu'à ce que les cubes s'écrasent.",
+    "Mixez finement, rectifiez avec un peu d'eau chaude si la soupe est trop épaisse, et servez chaud."
+   ],
+   "source": "base",
+   "emoji": "🍲",
+   "minutes": 35,
+   "preparation": 10,
+   "cuisson": 25,
+   "astuce": "Une cuillère de tahini dans l'assiette la rend encore plus crémeuse.",
+   "type_plat": "soupe",
+   "cuisine": "orientale"
+  },
+  {
+   "id": "curry_pois_chiches",
+   "nom": "Curry de pois chiches au coco",
+   "description": "Un plat végétal parfumé, très économique.",
+   "ingredients": [
+    {
+     "id": "pois_chiches",
+     "quantite": 100
+    },
+    {
+     "id": "lait_coco",
+     "quantite": 80
+    },
+    {
+     "id": "sauce_tomate",
+     "quantite": 80
+    },
+    {
+     "id": "oignon",
+     "quantite": 0.5
+    },
+    {
+     "id": "epices",
+     "quantite": 4
+    },
+    {
+     "id": "riz",
+     "quantite": 70
+    }
+   ],
+   "etapes": [
+    "Mettez le riz à cuire dans 2 fois son volume d'eau, à couvert, 12 min.",
+    "Émincez l'oignon et faites-le dorer 5 min dans une casserole avec les épices.",
+    "Ajoutez la sauce tomate, le lait de coco et les pois chiches égouttés.",
+    "Laissez mijoter 12 min à feu doux en remuant de temps en temps. Servez sur le riz."
+   ],
+   "source": "base",
+   "emoji": "🍛",
+   "minutes": 30,
+   "preparation": 10,
+   "cuisson": 20,
+   "astuce": "Ajoutez un filet de citron à la fin pour relever le curry.",
+   "type_plat": "mijote",
+   "cuisine": "asiatique"
+  },
+  {
+   "id": "couscous_legumes",
+   "nom": "Couscous aux légumes et pois chiches",
+   "description": "Le grand classique, version express.",
+   "ingredients": [
+    {
+     "id": "couscous",
+     "quantite": 80
+    },
+    {
+     "id": "carotte",
+     "quantite": 1
+    },
+    {
+     "id": "courgette",
+     "quantite": 0.5
+    },
+    {
+     "id": "pois_chiches",
+     "quantite": 80
+    },
+    {
+     "id": "oignon",
+     "quantite": 0.5
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 10
+    },
+    {
+     "id": "epices",
+     "quantite": 3
+    }
+   ],
+   "etapes": [
+    "Coupez la carotte, la courgette et l'oignon en morceaux.",
+    "Faites-les revenir 5 min dans l'huile avec les épices, couvrez d'eau et laissez cuire 15 min.",
+    "Ajoutez les pois chiches égouttés pour les 5 dernières minutes.",
+    "Versez le couscous dans un saladier avec la même quantité d'eau bouillante, couvrez 5 min, puis égrenez à la fourchette.",
+    "Servez le couscous avec les légumes et un peu de bouillon."
+   ],
+   "source": "base",
+   "emoji": "🥘",
+   "minutes": 35,
+   "preparation": 10,
+   "cuisson": 25,
+   "astuce": "Une noix de beurre ou un filet d'huile dans la semoule la rend plus légère.",
+   "type_plat": "riz_cereales",
+   "cuisine": "orientale"
+  },
+  {
+   "id": "nouilles_tofu",
+   "nom": "Nouilles sautées au tofu",
+   "description": "Un wok rapide, croquant et parfumé.",
+   "ingredients": [
+    {
+     "id": "nouilles",
+     "quantite": 90
+    },
+    {
+     "id": "tofu",
+     "quantite": 100
+    },
+    {
+     "id": "brocoli",
+     "quantite": 0.3
+    },
+    {
+     "id": "carotte",
+     "quantite": 1
+    },
+    {
+     "id": "sauce_soja",
+     "quantite": 20
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 10
+    }
+   ],
+   "etapes": [
+    "Faites cuire les nouilles selon le paquet, égouttez-les et rincez-les à l'eau froide.",
+    "Coupez le tofu en cubes et faites-le dorer 6 min dans la moitié de l'huile. Réservez.",
+    "Coupez le brocoli en petits bouquets et la carotte en bâtonnets, puis faites-les sauter 5 min dans le reste d'huile.",
+    "Ajoutez les nouilles, le tofu et la sauce soja. Mélangez 2 min à feu vif et servez."
+   ],
+   "source": "base",
+   "emoji": "🍜",
+   "minutes": 25,
+   "preparation": 10,
+   "cuisson": 15,
+   "astuce": "Pressez le tofu dans un torchon 10 min avant : il dorera mieux.",
+   "type_plat": "poele",
+   "cuisine": "asiatique"
+  },
+  {
+   "id": "wrap_poulet_houmous",
+   "nom": "Wrap poulet-houmous",
+   "description": "Un repas complet qui se mange à la main.",
+   "ingredients": [
+    {
+     "id": "tortillas",
+     "quantite": 2
+    },
+    {
+     "id": "poulet",
+     "quantite": 120
+    },
+    {
+     "id": "poivron",
+     "quantite": 0.5
+    },
+    {
+     "id": "concombre",
+     "quantite": 0.5
+    },
+    {
+     "id": "houmous",
+     "quantite": 50
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 5
+    }
+   ],
+   "etapes": [
+    "Coupez le poulet en lanières et faites-le cuire 8 min à la poêle avec l'huile, jusqu'à ce qu'il soit bien doré.",
+    "Coupez le poivron et le concombre en bâtonnets.",
+    "Réchauffez les tortillas 20 secondes à la poêle sèche.",
+    "Étalez le houmous, ajoutez le poulet et les légumes, roulez serré et coupez en deux."
+   ],
+   "source": "base",
+   "emoji": "🌯",
+   "minutes": 20,
+   "preparation": 10,
+   "cuisson": 10,
+   "astuce": "Enveloppez le wrap dans du papier alu pour l'emporter.",
+   "type_plat": "sandwich_wrap",
+   "cuisine": "mediterraneenne"
+  },
+  {
+   "id": "pates_champignons_creme",
+   "nom": "Pâtes aux champignons et à la crème",
+   "description": "Crémeux et réconfortant.",
+   "ingredients": [
+    {
+     "id": "pates",
+     "quantite": 100
+    },
+    {
+     "id": "champignons",
+     "quantite": 120
+    },
+    {
+     "id": "creme",
+     "quantite": 60
+    },
+    {
+     "id": "ail",
+     "quantite": 3
+    },
+    {
+     "id": "persil",
+     "quantite": 0.2
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 5
+    }
+   ],
+   "etapes": [
+    "Faites cuire les pâtes dans l'eau bouillante salée selon le paquet.",
+    "Émincez les champignons et faites-les dorer 6 min à feu vif dans l'huile, sans trop remuer.",
+    "Ajoutez l'ail écrasé 1 min, puis la crème et laissez réduire 3 min.",
+    "Mélangez avec les pâtes égouttées et le persil ciselé."
+   ],
+   "source": "base",
+   "emoji": "🍝",
+   "minutes": 20,
+   "preparation": 5,
+   "cuisson": 15,
+   "astuce": "Ne salez les champignons qu'à la fin : ils rendront moins d'eau.",
+   "type_plat": "pates",
+   "cuisine": "italienne"
+  },
+  {
+   "id": "omelette_epinards_feta",
+   "nom": "Omelette aux épinards et à la feta",
+   "description": "Prête en 15 minutes avec ce qu'il reste au frigo.",
+   "ingredients": [
+    {
+     "id": "oeufs",
+     "quantite": 3
+    },
+    {
+     "id": "epinards",
+     "quantite": 80
+    },
+    {
+     "id": "feta",
+     "quantite": 40
+    },
+    {
+     "id": "oignon",
+     "quantite": 0.5
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 5
+    }
+   ],
+   "etapes": [
+    "Émincez l'oignon et faites-le revenir 3 min dans l'huile.",
+    "Ajoutez les épinards et laissez-les tomber 2 min.",
+    "Battez les œufs, versez-les dans la poêle et émiettez la feta dessus.",
+    "Laissez prendre 4 min à feu doux, pliez en deux et servez."
+   ],
+   "source": "base",
+   "emoji": "🍳",
+   "minutes": 15,
+   "preparation": 5,
+   "cuisson": 10,
+   "astuce": "Servez avec une pita grillée pour un repas plus copieux.",
+   "type_plat": "oeufs",
+   "cuisine": "mediterraneenne"
+  },
+  {
+   "id": "riz_haricots_rouges",
+   "nom": "Riz aux haricots rouges et maïs",
+   "description": "Un plat complet façon Tex-Mex.",
+   "ingredients": [
+    {
+     "id": "riz",
+     "quantite": 80
+    },
+    {
+     "id": "haricots_rouges",
+     "quantite": 100
+    },
+    {
+     "id": "mais",
+     "quantite": 50
+    },
+    {
+     "id": "tomate",
+     "quantite": 1
+    },
+    {
+     "id": "oignon",
+     "quantite": 0.5
+    },
+    {
+     "id": "epices",
+     "quantite": 3
+    }
+   ],
+   "etapes": [
+    "Faites cuire le riz dans 2 fois son volume d'eau, à couvert, 12 min.",
+    "Faites revenir l'oignon émincé 4 min avec les épices.",
+    "Ajoutez la tomate coupée en dés, les haricots et le maïs égouttés. Laissez mijoter 8 min.",
+    "Servez les haricots sur le riz."
+   ],
+   "source": "base",
+   "emoji": "🍚",
+   "minutes": 30,
+   "preparation": 10,
+   "cuisson": 20,
+   "astuce": "Ajoutez du piment ou de la harissa si vous aimez ça relevé.",
+   "type_plat": "riz_cereales",
+   "cuisine": "mexicaine"
+  },
+  {
+   "id": "quesadilla_fromage",
+   "nom": "Quesadilla au fromage et au maïs",
+   "description": "Croustillante dehors, fondante dedans.",
+   "ingredients": [
+    {
+     "id": "tortillas",
+     "quantite": 2
+    },
+    {
+     "id": "fromage_rape",
+     "quantite": 60
+    },
+    {
+     "id": "mais",
+     "quantite": 40
+    },
+    {
+     "id": "poivron",
+     "quantite": 0.5
+    }
+   ],
+   "etapes": [
+    "Coupez le poivron en petits dés.",
+    "Posez une tortilla dans une poêle sèche et couvrez-la de fromage, de maïs égoutté et de poivron.",
+    "Recouvrez avec la seconde tortilla et faites dorer 3 min.",
+    "Retournez délicatement et dorez 3 min de l'autre côté. Coupez en parts."
+   ],
+   "source": "base",
+   "emoji": "🫓",
+   "minutes": 15,
+   "preparation": 5,
+   "cuisson": 10,
+   "astuce": "Appuyez dessus avec une spatule pour que le fromage colle bien.",
+   "type_plat": "sandwich_wrap",
+   "cuisine": "mexicaine"
+  },
+  {
+   "id": "poulet_coco_riz",
+   "nom": "Poulet au lait de coco et au riz",
+   "description": "Tendre, parfumé et facile à réussir.",
+   "ingredients": [
+    {
+     "id": "cuisses_poulet",
+     "quantite": 200
+    },
+    {
+     "id": "lait_coco",
+     "quantite": 80
+    },
+    {
+     "id": "riz",
+     "quantite": 70
+    },
+    {
+     "id": "oignon",
+     "quantite": 0.5
+    },
+    {
+     "id": "epices",
+     "quantite": 4
+    }
+   ],
+   "etapes": [
+    "Faites dorer les cuisses de poulet 5 min par côté dans une cocotte, puis réservez.",
+    "Faites revenir l'oignon émincé avec les épices 3 min dans la même cocotte.",
+    "Remettez le poulet, versez le lait de coco, couvrez et laissez mijoter 25 min à feu doux.",
+    "Pendant ce temps, faites cuire le riz 12 min. Servez le poulet et sa sauce sur le riz."
+   ],
+   "source": "base",
+   "emoji": "🍗",
+   "minutes": 45,
+   "preparation": 10,
+   "cuisson": 35,
+   "astuce": "Retirez la peau avant la cuisson pour un plat plus léger.",
+   "type_plat": "mijote",
+   "cuisine": "asiatique"
+  },
+  {
+   "id": "cuisses_patate_douce",
+   "nom": "Cuisses de poulet et patate douce rôties",
+   "description": "Tout cuit ensemble au four : une seule plaque.",
+   "ingredients": [
+    {
+     "id": "cuisses_poulet",
+     "quantite": 220
+    },
+    {
+     "id": "patate_douce",
+     "quantite": 1
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 10
+    },
+    {
+     "id": "epices",
+     "quantite": 3
+    },
+    {
+     "id": "ail",
+     "quantite": 3
+    }
+   ],
+   "etapes": [
+    "Préchauffez le four à 200 °C.",
+    "Coupez la patate douce en gros cubes avec la peau.",
+    "Mélangez poulet, patate douce, huile, épices et ail écrasé sur une plaque.",
+    "Enfournez 40 min en retournant à mi-cuisson : la peau doit être dorée et la chair tendre."
+   ],
+   "source": "base",
+   "emoji": "🍠",
+   "minutes": 50,
+   "preparation": 10,
+   "cuisson": 40,
+   "astuce": "Pas de plat à laver : tapissez la plaque de papier cuisson.",
+   "type_plat": "gratin_four",
+   "cuisine": "internationale"
+  },
+  {
+   "id": "chili_boeuf",
+   "nom": "Chili con carne express",
+   "description": "Un plat mijoté qui se garde très bien.",
+   "ingredients": [
+    {
+     "id": "boeuf_hache",
+     "quantite": 120
+    },
+    {
+     "id": "haricots_rouges",
+     "quantite": 100
+    },
+    {
+     "id": "sauce_tomate",
+     "quantite": 100
+    },
+    {
+     "id": "oignon",
+     "quantite": 0.5
+    },
+    {
+     "id": "mais",
+     "quantite": 40
+    },
+    {
+     "id": "epices",
+     "quantite": 4
+    }
+   ],
+   "etapes": [
+    "Émincez l'oignon et faites-le revenir 3 min dans une casserole.",
+    "Ajoutez le bœuf haché et faites-le dorer 5 min en l'émiettant.",
+    "Versez la sauce tomate, les haricots et le maïs égouttés, puis les épices.",
+    "Laissez mijoter 20 min à feu doux en remuant de temps en temps."
+   ],
+   "source": "base",
+   "emoji": "🌶️",
+   "minutes": 40,
+   "preparation": 10,
+   "cuisson": 30,
+   "astuce": "Il est encore meilleur le lendemain : faites-en le double.",
+   "type_plat": "mijote",
+   "cuisine": "mexicaine"
+  },
+  {
+   "id": "salade_thon_mais",
+   "nom": "Salade de thon, maïs et tomates",
+   "description": "Fraîche, sans cuisson, prête en 10 minutes.",
+   "ingredients": [
+    {
+     "id": "thon",
+     "quantite": 80
+    },
+    {
+     "id": "mais",
+     "quantite": 50
+    },
+    {
+     "id": "tomate",
+     "quantite": 1
+    },
+    {
+     "id": "concombre",
+     "quantite": 0.5
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 10
+    },
+    {
+     "id": "citron",
+     "quantite": 0.25
+    }
+   ],
+   "etapes": [
+    "Coupez la tomate et le concombre en dés.",
+    "Égouttez le thon et le maïs.",
+    "Mélangez le tout dans un saladier.",
+    "Assaisonnez avec l'huile et le jus de citron."
+   ],
+   "source": "base",
+   "emoji": "🥗",
+   "minutes": 10,
+   "preparation": 10,
+   "cuisson": 0,
+   "astuce": "Ajoutez un œuf dur si vous avez très faim.",
+   "type_plat": "salade",
+   "cuisine": "mediterraneenne"
+  },
+  {
+   "id": "saumon_riz_brocoli",
+   "nom": "Saumon poêlé, riz et brocoli",
+   "description": "Le plat « fête » qui reste raisonnable.",
+   "ingredients": [
+    {
+     "id": "saumon",
+     "quantite": 150
+    },
+    {
+     "id": "riz",
+     "quantite": 70
+    },
+    {
+     "id": "brocoli",
+     "quantite": 0.4
+    },
+    {
+     "id": "citron",
+     "quantite": 0.25
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 5
+    }
+   ],
+   "etapes": [
+    "Faites cuire le riz dans 2 fois son volume d'eau, à couvert, 12 min.",
+    "Coupez le brocoli en bouquets et faites-le cuire 5 min à la vapeur ou à l'eau bouillante.",
+    "Faites chauffer l'huile et cuisez le saumon 4 min côté peau, puis 3 min de l'autre côté.",
+    "Servez avec le riz, le brocoli et un quartier de citron."
+   ],
+   "source": "base",
+   "emoji": "🐟",
+   "minutes": 25,
+   "preparation": 10,
+   "cuisson": 15,
+   "astuce": "Salez le saumon seulement à la fin de la cuisson pour garder la peau croustillante.",
+   "type_plat": "poele",
+   "cuisine": "internationale"
+  },
+  {
+   "id": "pizza_pita",
+   "nom": "Pizza sur pita",
+   "description": "Une pizza maison en 15 minutes.",
+   "ingredients": [
+    {
+     "id": "pita",
+     "quantite": 2
+    },
+    {
+     "id": "sauce_tomate",
+     "quantite": 60
+    },
+    {
+     "id": "mozzarella",
+     "quantite": 60
+    },
+    {
+     "id": "olives",
+     "quantite": 20
+    },
+    {
+     "id": "poivron",
+     "quantite": 0.3
+    }
+   ],
+   "etapes": [
+    "Préchauffez le four à 220 °C.",
+    "Étalez la sauce tomate sur les pitas posées sur une plaque.",
+    "Ajoutez la mozzarella en tranches, les olives et le poivron en lamelles.",
+    "Enfournez 8 à 10 min, jusqu'à ce que le fromage soit doré."
+   ],
+   "source": "base",
+   "emoji": "🍕",
+   "minutes": 15,
+   "preparation": 5,
+   "cuisson": 10,
+   "astuce": "Ajoutez du basilic ou de l'origan en sortant du four.",
+   "type_plat": "gratin_four",
+   "cuisine": "italienne"
+  },
+  {
+   "id": "gratin_brocoli",
+   "nom": "Gratin de brocoli et pâtes",
+   "description": "Un gratin crémeux pour utiliser le brocoli.",
+   "ingredients": [
+    {
+     "id": "brocoli",
+     "quantite": 0.6
+    },
+    {
+     "id": "pates",
+     "quantite": 80
+    },
+    {
+     "id": "creme",
+     "quantite": 60
+    },
+    {
+     "id": "fromage_rape",
+     "quantite": 40
+    }
+   ],
+   "etapes": [
+    "Préchauffez le four à 200 °C.",
+    "Faites cuire les pâtes 6 min et le brocoli en bouquets 4 min dans la même eau.",
+    "Mélangez pâtes, brocoli et crème dans un plat.",
+    "Saupoudrez de fromage râpé et enfournez 15 min jusqu'à ce que le dessus soit doré."
+   ],
+   "source": "base",
+   "emoji": "🥦",
+   "minutes": 35,
+   "preparation": 10,
+   "cuisson": 25,
+   "astuce": "Une pincée de noix de muscade fait toute la différence.",
+   "type_plat": "gratin_four",
+   "cuisine": "francaise"
+  },
+  {
+   "id": "bowl_houmous",
+   "nom": "Bowl houmous, pois chiches et légumes",
+   "description": "Un repas froid, simple et rassasiant.",
+   "ingredients": [
+    {
+     "id": "houmous",
+     "quantite": 100
+    },
+    {
+     "id": "pois_chiches",
+     "quantite": 80
+    },
+    {
+     "id": "concombre",
+     "quantite": 0.5
+    },
+    {
+     "id": "tomate",
+     "quantite": 1
+    },
+    {
+     "id": "pita",
+     "quantite": 1
+    },
+    {
+     "id": "olives",
+     "quantite": 20
+    },
+    {
+     "id": "persil",
+     "quantite": 0.2
+    }
+   ],
+   "etapes": [
+    "Étalez le houmous au fond d'une assiette creuse.",
+    "Disposez dessus les pois chiches égouttés, le concombre et la tomate en dés, et les olives.",
+    "Parsemez de persil ciselé.",
+    "Servez avec la pita réchauffée."
+   ],
+   "source": "base",
+   "emoji": "🥙",
+   "minutes": 10,
+   "preparation": 10,
+   "cuisson": 0,
+   "astuce": "Ajoutez un filet d'huile d'olive et du paprika sur le houmous.",
+   "type_plat": "salade",
+   "cuisine": "israelienne"
+  },
+  {
+   "id": "boulgour_feta",
+   "nom": "Boulgour aux légumes et à la feta",
+   "description": "Un plat complet et frais, très économique.",
+   "ingredients": [
+    {
+     "id": "boulgour",
+     "quantite": 80
+    },
+    {
+     "id": "courgette",
+     "quantite": 0.5
+    },
+    {
+     "id": "tomate",
+     "quantite": 1
+    },
+    {
+     "id": "feta",
+     "quantite": 50
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 10
+    },
+    {
+     "id": "persil",
+     "quantite": 0.2
+    }
+   ],
+   "etapes": [
+    "Faites cuire le boulgour dans 2 fois son volume d'eau, à couvert, 10 min.",
+    "Coupez la courgette en dés et faites-la sauter 6 min dans l'huile.",
+    "Ajoutez la tomate en dés 2 min.",
+    "Mélangez avec le boulgour, la feta émiettée et le persil."
+   ],
+   "source": "base",
+   "emoji": "🌾",
+   "minutes": 25,
+   "preparation": 10,
+   "cuisson": 15,
+   "astuce": "Laissez gonfler le boulgour hors du feu 5 min : il sera plus moelleux.",
+   "type_plat": "riz_cereales",
+   "cuisine": "mediterraneenne"
+  },
+  {
+   "id": "tofu_epinards_coco",
+   "nom": "Tofu aux épinards et au coco",
+   "description": "Un curry végétal doux et rapide.",
+   "ingredients": [
+    {
+     "id": "tofu",
+     "quantite": 120
+    },
+    {
+     "id": "epinards",
+     "quantite": 100
+    },
+    {
+     "id": "lait_coco",
+     "quantite": 80
+    },
+    {
+     "id": "riz",
+     "quantite": 70
+    },
+    {
+     "id": "oignon",
+     "quantite": 0.5
+    },
+    {
+     "id": "epices",
+     "quantite": 4
+    }
+   ],
+   "etapes": [
+    "Faites cuire le riz dans 2 fois son volume d'eau, à couvert, 12 min.",
+    "Coupez le tofu en cubes et faites-le dorer 5 min à la poêle.",
+    "Ajoutez l'oignon émincé et les épices 3 min, puis le lait de coco.",
+    "Ajoutez les épinards, laissez-les tomber 3 min et servez sur le riz."
+   ],
+   "source": "base",
+   "emoji": "🍲",
+   "minutes": 25,
+   "preparation": 10,
+   "cuisson": 15,
+   "astuce": "Le tofu dorera mieux s'il est bien égoutté et épongé.",
+   "type_plat": "mijote",
+   "cuisine": "asiatique"
+  },
+  {
+   "id": "pates_epinards_feta",
+   "nom": "Pâtes aux épinards et à la feta",
+   "description": "Prêtes en 15 minutes, un classique d'étudiant.",
+   "ingredients": [
+    {
+     "id": "pates",
+     "quantite": 100
+    },
+    {
+     "id": "epinards",
+     "quantite": 100
+    },
+    {
+     "id": "feta",
+     "quantite": 50
+    },
+    {
+     "id": "ail",
+     "quantite": 3
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 10
+    }
+   ],
+   "etapes": [
+    "Faites cuire les pâtes dans l'eau bouillante salée.",
+    "Faites chauffer l'huile et l'ail écrasé 1 min, puis ajoutez les épinards 3 min.",
+    "Mélangez avec les pâtes égouttées.",
+    "Émiettez la feta dessus et servez immédiatement."
+   ],
+   "source": "base",
+   "emoji": "🍝",
+   "minutes": 17,
+   "preparation": 5,
+   "cuisson": 12,
+   "astuce": "Gardez une louche d'eau de cuisson pour rendre la sauce plus onctueuse.",
+   "type_plat": "pates",
+   "cuisine": "mediterraneenne"
+  },
+  {
+   "id": "soupe_pois_chiches_epinards",
+   "nom": "Soupe de pois chiches et épinards",
+   "description": "Épaisse, nourrissante et pas chère.",
+   "ingredients": [
+    {
+     "id": "pois_chiches",
+     "quantite": 100
+    },
+    {
+     "id": "epinards",
+     "quantite": 60
+    },
+    {
+     "id": "oignon",
+     "quantite": 0.5
+    },
+    {
+     "id": "carotte",
+     "quantite": 1
+    },
+    {
+     "id": "epices",
+     "quantite": 3
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 5
+    }
+   ],
+   "etapes": [
+    "Émincez l'oignon, coupez la carotte en dés et faites-les revenir 5 min dans l'huile avec les épices.",
+    "Ajoutez les pois chiches égouttés et couvrez largement d'eau.",
+    "Laissez cuire 15 min, puis ajoutez les épinards 3 min.",
+    "Écrasez grossièrement quelques pois chiches pour épaissir et servez."
+   ],
+   "source": "base",
+   "emoji": "🥣",
+   "minutes": 30,
+   "preparation": 10,
+   "cuisson": 20,
+   "astuce": "Un trait de citron au service réveille toutes les saveurs.",
+   "type_plat": "soupe",
+   "cuisine": "orientale"
+  },
+  {
+   "id": "sandwich_thon_oeuf",
+   "nom": "Pita thon, œuf et crudités",
+   "description": "Le sandwich israélien par excellence.",
+   "ingredients": [
+    {
+     "id": "pita",
+     "quantite": 2
+    },
+    {
+     "id": "thon",
+     "quantite": 60
+    },
+    {
+     "id": "oeufs",
+     "quantite": 1
+    },
+    {
+     "id": "tomate",
+     "quantite": 0.5
+    },
+    {
+     "id": "mais",
+     "quantite": 30
+    },
+    {
+     "id": "citron",
+     "quantite": 0.25
+    }
+   ],
+   "etapes": [
+    "Faites cuire l'œuf 10 min dans l'eau bouillante, puis écalez-le et coupez-le en rondelles.",
+    "Égouttez le thon et mélangez-le avec le maïs et le jus de citron.",
+    "Ouvrez les pitas et garnissez-les de thon, d'œuf et de tomate en tranches.",
+    "Servez aussitôt."
+   ],
+   "source": "base",
+   "emoji": "🥪",
+   "minutes": 20,
+   "preparation": 10,
+   "cuisson": 10,
+   "astuce": "Préparez l'œuf dur la veille pour gagner du temps.",
+   "type_plat": "sandwich_wrap",
+   "cuisine": "israelienne"
+  },
+  {
+   "id": "bol_poulet_teriyaki",
+   "nom": "Bol de poulet façon teriyaki",
+   "description": "Du poulet laqué sur du riz, avec des légumes croquants.",
+   "ingredients": [
+    {
+     "id": "poulet",
+     "quantite": 150
+    },
+    {
+     "id": "riz",
+     "quantite": 70
+    },
+    {
+     "id": "brocoli",
+     "quantite": 0.4
+    },
+    {
+     "id": "carotte",
+     "quantite": 1
+    },
+    {
+     "id": "sauce_soja",
+     "quantite": 20
+    },
+    {
+     "id": "miel",
+     "quantite": 10
+    }
+   ],
+   "etapes": [
+    "Faites cuire le riz dans 2 fois son volume d'eau, à couvert, 12 min.",
+    "Coupez le poulet en dés et faites-le dorer 8 min à la poêle.",
+    "Ajoutez la sauce soja et le miel, et laissez caraméliser 2 min.",
+    "Cuisez le brocoli et la carotte en bâtonnets 5 min à la vapeur. Servez le tout dans un bol."
+   ],
+   "source": "base",
+   "emoji": "🍱",
+   "minutes": 30,
+   "preparation": 10,
+   "cuisson": 20,
+   "astuce": "Ajoutez des graines de sésame si vous en avez.",
+   "type_plat": "riz_cereales",
+   "cuisine": "asiatique"
+  },
+  {
+   "id": "nouilles_cacahuete",
+   "nom": "Nouilles sauce cacahuète",
+   "description": "Une sauce onctueuse en 2 minutes.",
+   "ingredients": [
+    {
+     "id": "nouilles",
+     "quantite": 100
+    },
+    {
+     "id": "beurre_cacahuete",
+     "quantite": 30
+    },
+    {
+     "id": "sauce_soja",
+     "quantite": 15
+    },
+    {
+     "id": "concombre",
+     "quantite": 0.5
+    },
+    {
+     "id": "carotte",
+     "quantite": 1
+    }
+   ],
+   "etapes": [
+    "Faites cuire les nouilles selon le paquet, égouttez-les.",
+    "Mélangez le beurre de cacahuète, la sauce soja et 2 cuillères d'eau chaude jusqu'à obtenir une sauce lisse.",
+    "Coupez le concombre et la carotte en fins bâtonnets.",
+    "Mélangez les nouilles avec la sauce et les légumes."
+   ],
+   "source": "base",
+   "emoji": "🥜",
+   "minutes": 20,
+   "preparation": 10,
+   "cuisson": 10,
+   "astuce": "Se mange tiède ou froid, parfait pour le déjeuner du lendemain.",
+   "type_plat": "pates",
+   "cuisine": "asiatique"
+  },
+  {
+   "id": "salade_patate_douce_noix",
+   "nom": "Salade tiède de patate douce, feta et noix",
+   "description": "Sucrée-salée et croquante.",
+   "ingredients": [
+    {
+     "id": "patate_douce",
+     "quantite": 1
+    },
+    {
+     "id": "epinards",
+     "quantite": 50
+    },
+    {
+     "id": "noix",
+     "quantite": 20
+    },
+    {
+     "id": "feta",
+     "quantite": 40
+    },
+    {
+     "id": "huile_olive",
+     "quantite": 10
+    }
+   ],
+   "etapes": [
+    "Préchauffez le four à 200 °C. Coupez la patate douce en cubes.",
+    "Mélangez-la avec la moitié de l'huile et enfournez 25 min.",
+    "Disposez les épinards dans un saladier avec la patate douce tiède.",
+    "Ajoutez la feta émiettée, les noix concassées et le reste d'huile."
+   ],
+   "source": "base",
+   "emoji": "🥗",
+   "minutes": 35,
+   "preparation": 10,
+   "cuisson": 25,
+   "astuce": "Ajoutez un peu de miel sur la patate douce avant la cuisson.",
+   "type_plat": "salade",
+   "cuisine": "internationale"
   }
  ]
 }

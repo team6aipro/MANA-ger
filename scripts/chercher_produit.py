@@ -9,6 +9,7 @@ Affiche, pour chaque chaîne, les produits dont le nom COMMENCE par les mots
 cherchés (puis ceux qui les contiennent), avec code-barres, prix, quantité
 et « au poids » si le produit est vendu au kilo.
 """
+
 import json
 import sys
 from pathlib import Path
@@ -16,7 +17,7 @@ from pathlib import Path
 CACHE = Path(__file__).resolve().parent.parent / "cache"
 
 if len(sys.argv) < 2:
-    sys.exit('Usage : python scripts/chercher_produit.py <mot en hébreu>')
+    sys.exit("Usage : python scripts/chercher_produit.py <mot en hébreu>")
 mot = " ".join(sys.argv[1:]).strip()
 
 # Le fichier le plus récent pour chaque (chaîne, magasin).

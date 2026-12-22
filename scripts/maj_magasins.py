@@ -5,6 +5,7 @@
 
 Les adresses viennent des fichiers « Stores » publiés par les chaînes.
 """
+
 import json
 import sys
 from datetime import date
@@ -26,15 +27,29 @@ for slug, cle in CHAINES.items():
     except Exception as e:
         print(f"{slug} : ÉCHEC {type(e).__name__}: {e} — chaîne ignorée")
         continue
-    jer = [s for s in stores if "ירושלים" in f"{s.city} {s.address} {s.name}"
-           or str(s.city or "").strip() == CODE_JERUSALEM]
+    jer = [
+        s
+        for s in stores
+        if "ירושלים" in f"{s.city} {s.address} {s.name}" or str(s.city or "").strip() == CODE_JERUSALEM
+    ]
     print(f"{slug} : {len(jer)} magasin(s) à Jérusalem")
-    magasins += [{"chaine": cle, "id": s.store_id, "nom": (s.name or "").strip(),
-                  "adresse": (s.address or "").strip()} for s in jer]
+    magasins += [
+        {"chaine": cle, "id": s.store_id, "nom": (s.name or "").strip(), "adresse": (s.address or "").strip()}
+        for s in jer
+    ]
 
 if not magasins:
     sys.exit("Aucun magasin récupéré : fichier inchangé.")
-FICHIER.write_text(json.dumps({
-    "_source": "Fichiers « Stores » publiés par les chaînes, relevés avec scripts/maj_magasins.py.",
-    "date": str(date.today()), "magasins": magasins}, ensure_ascii=False, indent=1), encoding="utf-8")
+FICHIER.write_text(
+    json.dumps(
+        {
+            "_source": "Fichiers « Stores » publiés par les chaînes, relevés avec scripts/maj_magasins.py.",
+            "date": str(date.today()),
+            "magasins": magasins,
+        },
+        ensure_ascii=False,
+        indent=1,
+    ),
+    encoding="utf-8",
+)
 print(f"OK : {len(magasins)} magasins écrits dans {FICHIER.name}")

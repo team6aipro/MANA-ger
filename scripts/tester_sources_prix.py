@@ -15,6 +15,7 @@ Ce script :
 Il ne modifie PAS l'application : les prix affichés restent FICTIFS tant que
 nous n'avons pas validé ces données ensemble.
 """
+
 import json
 import sys
 from datetime import date
@@ -38,9 +39,13 @@ CODE_JERUSALEM = "3000"
 
 def magasins_jerusalem(slug):
     stores = ilp.get_stores(slug).stores
-    trouves = [s for s in stores
-               if "ירושלים" in f"{s.city} {s.address} {s.name}" or "Jerusalem" in f"{s.city}"
-               or str(s.city or "").strip() == CODE_JERUSALEM]
+    trouves = [
+        s
+        for s in stores
+        if "ירושלים" in f"{s.city} {s.address} {s.name}"
+        or "Jerusalem" in f"{s.city}"
+        or str(s.city or "").strip() == CODE_JERUSALEM
+    ]
     if not trouves:  # diagnostic : on montre comment la chaîne écrit ses magasins
         print(f"   Aucun magasin reconnu à Jérusalem parmi {len(stores)}. Exemples bruts :")
         for s in stores[:8]:
@@ -56,9 +61,17 @@ def prix_magasin(slug, store_id):
         print("   (lu depuis le cache du jour)")
         return json.loads(fichier.read_text(encoding="utf-8"))
     pf = ilp.get_prices(slug, store_id=store_id)
-    items = [{"code": it.item_code, "nom": it.name, "prix": str(it.price),
-              "quantite": str(it.quantity), "unite": it.unit_qty, "au_poids": it.is_weighted}
-             for it in pf.items]
+    items = [
+        {
+            "code": it.item_code,
+            "nom": it.name,
+            "prix": str(it.price),
+            "quantite": str(it.quantity),
+            "unite": it.unit_qty,
+            "au_poids": it.is_weighted,
+        }
+        for it in pf.items
+    ]
     fichier.write_text(json.dumps(items, ensure_ascii=False), encoding="utf-8")
     return items
 
@@ -77,8 +90,10 @@ for slug, nom in CHAINES.items():
         print(f"   {len(items)} produits dans le magasin {mags[0].store_id}")
         for ing in catalogue[:5]:
             trouves = [i for i in items if i["nom"] and i["nom"].startswith(ing["nom_he"][:4])][:3]
-            print(f"   « {ing['nom_he']} » ({ing['nom_fr']}) : "
-                  + (", ".join(f"{t['nom']} [{t['code']}] {t['prix']} ₪" for t in trouves) or "aucun résultat"))
+            print(
+                f"   « {ing['nom_he']} » ({ing['nom_fr']}) : "
+                + (", ".join(f"{t['nom']} [{t['code']}] {t['prix']} ₪" for t in trouves) or "aucun résultat")
+            )
         print("   → Pour chercher un produit précis : python scripts/chercher_produit.py <mot en hébreu>")
     except Exception as e:  # on veut voir l'erreur exacte pour chaque chaîne
         print(f"   ÉCHEC : {type(e).__name__}: {e}")

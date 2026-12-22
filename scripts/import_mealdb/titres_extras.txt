@@ -1,0 +1,175 @@
+# id|type|titre français   (D dessert, A pain ou accompagnement, P plat du soir). D et A ne sont jamais proposés comme dîner.
+53014|P|Pizza margherita
+53217|P|Wrap chawarma au bœuf
+53527|A|Huile au rocou
+53525|A|Sauce piquante à l'avocat
+53284|A|Pain berbère, sauce aux poivrons rôtis
+53529|A|Pains au fromage colombiens (Almojábanas)
+53456|A|Petits pains salés de la Barbade
+53460|A|Pain sucré à la noix de coco de la Barbade
+53559|A|Brie au four, confiture d'oseille
+53548|A|Frites de manioc au four
+53307|A|Choucroute de betterave et chou rouge
+53080|A|Blinis
+53438|A|Boulettes de fromage (Bolita di keshi)
+53476|A|Pains au fromage brésiliens (Pão de queijo)
+53564|A|Pain de manioc
+53442|A|Bâtonnets au fromage
+53516|A|Dobladitas chiliennes
+53513|A|Sopaipillas chiliennes
+53523|A|Buñuelos colombiens
+52779|D|Tarte au fromage frais
+53480|A|Sauce verte crémeuse à l'ají
+53567|A|Bakes dominicains
+53379|D|Poffertjes (mini crêpes hollandaises)
+53139|A|Fainá (galette de pois chiches)
+53030|A|Feteer meshaltet
+53413|A|Flija (crêpe en couches)
+52957|D|Viennoiseries aux fruits et fromage frais
+53272|A|Pains plats à la poêle
+53450|A|Grits
+53397|D|Haft mewa (fruits secs au sirop)
+52967|D|Mandazi maison
+53552|A|Hveder (petits pains danois)
+53436|A|Jajek
+53353|A|Boulettes de pâte jamaïcaines pochées
+53363|D|Porridge de maïs jamaïcain
+53355|A|Festival jamaïcain
+53356|A|Boulettes de pâte jamaïcaines frites
+53494|A|Banitsa sans farine
+53286|A|Khobz el dar (pain de semoule)
+53434|A|Koulenje
+53408|A|Pain au bicarbonate (Kulaç)
+53426|A|Chou fermenté laotien
+53504|D|Pudding de macaronis
+53472|A|Madombi (boulettes du Botswana)
+53433|A|Mangue pimentée (Mango chow)
+53538|A|Salsa tropicale à la mangue
+53560|A|Mini petits pains au beurre
+53403|D|Confiture de potiron
+53500|A|Gâteau de riz gluant (Num ansom)
+53422|D|Boules de riz gluant, crème de coco
+53331|D|Pancakes aux flocons d'avoine
+53429|D|Cacahuètes caramélisées (Paracuca)
+53471|A|Pains plats phaphatha
+53566|A|Roulés à la banane plantain
+53115|A|Pickles d'oignon rouge
+53118|D|Porridge norvégien à la crème aigre
+53308|A|Pain de seigle
+53226|A|Pain à chawarma
+53479|A|Salsa fumée tomate et poivron
+53558|A|Coupelles de plantain garnies
+53089|A|Pain syrien
+53448|A|Pain tandoori (Tendir choreyi)
+53114|A|Ugali
+52794|D|Gâteau au chocolat végétal
+53097|A|Yorkshire puddings
+53138|D|Alfajores
+53111|D|Biscuits Anzac
+53049|D|Apam balik (crêpe fourrée malaisienne)
+52893|D|Crumble pommes et mûres
+53380|D|Gâteau aux pommes
+52768|D|Tarte frangipane aux pommes
+53575|D|Tourte aux pommes
+53568|D|Sucettes de tarte aux pommes
+53392|D|Biscuits d'Arnhem
+53406|D|Figues farcies aux noix
+53522|D|Riz au lait (Arroz con leche)
+53425|D|Perles de tapioca à la banane
+53396|D|Baklava maison afghan
+53441|D|Bananes au four
+52855|D|Pancakes à la banane
+52928|D|Queues de castor
+53316|D|Crêpes à la betterave
+53580|D|Modak au jaggery
+52891|D|Fool aux mûres
+53100|D|Friands myrtille et citron
+53385|D|Boterkoek (gâteau au beurre hollandais)
+53485|D|Gâteau brésilien à la carotte
+53475|D|Brigadeiros (truffes brésiliennes)
+52792|D|Pudding au pain et au beurre
+53493|D|Biscuits bulgares au miel
+53420|D|Gaufres cambodgiennes
+52923|D|Tartelettes au beurre canadiennes
+53360|D|Boules de tamarin des Caraïbes
+52897|D|Gâteau à la carotte
+52976|D|Ghoriba aux noix de cajou
+53508|D|Gâteau au manioc
+52898|D|Chelsea buns
+53320|D|Alfajores au chocolat
+52853|D|Mousse chocolat et avocat
+53170|D|Churros au chocolat, caramel au beurre salé
+53101|D|Carrés chocolat et coco
+53324|D|Empanadas au chocolat
+52776|D|Gâteau au chocolat
+52860|D|Brownies chocolat et framboise
+52905|D|Soufflé au chocolat
+53542|D|Chorreadas (crêpes de maïs)
+53153|D|Churros
+53116|D|Roulés à la cannelle
+53462|D|Biscuits roulés à la cannelle
+53524|D|Natilla à la noix de coco
+53477|D|Quindim à la noix de coco
+53291|D|Cornes de gazelle
+53569|D|Smoothie crémeux à la mangue
+53148|D|Crème catalane
+53338|D|Carrés aux dattes
+53571|D|Gâteau rustique à la coco
+53137|D|Confiture de lait (Dulce de leche)
+53543|D|Cheesecake à la confiture de lait
+53386|D|Tarte aux pommes hollandaise
+53393|D|Beignets hollandais
+53387|D|Pain d'épices hollandais (Ontbijtkoek)
+53285|D|Tartelettes algériennes aux amandes (Dziriat)
+52888|D|Eccles cakes
+52791|D|Eton mess
+53342|D|Figgy duff
+53399|D|Firni
+53322|D|Flan
+53341|D|Flapper pie
+53381|D|Speculaas fourré
+53452|D|Handesh aux dattes
+53579|D|Biscuits au miel
+53339|D|Biscuits à la confiture
+52890|D|Roulé à la confiture
+53351|D|Beignets de banane jamaïcains
+53344|D|Pudding de patate douce jamaïcain
+52859|D|Tarte au citron vert
+53015|D|Donuts glacés
+53414|D|Kurabie (biscuits au beurre)
+53128|D|Gâteau Kvæfjord
+53104|D|Lamingtons
+53424|D|Gâteau plantain et coco
+53519|D|Leche asada
+52900|D|Gâteau de Madère
+53474|D|Magwinya (beignets du Botswana)
+53221|D|Maamoul
+53515|D|Manjar
+52991|D|Mince pies
+53304|D|Mini bundt cakes
+52924|D|Barres Nanaimo
+52858|D|Cheesecake new-yorkais
+53129|D|Krumkake norvégiens
+52854|D|Pancakes
+52862|D|Grunt pêche et myrtille
+52958|D|Cookies au beurre de cacahuète
+53295|D|Gâteau polonais chocolat et noix
+53022|D|Crêpes polonaises (Naleśniki)
+52932|D|Pouding chômeur
+52857|D|Tarte à la citrouille
+52901|D|Rock cakes
+53024|D|Rogaliki (croissants polonais)
+53054|D|Seri muka
+53409|D|Gâteau au miel et aux noix (Shëndetlie)
+52886|D|Pudding aux raisins secs
+52883|D|Pudding caramel et dattes
+53005|D|Tarte fraise et rhubarbe
+52931|D|Tarte au sucre
+53130|D|Gâteau norvégien aux amandes
+53535|D|Tamal de maïzena
+52909|D|Tarte Tatin
+52929|D|Timbits
+52892|D|Treacle tart
+52970|D|Gâteau tunisien à l'orange
+53321|D|Alfajores à la vanille
+53394|D|Bolussen de Zélande

@@ -14,3 +14,5 @@ __pycache__/
 .venv/
 venv/
 .pytest_cache/
+scripts/import_mealdb/meals_cache.json
+scripts/import_mealdb/_apercu.json

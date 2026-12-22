@@ -1,14 +1,28 @@
 """Teste la validation des réponses de l'IA, avec un FAUX client (aucun appel réel)."""
+
 import json
 from types import SimpleNamespace
 
-from core import donnees, ia, regles
+from core import donnees
+from services import ia, regles
 
 CAT = donnees.catalogue()
-PREFS = {"budget": 200, "nb_personnes": 1, "cacherout": ["parve", "halavi", "bassari"],
-         "vegetarien": False, "sans_gluten": False, "a_eviter": []}
-BONNE = {"nom": "Riz aux œufs", "description": "x", "etapes": ["cuire"], "preparation": 5, "cuisson": 15,
-         "ingredients": [{"id": "riz", "quantite": 80}, {"id": "oeufs", "quantite": 2}]}
+PREFS = {
+    "budget": 200,
+    "nb_personnes": 1,
+    "cacherout": ["parve", "halavi", "bassari"],
+    "vegetarien": False,
+    "sans_gluten": False,
+    "a_eviter": [],
+}
+BONNE = {
+    "nom": "Riz aux œufs",
+    "description": "x",
+    "etapes": ["cuire"],
+    "preparation": 5,
+    "cuisson": 15,
+    "ingredients": [{"id": "riz", "quantite": 80}, {"id": "oeufs", "quantite": 2}],
+}
 
 
 def rep(obj):

@@ -19,7 +19,9 @@
    },
    "poids_piece_g": 120,
    "categorie": "Légumes",
-   "emoji": "🍅"
+   "emoji": "🍅",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "concombre",
@@ -39,7 +41,9 @@
    },
    "poids_piece_g": 150,
    "categorie": "Légumes",
-   "emoji": "🥒"
+   "emoji": "🥒",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "oignon",
@@ -59,7 +63,9 @@
    },
    "poids_piece_g": 110,
    "categorie": "Légumes",
-   "emoji": "🧅"
+   "emoji": "🧅",
+   "allergenes": [],
+   "principal": false
   },
   {
    "id": "ail",
@@ -78,7 +84,9 @@
     "osher_ad": "FICTIF-OA-004"
    },
    "categorie": "Légumes",
-   "emoji": "🧄"
+   "emoji": "🧄",
+   "allergenes": [],
+   "principal": false
   },
   {
    "id": "poivron",
@@ -98,7 +106,9 @@
    },
    "poids_piece_g": 160,
    "categorie": "Légumes",
-   "emoji": "🫑"
+   "emoji": "🫑",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "carotte",
@@ -118,7 +128,9 @@
    },
    "poids_piece_g": 80,
    "categorie": "Légumes",
-   "emoji": "🥕"
+   "emoji": "🥕",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "pomme_de_terre",
@@ -138,7 +150,9 @@
    },
    "poids_piece_g": 170,
    "categorie": "Légumes",
-   "emoji": "🥔"
+   "emoji": "🥔",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "courgette",
@@ -158,7 +172,9 @@
    },
    "poids_piece_g": 200,
    "categorie": "Légumes",
-   "emoji": "🥒"
+   "emoji": "🥒",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "aubergine",
@@ -178,7 +194,9 @@
    },
    "poids_piece_g": 300,
    "categorie": "Légumes",
-   "emoji": "🍆"
+   "emoji": "🍆",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "citron",
@@ -198,7 +216,9 @@
    },
    "poids_piece_g": 100,
    "categorie": "Légumes",
-   "emoji": "🍋"
+   "emoji": "🍋",
+   "allergenes": [],
+   "principal": false
   },
   {
    "id": "persil",
@@ -219,7 +239,9 @@
     "osher_ad": "FICTIF-OA-011"
    },
    "categorie": "Légumes",
-   "emoji": "🌿"
+   "emoji": "🌿",
+   "allergenes": [],
+   "principal": false
   },
   {
    "id": "riz",
@@ -240,7 +262,9 @@
     "osher_ad": "FICTIF-OA-012"
    },
    "categorie": "Féculents",
-   "emoji": "🍚"
+   "emoji": "🍚",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "pates",
@@ -261,7 +285,11 @@
     "osher_ad": "FICTIF-OA-013"
    },
    "categorie": "Féculents",
-   "emoji": "🍝"
+   "emoji": "🍝",
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true
   },
   {
    "id": "boulgour",
@@ -282,7 +310,11 @@
     "osher_ad": "FICTIF-OA-014"
    },
    "categorie": "Féculents",
-   "emoji": "🌾"
+   "emoji": "🌾",
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true
   },
   {
    "id": "lentilles_corail",
@@ -303,7 +335,9 @@
     "osher_ad": "FICTIF-OA-015"
    },
    "categorie": "Féculents",
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "pois_chiches",
@@ -324,7 +358,9 @@
     "osher_ad": "FICTIF-OA-016"
    },
    "categorie": "Féculents",
-   "emoji": "🫘"
+   "emoji": "🫘",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "pita",
@@ -345,7 +381,11 @@
     "osher_ad": "FICTIF-OA-017"
    },
    "categorie": "Féculents",
-   "emoji": "🫓"
+   "emoji": "🫓",
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true
   },
   {
    "id": "oeufs",
@@ -366,7 +406,11 @@
     "osher_ad": "FICTIF-OA-018"
    },
    "categorie": "Œufs & laitages",
-   "emoji": "🥚"
+   "emoji": "🥚",
+   "allergenes": [
+    "oeufs"
+   ],
+   "principal": true
   },
   {
    "id": "lait",
@@ -387,7 +431,11 @@
     "osher_ad": "FICTIF-OA-019"
    },
    "categorie": "Œufs & laitages",
-   "emoji": "🥛"
+   "emoji": "🥛",
+   "allergenes": [
+    "lait"
+   ],
+   "principal": true
   },
   {
    "id": "fromage_blanc",
@@ -408,7 +456,11 @@
     "osher_ad": "FICTIF-OA-020"
    },
    "categorie": "Œufs & laitages",
-   "emoji": "🧀"
+   "emoji": "🧀",
+   "allergenes": [
+    "lait"
+   ],
+   "principal": true
   },
   {
    "id": "fromage_rape",
@@ -429,7 +481,11 @@
     "osher_ad": "FICTIF-OA-021"
    },
    "categorie": "Œufs & laitages",
-   "emoji": "🧀"
+   "emoji": "🧀",
+   "allergenes": [
+    "lait"
+   ],
+   "principal": true
   },
   {
    "id": "feta",
@@ -450,7 +506,11 @@
     "osher_ad": "FICTIF-OA-022"
    },
    "categorie": "Œufs & laitages",
-   "emoji": "🧀"
+   "emoji": "🧀",
+   "allergenes": [
+    "lait"
+   ],
+   "principal": true
   },
   {
    "id": "yaourt",
@@ -471,7 +531,11 @@
     "osher_ad": "FICTIF-OA-023"
    },
    "categorie": "Œufs & laitages",
-   "emoji": "🥣"
+   "emoji": "🥣",
+   "allergenes": [
+    "lait"
+   ],
+   "principal": true
   },
   {
    "id": "poulet",
@@ -490,7 +554,9 @@
     "osher_ad": "FICTIF-OA-024"
    },
    "categorie": "Viande & poisson",
-   "emoji": "🍗"
+   "emoji": "🍗",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "boeuf_hache",
@@ -511,7 +577,9 @@
     "osher_ad": "FICTIF-OA-025"
    },
    "categorie": "Viande & poisson",
-   "emoji": "🥩"
+   "emoji": "🥩",
+   "allergenes": [],
+   "principal": true
   },
   {
    "id": "thon",
@@ -532,7 +600,11 @@
     "osher_ad": "FICTIF-OA-026"
    },
    "categorie": "Viande & poisson",
-   "emoji": "🐟"
+   "emoji": "🐟",
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true
   },
   {
    "id": "tahini",
@@ -553,7 +625,11 @@
     "osher_ad": "FICTIF-OA-027"
    },
    "categorie": "Épicerie",
-   "emoji": "🥜"
+   "emoji": "🥜",
+   "allergenes": [
+    "sesame"
+   ],
+   "principal": true
   },
   {
    "id": "huile_olive",
@@ -574,7 +650,9 @@
     "osher_ad": "FICTIF-OA-028"
    },
    "categorie": "Épicerie",
-   "emoji": "🫒"
+   "emoji": "🫒",
+   "allergenes": [],
+   "principal": false
   },
   {
    "id": "sauce_tomate",
@@ -595,7 +673,9 @@
     "osher_ad": "FICTIF-OA-029"
    },
    "categorie": "Épicerie",
-   "emoji": "🥫"
+   "emoji": "🥫",
+   "allergenes": [],
+   "principal": false
   },
   {
    "id": "epices",
@@ -616,7 +696,555 @@
     "osher_ad": "FICTIF-OA-030"
    },
    "categorie": "Épicerie",
-   "emoji": "🧂"
+   "emoji": "🧂",
+   "allergenes": [],
+   "principal": false
+  },
+  {
+   "id": "champignons",
+   "nom_fr": "Champignons de Paris",
+   "nom_he": "פטריות שמפיניון",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-031",
+    "rami_levy": "FICTIF-RL-031",
+    "osher_ad": "FICTIF-OA-031"
+   },
+   "categorie": "Légumes",
+   "emoji": "🍄"
+  },
+  {
+   "id": "epinards",
+   "nom_fr": "Épinards (sachet)",
+   "nom_he": "תרד",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "sachet 250 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-032",
+    "rami_levy": "FICTIF-RL-032",
+    "osher_ad": "FICTIF-OA-032"
+   },
+   "categorie": "Légumes",
+   "emoji": "🥬"
+  },
+  {
+   "id": "brocoli",
+   "nom_fr": "Brocoli",
+   "nom_he": "ברוקולי",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-033",
+    "rami_levy": "FICTIF-RL-033",
+    "osher_ad": "FICTIF-OA-033"
+   },
+   "categorie": "Légumes",
+   "emoji": "🥦",
+   "poids_piece_g": 300
+  },
+  {
+   "id": "patate_douce",
+   "nom_fr": "Patate douce",
+   "nom_he": "בטטה",
+   "unite": "piece",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-034",
+    "rami_levy": "FICTIF-RL-034",
+    "osher_ad": "FICTIF-OA-034"
+   },
+   "categorie": "Légumes",
+   "emoji": "🍠",
+   "poids_piece_g": 250
+  },
+  {
+   "id": "mais",
+   "nom_fr": "Maïs (boîte)",
+   "nom_he": "תירס משומר",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 285,
+    "libelle": "boîte 285 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-035",
+    "rami_levy": "FICTIF-RL-035",
+    "osher_ad": "FICTIF-OA-035"
+   },
+   "categorie": "Épicerie",
+   "emoji": "🌽"
+  },
+  {
+   "id": "haricots_rouges",
+   "nom_fr": "Haricots rouges (boîte)",
+   "nom_he": "שעועית אדומה",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 400,
+    "libelle": "boîte 400 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-036",
+    "rami_levy": "FICTIF-RL-036",
+    "osher_ad": "FICTIF-OA-036"
+   },
+   "categorie": "Féculents",
+   "emoji": "🫘"
+  },
+  {
+   "id": "couscous",
+   "nom_fr": "Couscous",
+   "nom_he": "קוסקוס",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 500,
+    "libelle": "paquet 500 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-037",
+    "rami_levy": "FICTIF-RL-037",
+    "osher_ad": "FICTIF-OA-037"
+   },
+   "categorie": "Féculents",
+   "emoji": "🌾"
+  },
+  {
+   "id": "nouilles",
+   "nom_fr": "Nouilles de blé",
+   "nom_he": "אטריות",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 400,
+    "libelle": "paquet 400 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-038",
+    "rami_levy": "FICTIF-RL-038",
+    "osher_ad": "FICTIF-OA-038"
+   },
+   "categorie": "Féculents",
+   "emoji": "🍜"
+  },
+  {
+   "id": "mozzarella",
+   "nom_fr": "Mozzarella",
+   "nom_he": "מוצרלה",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 125,
+    "libelle": "boule 125 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-039",
+    "rami_levy": "FICTIF-RL-039",
+    "osher_ad": "FICTIF-OA-039"
+   },
+   "categorie": "Œufs & laitages",
+   "emoji": "🧀"
+  },
+  {
+   "id": "creme",
+   "nom_fr": "Crème fraîche",
+   "nom_he": "שמנת",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "brique 250 ml"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-040",
+    "rami_levy": "FICTIF-RL-040",
+    "osher_ad": "FICTIF-OA-040"
+   },
+   "categorie": "Œufs & laitages",
+   "emoji": "🥛"
+  },
+  {
+   "id": "beurre",
+   "nom_fr": "Beurre",
+   "nom_he": "חמאה",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 200,
+    "libelle": "plaquette 200 g"
+   },
+   "cacherout": "halavi",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "lait"
+   ],
+   "principal": false,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-041",
+    "rami_levy": "FICTIF-RL-041",
+    "osher_ad": "FICTIF-OA-041"
+   },
+   "categorie": "Œufs & laitages",
+   "emoji": "🧈"
+  },
+  {
+   "id": "cuisses_poulet",
+   "nom_fr": "Cuisses de poulet",
+   "nom_he": "שוקי עוף",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "bassari",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-042",
+    "rami_levy": "FICTIF-RL-042",
+    "osher_ad": "FICTIF-OA-042"
+   },
+   "categorie": "Viande & poisson",
+   "emoji": "🍗"
+  },
+  {
+   "id": "saumon",
+   "nom_fr": "Filet de saumon",
+   "nom_he": "פילה סלמון",
+   "unite": "g",
+   "vente": {
+    "type": "poids"
+   },
+   "cacherout": "parve",
+   "vegetarien": false,
+   "gluten": false,
+   "allergenes": [
+    "poisson"
+   ],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-043",
+    "rami_levy": "FICTIF-RL-043",
+    "osher_ad": "FICTIF-OA-043"
+   },
+   "categorie": "Viande & poisson",
+   "emoji": "🐟"
+  },
+  {
+   "id": "tofu",
+   "nom_fr": "Tofu ferme",
+   "nom_he": "טופו",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 400,
+    "libelle": "bloc 400 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "soja"
+   ],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-044",
+    "rami_levy": "FICTIF-RL-044",
+    "osher_ad": "FICTIF-OA-044"
+   },
+   "categorie": "Viande & poisson",
+   "emoji": "🧊"
+  },
+  {
+   "id": "sauce_soja",
+   "nom_fr": "Sauce soja",
+   "nom_he": "רוטב סויה",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "bouteille 250 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "soja",
+    "gluten"
+   ],
+   "principal": false,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-045",
+    "rami_levy": "FICTIF-RL-045",
+    "osher_ad": "FICTIF-OA-045"
+   },
+   "categorie": "Épicerie",
+   "emoji": "🍶"
+  },
+  {
+   "id": "beurre_cacahuete",
+   "nom_fr": "Beurre de cacahuète",
+   "nom_he": "חמאת בוטנים",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 340,
+    "libelle": "pot 340 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "arachides"
+   ],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-046",
+    "rami_levy": "FICTIF-RL-046",
+    "osher_ad": "FICTIF-OA-046"
+   },
+   "categorie": "Épicerie",
+   "emoji": "🥜"
+  },
+  {
+   "id": "noix",
+   "nom_fr": "Noix",
+   "nom_he": "אגוזי מלך",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 200,
+    "libelle": "sachet 200 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "fruits_a_coque"
+   ],
+   "principal": false,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-047",
+    "rami_levy": "FICTIF-RL-047",
+    "osher_ad": "FICTIF-OA-047"
+   },
+   "categorie": "Épicerie",
+   "emoji": "🌰"
+  },
+  {
+   "id": "olives",
+   "nom_fr": "Olives",
+   "nom_he": "זיתים",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 350,
+    "libelle": "bocal 350 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-048",
+    "rami_levy": "FICTIF-RL-048",
+    "osher_ad": "FICTIF-OA-048"
+   },
+   "categorie": "Épicerie",
+   "emoji": "🫒"
+  },
+  {
+   "id": "lait_coco",
+   "nom_fr": "Lait de coco",
+   "nom_he": "חלב קוקוס",
+   "unite": "ml",
+   "vente": {
+    "type": "paquet",
+    "contenu": 400,
+    "libelle": "boîte 400 ml"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-049",
+    "rami_levy": "FICTIF-RL-049",
+    "osher_ad": "FICTIF-OA-049"
+   },
+   "categorie": "Épicerie",
+   "emoji": "🥥"
+  },
+  {
+   "id": "houmous",
+   "nom_fr": "Houmous (pot)",
+   "nom_he": "חומוס מוכן",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 400,
+    "libelle": "pot 400 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [
+    "sesame"
+   ],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-050",
+    "rami_levy": "FICTIF-RL-050",
+    "osher_ad": "FICTIF-OA-050"
+   },
+   "categorie": "Épicerie",
+   "emoji": "🥣"
+  },
+  {
+   "id": "tortillas",
+   "nom_fr": "Tortillas de blé",
+   "nom_he": "טורטיות",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 8,
+    "libelle": "sachet de 8"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": true,
+   "allergenes": [
+    "gluten"
+   ],
+   "principal": true,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-051",
+    "rami_levy": "FICTIF-RL-051",
+    "osher_ad": "FICTIF-OA-051"
+   },
+   "categorie": "Féculents",
+   "emoji": "🌯"
+  },
+  {
+   "id": "coriandre",
+   "nom_fr": "Coriandre (botte)",
+   "nom_he": "כוסברה",
+   "unite": "piece",
+   "vente": {
+    "type": "paquet",
+    "contenu": 1,
+    "libelle": "botte"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-052",
+    "rami_levy": "FICTIF-RL-052",
+    "osher_ad": "FICTIF-OA-052"
+   },
+   "categorie": "Légumes",
+   "emoji": "🌿"
+  },
+  {
+   "id": "miel",
+   "nom_fr": "Miel",
+   "nom_he": "דבש",
+   "unite": "g",
+   "vente": {
+    "type": "paquet",
+    "contenu": 250,
+    "libelle": "pot 250 g"
+   },
+   "cacherout": "parve",
+   "vegetarien": true,
+   "gluten": false,
+   "allergenes": [],
+   "principal": false,
+   "codes_barres": {
+    "shufersal": "FICTIF-SH-053",
+    "rami_levy": "FICTIF-RL-053",
+    "osher_ad": "FICTIF-OA-053"
+   },
+   "categorie": "Épicerie",
+   "emoji": "🍯"
   }
  ]
 }
