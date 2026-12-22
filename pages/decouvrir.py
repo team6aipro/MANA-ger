@@ -4,10 +4,12 @@ import html
 
 import streamlit as st
 
-from components import carte_recette, theme
+from components import theme
+from components.badges import DEFINITIONS, NOMS_CACHEROUT
+from components.swipe import carte_swipe
 from core import config, db, donnees
 from core import contexte as cx
-from services import menu, regles
+from services import images, menu, regles
 from services import preferences as gouts
 
 theme.etroite()
@@ -72,40 +74,57 @@ rid = st.session_state.get("swipe_courante")
 if rid is None:
     # --- Fin : ce qu'on a appris ---
     resume = gouts.resume_gouts(gouts.profil(db.interactions(u["id"]), recettes, catalogue), catalogue)
-    st.markdown('<h2 class="titre-section">On a appris que vous aimez…</h2>', unsafe_allow_html=True)
-    if resume["aimes"]:
-        st.markdown(
-            "".join(f'<span class="chip ok">{html.escape(n)}</span> ' for n in resume["aimes"]), unsafe_allow_html=True
-        )
-    else:
-        st.write("Pas encore assez de choix : continuez pour qu'on vous connaisse mieux.")
-    if resume["evites"]:
-        st.caption("Moins : " + ", ".join(resume["evites"]))
-    with st.container(horizontal=True):
+    aimes = "".join(f'<span class="chip ok">{html.escape(n)}</span>' for n in resume["aimes"])
+    moins = f"<p>Vous aimez moins : {html.escape(', '.join(resume['evites']))}.</p>" if resume["evites"] else ""
+    st.markdown(
+        '<div class="fin-swipe"><div class="grand" aria-hidden="true">🎉</div>'
+        "<h2>On a appris que vous aimez…</h2>"
+        + (f'<div class="chips">{aimes}</div>' if aimes else "<p>Continuez : on ne vous connaît pas encore assez.</p>")
+        + moins
+        + "<p>Vos prochains menus en tiendront compte, et vous pouvez tout modifier dans votre profil.</p></div>",
+        unsafe_allow_html=True,
+    )
+    with st.container(horizontal=True, key="actions_fin"):
         st.page_link("pages/menu_semaine.py", label="Voir mon menu", icon=":material/restaurant:")
         st.button("Continuer à découvrir", on_click=recommencer, icon=":material/refresh:")
     st.stop()
 
 recette = recettes[rid]
 props = regles.proprietes(recette, catalogue)
-cout = cx.cout_portion_txt(recette, catalogue, prix_chaines)
 principaux = [catalogue[i["id"]]["nom_fr"] for i in recette["ingredients"] if catalogue[i["id"]].get("principal")]
-with st.container(key="jour_swipe"):
-    st.markdown(
-        carte_recette.carte_jour("À vous de choisir", recette, props, catalogue, cout=cout)
-        + (f'<p class="ingredients-cle">{html.escape(", ".join(principaux))}</p>' if principaux else ""),
-        unsafe_allow_html=True,
-    )
+chips_plat = [
+    {
+        "cle": props["cacherout"],
+        "texte": NOMS_CACHEROUT[props["cacherout"]],
+        "aide": DEFINITIONS.get(props["cacherout"]),
+    }
+]
+if props["vegetarien"]:
+    chips_plat.append({"cle": "", "texte": "🌱 Végétarien"})
+if props["sans_gluten"]:
+    chips_plat.append({"cle": "", "texte": "Sans gluten"})
 
-with st.container(horizontal=True, key="actions_swipe", gap="small"):
-    st.button("Pas pour moi", icon=":material/close:", on_click=choisir, args=("dislike",), shortcut="ArrowLeft")
-    st.button(
-        "J'aime", icon=":material/favorite:", on_click=choisir, args=("like",), shortcut="ArrowRight", type="primary"
-    )
-    st.button("J'adore", icon=":material/star:", on_click=choisir, args=("superlike",), shortcut="ArrowUp")
-with st.container(horizontal=True, key="actions_swipe_2", gap="small"):
-    st.button(
-        "Annuler", icon=":material/undo:", on_click=annuler, disabled=not pile["historique"], shortcut="Backspace"
-    )
-    st.button("Passer", icon=":material/skip_next:", on_click=choisir, args=(None,), shortcut="ArrowDown")
-st.caption("Clavier : ← pas pour moi · → j'aime · ↑ j'adore · ↓ passer · Retour arrière : annuler")
+choix = carte_swipe(
+    {
+        "id": rid,
+        "nom": recette["nom"],
+        "cacherout": props["cacherout"],
+        "chips": chips_plat,
+        "minutes": recette.get("minutes"),
+        "cout": cx.cout_portion_txt(recette, catalogue, prix_chaines),
+        "ingredients": ", ".join(principaux),
+        "photo": images.data_uri(rid, images.LARGEUR_CARTE),
+        "emoji": recette.get("emoji", "🍽️"),
+        "peut_annuler": bool(pile["historique"]),
+        "position": f"Recette {fait + 1} sur {total}.",
+    },
+    cle=f"swipe_{rid}_{fait}",
+)
+if choix and choix.get("id") == rid:
+    if choix["action"] == "annuler":
+        annuler()
+    elif choix["action"] == "passer":
+        choisir(None)
+    elif choix["action"] in ("like", "dislike", "superlike"):
+        choisir(choix["action"])
+    st.rerun()

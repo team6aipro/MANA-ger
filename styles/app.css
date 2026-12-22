@@ -296,3 +296,13 @@ pre code, [data-testid="stCode"] * {font-size: .875rem !important;}
 .st-key-jour_swipe .photo-carte {aspect-ratio: auto; height: 240px;}
 .st-key-jour_swipe {position: relative;}
 @media (max-width: 760px) {.st-key-jour_swipe .photo-carte {height: 190px;}}
+
+/* Finition : bandeau discret, écran final du swipe */
+.st-key-bandeau_prix {background: transparent; border: 0; border-left: 4px solid var(--ambre); border-radius: 6px; padding: 0 .4rem 0 .8rem; min-height: 2.75rem; margin-bottom: .2rem;}
+.st-key-bandeau_prix p {font-size: .9rem; color: var(--gris);}
+.st-key-bandeau_prix p b {color: var(--encre);}
+.fin-swipe {text-align: center; padding: 1.5rem 1rem 1rem; background: var(--carte); border: 1px solid var(--bord-doux); border-radius: 24px; box-shadow: var(--ombre);}
+.fin-swipe .grand {font-size: 3rem;}
+.fin-swipe h2 {margin: .3rem 0 .8rem; font-size: 1.5rem;}
+.fin-swipe .chips {justify-content: center; margin-bottom: .6rem;}
+.fin-swipe .chip {font-size: 1rem; padding: .25rem .9rem;}

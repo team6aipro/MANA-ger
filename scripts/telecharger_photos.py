@@ -20,6 +20,7 @@ import json
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
@@ -30,6 +31,9 @@ CREDITS = PHOTOS / "credits.json"
 API = "https://commons.wikimedia.org/w/api.php"
 # Wikimedia demande un User-Agent qui décrit l'outil.
 ENTETES = {"User-Agent": "PanierDeLaSemaine/1.0 (projet etudiant; script telecharger_photos.py)"}
+
+# Source des photos : « wikimedia » (sans clé) ou « pexels » (clé gratuite PEXELS_API_KEY).
+FOURNISSEUR = "pexels" if "--pexels" in sys.argv else "wikimedia"
 
 LICENCES_OK = ("public domain", "pd", "cc0", "cc by", "cc-by")
 TYPES_OK = ("image/jpeg", "image/png", "image/webp")
@@ -113,7 +117,59 @@ def candidats(reponse_api: dict) -> list[dict]:
     return out
 
 
+def ouvrir(req, delai: int = 60):
+    """urlopen avec nouvelle tentative (attente croissante) quand Wikimedia répond « trop de requêtes »."""
+    for essai in range(5):
+        try:
+            return urllib.request.urlopen(req, timeout=delai)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or essai == 4:
+                raise
+            time.sleep(10 * (essai + 1))
+
+
+def candidats_pexels(reponse_api: dict) -> list[dict]:
+    """Réponse de l'API Pexels -> photos utilisables (licence Pexels : usage libre, crédit apprécié)."""
+    out = []
+    for p in reponse_api.get("photos", []):
+        url = (p.get("src") or {}).get("large")
+        if not url:
+            continue
+        out.append(
+            {
+                "fichier": f"pexels-{p['id']}",
+                "url_image": url,
+                "page": p.get("url", ""),
+                "auteur": p.get("photographer") or "auteur inconnu",
+                "licence": "Licence Pexels",
+                "url_licence": "https://www.pexels.com/license/",
+                "alt": p.get("alt", ""),
+            }
+        )
+    return out
+
+
+def chercher_pexels(mots: str) -> list[dict]:
+    """Recherche sur Pexels. La clé (PEXELS_API_KEY) vient de l'environnement ou de .env : jamais dans le code."""
+    sys.path.insert(0, str(RACINE))
+    from core import config
+
+    cle = config.secret("PEXELS_API_KEY") or "cle-geree-par-le-proxy"
+    params = urllib.parse.urlencode({"query": mots + " food dish", "per_page": 15, "orientation": "landscape"})
+    req = urllib.request.Request(
+        "https://api.pexels.com/v1/search?" + params, headers={**ENTETES, "Authorization": cle}
+    )
+    with ouvrir(req, 30) as r:
+        return candidats_pexels(json.load(r))
+
+
 def chercher(mots: str) -> list[dict]:
+    if FOURNISSEUR == "pexels":
+        return chercher_pexels(mots)
+    return chercher_wikimedia(mots)
+
+
+def chercher_wikimedia(mots: str) -> list[dict]:
     params = {
         "action": "query",
         "format": "json",
@@ -126,7 +182,7 @@ def chercher(mots: str) -> list[dict]:
         "iiurlwidth": "800",
     }
     req = urllib.request.Request(API + "?" + urllib.parse.urlencode(params), headers=ENTETES)
-    with urllib.request.urlopen(req, timeout=30) as r:
+    with ouvrir(req, 30) as r:
         return candidats(json.load(r))
 
 
@@ -135,7 +191,7 @@ def enregistrer_en_base(id_recette: str, choix: dict, nom_fichier: str) -> None:
     sys.path.insert(0, str(RACINE))
     from core import db
 
-    db.ecrire_photo(id_recette, nom_fichier, choix["auteur"], choix["licence"], choix["page"], "wikimedia")
+    db.ecrire_photo(id_recette, nom_fichier, choix["auteur"], choix["licence"], choix["page"], FOURNISSEUR)
 
 
 def main():
@@ -166,7 +222,7 @@ def main():
             continue
         req = urllib.request.Request(choix["url_image"], headers=ENTETES)
         try:
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with ouvrir(req) as r:
                 donnees = r.read()
         except Exception as e:
             print(f"✗ {id_recette} : téléchargement impossible ({type(e).__name__}) ; relancez le script")
@@ -177,7 +233,7 @@ def main():
         (PHOTOS / f"{id_recette}{ext}").write_bytes(donnees)
         credits[id_recette] = {**choix, "refuses": refuses}
         enregistrer_en_base(id_recette, choix, f"{id_recette}{ext}")
-        time.sleep(1.5)  # Wikimedia limite le rythme des requêtes
+        time.sleep(4)  # Wikimedia limite le rythme des requêtes
         print(f"✓ {id_recette} : {choix['fichier']} — {choix['auteur']} ({choix['licence']})")
 
     CREDITS.write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
