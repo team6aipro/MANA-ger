@@ -321,8 +321,8 @@ pre code, [data-testid="stCode"] * {font-size: .875rem !important;}
 
 /* ===================== Design v2 : plus de caractère ===================== */
 :root {--rayon: 22px; --degrade-marque: linear-gradient(135deg, #C9562A 0%, #8F3314 100%);}
-.stApp {background: radial-gradient(1100px 420px at 85% -120px, rgba(201,86,42,.13), transparent 70%), var(--fond);}
-:root[data-mode="dark"] .stApp {background: radial-gradient(1100px 420px at 85% -120px, rgba(190,78,36,.22), transparent 70%), var(--fond);}
+.stApp {background-image: radial-gradient(1100px 420px at 85% -120px, rgba(201,86,42,.13), transparent 70%);}
+:root[data-mode="dark"] .stApp {background-image: radial-gradient(1100px 420px at 85% -120px, rgba(190,78,36,.22), transparent 70%);}
 .entete {margin: 1rem 0 1.4rem;}
 .entete h1 {font-size: clamp(2rem, 4.6vw, 2.8rem); letter-spacing: -.03em; line-height: 1.08;}
 .entete p {font-size: 1.1rem; margin-top: .45rem;}
@@ -379,3 +379,38 @@ pre code, [data-testid="stCode"] * {font-size: .875rem !important;}
 .st-key-grandes-tuiles [data-testid="stButtonGroup"] button {min-height: 72px !important; padding: .8rem 1.5rem !important; border-radius: 20px !important; font-size: 1.15rem !important; box-shadow: var(--ombre); border-width: 2px; transition: transform .15s, border-color .15s;}
 .st-key-grandes-tuiles [data-testid="stButtonGroup"] button:hover {transform: translateY(-3px); border-color: var(--terre);}
 .st-key-grandes-tuiles [data-testid="stButtonGroup"], .st-key-grandes-tuiles [data-testid="stButtonGroup"] > div {display: flex !important; flex-wrap: wrap; justify-content: center !important; width: 100%;}
+
+/* ===== Menu et cartes de plats : v2 ===== */
+.resume {grid-template-columns: 1.35fr 1fr 1fr; align-items: stretch; gap: .9rem;}
+@media (max-width: 900px) {.resume {grid-template-columns: 1fr;}}
+.resume .carte {border: 0; box-shadow: var(--ombre-forte); border-radius: 24px; padding: 1.1rem 1.3rem; display: flex; flex-direction: column; justify-content: center;}
+.resume .carte:first-child {background: var(--degrade-marque); color: #fff;}
+.resume .carte:first-child .carte-titre, .resume .carte:first-child .carte-sous, .resume .carte:first-child .carte-sous span {color: #FFE9DC !important;}
+.resume .carte:first-child .carte-valeur {color: #fff; font-size: 2.4rem;}
+.resume .carte:first-child .jauge {background: rgba(255,255,255,.28);}
+.resume .carte:first-child .jauge > div {background: #fff !important;}
+.resume .carte-valeur {font-size: 1.9rem;}
+.legende-badges {font-size: .9rem; margin: .2rem 0 1.1rem;}
+
+[class*="st-key-jour_"] {border: 0; border-radius: 26px; box-shadow: 0 4px 18px rgba(60,40,20,.10); overflow: hidden; transition: transform .2s, box-shadow .2s;}
+[class*="st-key-jour_"]:hover {transform: translateY(-5px); box-shadow: 0 16px 34px rgba(60,40,20,.20);}
+[class*="st-key-jour_auj_"] {box-shadow: 0 0 0 3px var(--terre), 0 16px 34px rgba(143,51,20,.28); border: 0;}
+.photo-carte {aspect-ratio: 4 / 3;}
+.photo-carte::after {content: ""; position: absolute; inset: 55% 0 0 0; background: linear-gradient(transparent, rgba(0,0,0,.28)); pointer-events: none;}
+.photo-carte .e {font-size: 4.6rem; transition: transform .3s;}
+[class*="st-key-jour_"]:hover .photo-carte .e, [class*="st-key-jour_"]:hover .photo-carte img {transform: scale(1.06);}
+.photo-carte img {transition: transform .4s;}
+.photo-carte .mini {z-index: 1; bottom: 10px; right: 14px;}
+.jour-badge {top: 12px; left: 12px; padding: .25rem .8rem; font-size: .9rem; box-shadow: 0 2px 8px rgba(0,0,0,.18);}
+.fait-badge {top: 12px; right: 12px; z-index: 1;}
+.corps-carte {padding: 1rem 1.1rem .3rem;}
+.corps-carte h3 {font-size: 1.2rem; line-height: 1.2; margin-bottom: .55rem;}
+.meta {margin-top: .7rem; font-size: 1rem; align-items: center;}
+.meta .cout {background: var(--sable); border-radius: 999px; padding: .15rem .7rem; font-size: .95rem;}
+.raison {margin-top: .6rem; padding: .35rem .6rem; background: var(--astuce-bg); border-radius: 10px; font-size: .9rem; color: var(--encre);}
+[class*="st-key-actions_"] {padding: .8rem 1.1rem 1.1rem;}
+.st-key-grille {gap: 1.3rem !important; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));}
+.resume {grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, 1fr);}
+@media (max-width: 900px) {.resume {grid-template-columns: minmax(0, 1fr);}}
+.photo-carte::after {display: none;}
+.photo-carte:has(img)::after {display: block;}
